@@ -7,7 +7,7 @@
 <style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Modern Fizik Defteri</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="PHYS 202 ara sınav konularının (Krane 2–5) Türkçe, adım adım ve etkileşimli anlatımı.">
+<meta name="description" content="PHYS 202 1. ve 2. ara sınav konularının (Krane 2–8, 10) Türkçe, adım adım ve etkileşimli anlatımı.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=STIX+Two+Text:ital,wght@0,500;0,600;1,500;1,600&display=swap">
@@ -558,10 +558,10 @@ body.nav-lock { overflow: hidden; }
     <p class="nav-title">PHYS 202 · Modern Fizik</p>
     <ul>
       <li><a href="../" data-key="home"><b>Giriş</b><span>Dört sayfanın özeti ve sınav kalıbı</span></a></li>
-      <li><a href="../notlar/" data-key="notlar"><b>Modern Fizik Defteri</b><span>Krane 2–5 · 11 laboratuvar</span></a></li>
-      <li><a href="../cozumler/" data-key="cozumler"><b>Çözüm Defteri</b><span>49 soru · çıkmış sınavlar</span></a></li>
-      <li><a href="../kit/" data-key="kit"><b>Yöntem Kiti</b><span>Kalıp · 12 yöntem · tahmin</span></a></li>
-      <li><a href="../deneme/" data-key="deneme"><b>Deneme Sınavı</b><span>5 soru · 2 saat · çözümlü</span></a></li>
+      <li><a href="../notlar/" data-key="notlar"><b>Modern Fizik Defteri</b><span>Krane 2–8, 10 · 15 bölüm · 11 laboratuvar</span></a></li>
+      <li><a href="../cozumler/" data-key="cozumler"><b>Çözüm Defteri</b><span>96 soru · 4 çıkmış ara sınav</span></a></li>
+      <li><a href="../kit/" data-key="kit"><b>Yöntem Kiti</b><span>MT1 ve MT2 kalıbı · 22 yöntem</span></a></li>
+      <li><a href="../deneme/" data-key="deneme"><b>Deneme Sınavı</b><span>MT1 ve MT2 denemeleri · çözümlü</span></a></li>
     </ul>
     <p class="nav-foot"><a href="/">mevlut-celik.github.io</a></p>
   </div>
@@ -571,9 +571,9 @@ body.nav-lock { overflow: hidden; }
 <header class="hero" lang="tr">
   <div class="hero-in">
     <div>
-      <p class="eyebrow"><span>ODTÜ PHYS 202</span><span>Güz 2026–27 · 1. ara sınav kapsamı</span><span>Krane, Modern Physics 3e</span></p>
+      <p class="eyebrow"><span>ODTÜ PHYS 202</span><span>Güz 2026–27 · 1. ve 2. ara sınav kapsamı</span><span>Krane, Modern Physics 3e</span></p>
       <h1>Modern Fizik <i>Defteri</i></h1>
-      <p class="lede">Özel görelilikten Schrödinger denklemine, Krane'in 2–5. bölümlerinin adım adım anlatımı. Her bölüm, ara sınavdaki beş soru yuvasından birine bağlanır. Türetimleri satır satır açın, laboratuvarlarda parametreleri değiştirin, bölüm sonundaki sorularla kendinizi sınayın.</p>
+      <p class="lede">Özel görelilikten istatistik fiziğe, Krane'in 2–8. ve 10. bölümlerinin adım adım anlatımı: 1–9. bölümler 1. ara sınav, 10–15. bölümler 2. ara sınav (<a href="#rutherford">atla ↓</a>). Her bölüm, sınavdaki soru yuvalarından birine bağlanır. Türetimleri satır satır açın, laboratuvarlarda parametreleri değiştirin, bölüm sonundaki sorularla kendinizi sınayın.</p>
     </div>
     <div class="hero-card">
       <div class="hero-stats">
@@ -606,6 +606,7 @@ body.nav-lock { overflow: hidden; }
         <div class="progress" aria-hidden="true"><span id="prog-bar"></span></div>
         <p class="progress-txt" id="prog-txt">0 / 9 bölüm · 0 doğru cevap</p>
         <ol class="toc" id="toc">
+          <li class="grp">1. ara sınav · Krane 2–5</li>
           <li><a href="#postulat"><span class="n">01</span><span>Postulatlar, zaman genişlemesi, boy kısalması</span><span class="ok">✓</span></a></li>
           <li><a href="#lorentz"><span class="n">02</span><span>Lorentz dönüşümü ve hız toplama</span><span class="ok">✓</span></a></li>
           <li><a href="#ikiz"><span class="n">03</span><span>İkiz paradoksu, sinyaller, Doppler</span><span class="ok">✓</span></a></li>
@@ -615,6 +616,13 @@ body.nav-lock { overflow: hidden; }
           <li><a href="#belirsizlik"><span class="n">07</span><span>De Broglie dalgaları ve belirsizlik</span><span class="ok">✓</span></a></li>
           <li><a href="#schrodinger"><span class="n">08</span><span>Schrödinger denklemi ve sonsuz kuyu</span><span class="ok">✓</span></a></li>
           <li><a href="#sonlu"><span class="n">09</span><span>Basamak, kuyu, engel, osilatör</span><span class="ok">✓</span></a></li>
+          <li class="grp">2. ara sınav · Krane 6–10</li>
+          <li><a href="#rutherford"><span class="n">10</span><span>Rutherford saçılması</span><span class="ok">✓</span></a></li>
+          <li><a href="#bohr"><span class="n">11</span><span>Çizgi tayfları ve Bohr modeli</span><span class="ok">✓</span></a></li>
+          <li><a href="#kuantum"><span class="n">12</span><span>Kuantum sayıları, açısal olasılık</span><span class="ok">✓</span></a></li>
+          <li><a href="#radyal"><span class="n">13</span><span>Radyal olasılık</span><span class="ok">✓</span></a></li>
+          <li><a href="#cokelektron"><span class="n">14</span><span>Çok elektronlu atomlar, X ışınları</span><span class="ok">✓</span></a></li>
+          <li><a href="#istatistik"><span class="n">15</span><span>İstatistik fizik</span><span class="ok">✓</span></a></li>
           <li><a href="#ozet"><span class="n">∑</span><span>Formül kartı</span><span class="ok">✓</span></a></li>
         </ol>
         <div class="side-foot">
@@ -1401,7 +1409,506 @@ body.nav-lock { overflow: hidden; }
       <p class="quiz-why"><span class="verdict"></span>Bahar 2026 S4(c)'nin cevabı. Homojen sistemin determinantının sıfır olması \(E\) için bir koşuldur.</p>
     </div>
   </div>
-  <div class="ch-foot"><button type="button" class="btn done-btn" data-done="sonlu">Bu bölümü tamamladım</button><a href="#ozet">Sonraki: Formül kartı →</a></div>
+  <div class="ch-foot"><button type="button" class="btn done-btn" data-done="sonlu">Bu bölümü tamamladım</button><a href="#rutherford">Sonraki: 2. ara sınav · Rutherford saçılması →</a></div>
+</section>
+
+
+<!-- ============================================================ 10 -->
+<section class="chapter" id="rutherford" data-ch="rutherford">
+  <header class="ch-head">
+    <p class="eyebrow"><span>Bölüm 10 · 2. ara sınav</span><span class="sess">Krane 6.1–6.3 · Sınav yuvası ÇS</span></p>
+    <h2>Atomun çekirdeği: Thomson modeli ve Rutherford saçılması</h2>
+    <p class="ch-lede">2. ara sınavın kapsamı burada başlar. Güz 2025'in 5. çoktan seçmeli sorusu, eğitmen kitabının bu bölüm için yazdığı örnek sorulardan birebir geldi. Bütün bölüm iki uzunluğa dayanır: en yakın yaklaşma \(d\) ve çarpma parametresi \(b\).</p>
+  </header>
+
+  <h3>Thomson modeli neden yetmedi?</h3>
+  <p>1900'lerin başında atomun, içine elektronların gömülü olduğu düzgün yüklü pozitif bir küre olduğu düşünülüyordu (“üzümlü kek”). Böyle bir atomda alfa parçacığına etki eden kuvvet hiçbir yerde çok büyük olamaz: kürenin içinde yük azalır, dışında da bütün yük uzaktadır. Tek bir atomdan sapma \(\sim0{,}01^\circ\) mertebesindedir; binlerce atomdan rastgele sapmalar toplansa bile 90°'nin ötesine saçılma olasılığı astronomik derecede küçüktür.</p>
+  <p>Geiger ve Marsden altın folyoda yaklaşık her 8000 alfadan birinin 90°'den fazla saçıldığını gördü. Rutherford'un yorumu: atomun pozitif yükü ve kütlesinin neredeyse tamamı çok küçük bir <b>çekirdekte</b> toplanmıştır. Büyük açılı saçılma <em>tek bir</em> çekirdekle yakın karşılaşmanın sonucudur.</p>
+
+  <div class="box ex"><span class="box-label">Elektronlar neden hesaba girmez? (Güz 2025 ÇS5)</span>
+    <p>Elektronlar alfaya Coulomb kuvveti uygular, ama kütlesi alfanınkinin \(1/7300\)'ü olan bir parçacık alfaya en çok \(\approx2m_ev\) momentum aktarabilir; sapma \(\sim10^{-4}\) rad'ı geçmez. Cevap: <b>elektronun kütlesi alfanınkinden çok küçüktür</b>. “Elektronlar kuvvet uygulamaz” ya da “elektronlar çok hızlı, çarpışmazlar” yanlıştır.</p>
+  </div>
+
+  <h3>Rutherford'un hesabı</h3>
+  <p>Çekirdek noktasal ve hareketsiz (altın alfadan 50 kat ağır) kabul edilir; alfanın yükü \(ze\) (\(z=2\)), çekirdeğinki \(Ze\). Yörünge, itici Coulomb kuvveti altında bir hiperboldür. Kafa kafaya gelen alfa, bütün kinetik enerjisi potansiyele dönünce durur. Bu noktaya <b>en yakın yaklaşma uzaklığı</b> denir ve problemin tek uzunluk ölçeğidir:</p>
+  \[ d=\frac{zZe^2}{4\pi\varepsilon_0K},\qquad \frac{e^2}{4\pi\varepsilon_0}=1{,}44\ \text{MeV·fm}=1{,}44\ \text{eV·nm}. \]
+
+  <div class="derive">
+    <div class="derive-head"><span class="tag">Adım adım</span><h4>Çarpma parametresi ile saçılma açısı: \(b=\tfrac d2\cot\tfrac\theta2\)</h4></div>
+    <ol class="steps">
+      <li class="step"><p>Esnek saçılmada hızın büyüklüğü değişmez, yalnızca yönü \(\theta\) kadar döner. Momentum değişiminin büyüklüğü \(|\Delta\vec p|=2mv\sin(\theta/2)\) ve yönü yörüngenin simetri ekseni boyuncadır.</p></li>
+      <li class="step"><p>\(\Delta\vec p\), kuvvetin bu eksen üzerindeki bileşeninin zaman integralidir. Alfanın konumunu eksenden ölçülen \(\psi\) açısıyla verin. Açısal momentum korunur: \(mvb=mr^2\dot\psi\), yani \(dt=r^2d\psi/(vb)\).</p></li>
+      <li class="step"><p>\(r^2\)'ler sadeleşir:</p>\[ |\Delta p|=\int\frac{kzZe^2}{r^2}\cos\psi\,\frac{r^2d\psi}{vb}=\frac{kzZe^2}{vb}\int_{-(\pi-\theta)/2}^{(\pi-\theta)/2}\cos\psi\,d\psi=\frac{2kzZe^2}{vb}\cos\frac\theta2 . \]</li>
+      <li class="step"><p>İkisini eşitleyin: \(2mv\sin\frac\theta2=\dfrac{2kzZe^2}{vb}\cos\frac\theta2\Rightarrow b=\dfrac{kzZe^2}{mv^2}\cot\dfrac\theta2\). \(mv^2=2K\) ile:</p>\[ b=\frac{zZe^2}{8\pi\varepsilon_0K}\cot\frac\theta2=\frac d2\cot\frac\theta2 . \]<p>Küçük \(b\) ⇒ büyük \(\theta\). \(b=0\) kafa kafaya (\(\theta=180^\circ\)), \(b=d/2\) ise tam \(90^\circ\).</p></li>
+    </ol>
+  </div>
+
+  <div class="box"><span class="box-label">Sonuç</span>
+    \[ d=\frac{zZe^2}{4\pi\varepsilon_0K},\qquad b=\frac d2\cot\frac\theta2,\qquad r_{\min}=\frac d2\Big(1+\frac1{\sin(\theta/2)}\Big) \]
+    \[ f_{>\theta}=nt\,\pi b^2,\qquad N(\theta)\propto\frac{(zZ)^2}{K^2\,\sin^4(\theta/2)} \]
+    <p>\(f_{>\theta}\): kalınlığı \(t\), atom yoğunluğu \(n\) olan folyoda \(\theta\)'dan büyük açıyla saçılan kesir (alfa \(\pi b^2\) diskine isabet etmeli). \(N(\theta)\): birim katı açı başına saçılan sayı.</p>
+  </div>
+
+  <h3>Açısal dağılımı okumak</h3>
+  <p>\(N(\theta)\propto1/\sin^4(\theta/2)\) çok dik bir fonksiyondur. Küçük açılarda \(\sin(\theta/2)\approx\theta/2\) ve \(N\propto\theta^{-4}\): açı iki katına çıkınca sayı 16'da birine düşer (eğitmen kitabı A3: \(N(10^\circ)/N(5^\circ)\approx1/16\)). Dağılımın \(Z^2\) ve \(1/K^2\) ile ölçeklenmesi, çekirdek yükünün ilk doğrudan ölçümünü sağladı. Çok yüksek \(K\)'de alfa çekirdeğe değecek kadar yaklaşır (\(d\lesssim R\)) ve Rutherford formülü bozulur: çekirdek yarıçapı böyle ölçülür (\(R\approx1{,}2A^{1/3}\) fm).</p>
+  <ul>
+    <li><b>\(K\) iki katı</b> ⇒ \(d\) yarıya iner (örnek sınav A2, A4).</li>
+    <li><b>Hangi açıda ortalama kuvvet büyük?</b> 135°'de: alfa çekirdeğe daha çok yaklaşır (A6, kavramsal B1).</li>
+    <li><b>Büyük sapmalar neden olur?</b> Ne çoklu saçılma ne elektronlar ne de dalga girişimi; tek bir ağır, yoğun çekirdekle yakın karşılaşma (A5: “hiçbiri”).</li>
+  </ul>
+
+
+  <div class="quiz-set">
+    <h3>Kendini sına</h3>
+    <div class="quiz" data-answer="c">
+      <p class="quiz-q">Bir Rutherford deneyinde en yakın yaklaşma uzaklığı \(r\). Alfaların kinetik enerjisi iki katına çıkarılırsa yeni uzaklık? (Krane örnek sınav A2)</p>
+      <div class="quiz-opts"><button type="button" data-k="a">\(2r\)</button><button type="button" data-k="b">\(4r\)</button><button type="button" data-k="c">\(r/2\)</button><button type="button" data-k="d">\(r/4\)</button></div>
+      <p class="quiz-why"><span class="verdict"></span>\(d=zZe^2/4\pi\varepsilon_0K\propto1/K\). Potansiyel \(1/r\) ile arttığı için iki kat enerji, iki kat yakın demektir.</p>
+    </div>
+    <div class="quiz" data-answer="b">
+      <p class="quiz-q">10°'de saçılan alfa sayısının 5°'de saçılanlara oranı yaklaşık kaçtır? (A3)</p>
+      <div class="quiz-opts"><button type="button" data-k="a">1/4</button><button type="button" data-k="b">1/16</button><button type="button" data-k="c">1/8</button><button type="button" data-k="d">1/64</button></div>
+      <p class="quiz-why"><span class="verdict"></span>\(\big[\sin2{,}5^\circ/\sin5^\circ\big]^4=0{,}5005^4=0{,}063\approx1/16\). Küçük açılarda \(N\propto\theta^{-4}\).</p>
+    </div>
+    <div class="quiz" data-answer="d">
+      <p class="quiz-q">Altın folyoda ara sıra çok büyük sapmalar görülmesinin nedeni? (A5)</p>
+      <div class="quiz-opts"><button type="button" data-k="a">Bir alfanın birçok atomdan art arda saçılması</button><button type="button" data-k="b">Altın atomlarının çok sayıdaki elektronu</button><button type="button" data-k="c">Alfanın dalga doğasından gelen girişim</button><button type="button" data-k="d">Hiçbiri: tek bir ağır, noktasal çekirdekle yakın karşılaşma</button></div>
+      <p class="quiz-why"><span class="verdict"></span>Çoklu saçılma Gauss dağılımı verir ve büyük açıları neredeyse hiç üretemez; elektronlar fazla hafiftir. Gerçek sınavda bu şık “none of the above” olarak yazılır.</p>
+    </div>
+  </div>
+  <div class="ch-foot"><button type="button" class="btn done-btn" data-done="rutherford">Bu bölümü tamamladım</button><a href="#bohr">Sonraki: Çizgi tayfları ve Bohr modeli →</a></div>
+</section>
+
+
+<!-- ============================================================ 11 -->
+<section class="chapter" id="bohr" data-ch="bohr">
+  <header class="ch-head">
+    <p class="eyebrow"><span>Bölüm 11 · 2. ara sınav</span><span class="sess">Krane 6.4–6.8 · Sınav yuvası S1, S2</span></p>
+    <h2>Çizgi tayfları ve Bohr modeli</h2>
+    <p class="ch-lede">İki sınavın S1'i hidrojen benzeri bir iyondu; Bahar'ın S2'si Bohr yarıçapının türetimiydi. Üç formül (\(r_n\), \(v_n\), \(E_n\)) ve bir kural (her şey \(Z^2\) ile ölçeklenir) 2. ara sınavın yaklaşık dörtte birini taşır.</p>
+  </header>
+
+  <h3>Çizgi tayfları</h3>
+  <p>Seyreltik bir gaz ısıtıldığında ya da içinden akım geçirildiğinde sürekli bir tayf değil, keskin çizgiler yayar; aynı gaz, beyaz ışıktan tam aynı dalga boylarını soğurur. Hidrojenin görünür çizgileri (656, 486, 434, 410 nm) Balmer'in formülüne uyar; genel hâli Rydberg formülüdür:</p>
+  \[ \frac1\lambda=R_\infty\Big(\frac1{n_s^2}-\frac1{n_i^2}\Big),\qquad R_\infty=1{,}097\times10^7\ \text{m}^{-1}. \]
+  <div class="tbl-wrap"><table class="tbl">
+    <thead><tr><th>Seri</th><th class="c">\(n_s\)</th><th>En uzun (\(n_i=n_s+1\))</th><th>Seri sınırı (\(n_i\to\infty\))</th><th>Bölge</th></tr></thead>
+    <tbody>
+      <tr><td>Lyman</td><td class="c">1</td><td class="num">121,6 nm</td><td class="num">91,2 nm</td><td>morötesi</td></tr>
+      <tr><td>Balmer</td><td class="c">2</td><td class="num">656,3 nm</td><td class="num">364,6 nm</td><td>görünür</td></tr>
+      <tr><td>Paschen</td><td class="c">3</td><td class="num">1875 nm</td><td class="num">820,4 nm</td><td>kızılötesi</td></tr>
+    </tbody>
+  </table></div>
+  <p>Bahar 2026 S1'deki 91,2 nm tesadüf değil: 13,6 eV'lik foton, sıfır enerjili serbest elektronun \(-13{,}6\) eV'lik bir düzeye düşmesine karşılık gelir.</p>
+
+  <h3>Bohr'un varsayımları</h3>
+  <dl class="kv">
+    <dt>Durağan yörüngeler</dt><dd>Elektron yalnızca belirli çembersel yörüngelerde ışımadan dolanır (klasik elektrodinamik ivmeli yükün ışıyıp \(10^{-11}\) s'de çekirdeğe düşmesini öngörürdü).</dd>
+    <dt>Kuantumlanma</dt><dd>Açısal momentum \(L=mvr=n\hbar\), \(n=1,2,3,\dots\) Eşdeğeri: çembere tam sayıda de Broglie dalga boyu sığar (Krane 6.29).</dd>
+    <dt>Geçişler</dt><dd>Elektron \(E_i\)'den \(E_s\)'ye atlarken \(hf=E_i-E_s\) enerjili tek foton yayar (ya da soğurur).</dd>
+  </dl>
+
+  <div class="derive">
+    <div class="derive-head"><span class="tag">Adım adım</span><h4>Bahar 2026 S2: \(Z\) yüklü çekirdek için \(r_n\), \(v_n\), \(E_n\)</h4></div>
+    <ol class="steps">
+      <li class="step"><p><b>Duran dalga:</b> \(2\pi r=n\lambda=nh/mv\Rightarrow mvr=n\hbar\). (Bohr–Sommerfeld: \(\oint p\,dl=nh\), aynı denklem.)</p></li>
+      <li class="step"><p><b>Newton:</b> Coulomb çekimi merkezcil kuvveti sağlar: \(\dfrac{mv^2}{r}=\dfrac{Ze^2}{4\pi\varepsilon_0r^2}\Rightarrow mv^2r=\dfrac{Ze^2}{4\pi\varepsilon_0}\).</p></li>
+      <li class="step"><p>Birincinin karesini ikinciye bölüp \(m\)'yi çekin:</p>\[ r_n=\frac{4\pi\varepsilon_0\hbar^2}{mZe^2}\,n^2=\frac{n^2}{Z}\,a_0,\qquad a_0=\frac{4\pi\varepsilon_0\hbar^2}{me^2}=0{,}0529\ \text{nm}. \]<p>Bahar S2: \(r_2=16\pi\varepsilon_0\hbar^2/(mZe^2)\), \(r_2/a_0=4/Z\).</p></li>
+      <li class="step"><p>İki denklemi bölün: \(v_n=\dfrac{Ze^2}{4\pi\varepsilon_0n\hbar}=\dfrac{Z\alpha c}{n}\), \(\alpha=\dfrac{e^2}{4\pi\varepsilon_0\hbar c}\approx\dfrac1{137}\).</p></li>
+      <li class="step"><p>Enerji: \(K=\tfrac12mv^2=\dfrac{Ze^2}{8\pi\varepsilon_0r}\), \(U=-\dfrac{Ze^2}{4\pi\varepsilon_0r}=-2K\):</p>\[ E_n=K+U=-\frac{Ze^2}{8\pi\varepsilon_0r_n}=-\frac{mZ^2e^4}{32\pi^2\varepsilon_0^2\hbar^2}\frac1{n^2}=-(13{,}6\ \text{eV})\frac{Z^2}{n^2}. \]</li>
+      <li class="step"><p>Geçiş fotonu \(hc/\lambda=E_i-E_s\), Rydberg formülünü \(Z^2\) çarpanıyla verir; \(hcR_\infty=13{,}6\) eV. Bohr, deneyden gelen \(R_\infty\)'u sabitlerden hesaplayan ilk kişiydi.</p></li>
+    </ol>
+  </div>
+
+  <div class="box"><span class="box-label">Sonuç</span>
+    \[ r_n=\frac{n^2}{Z}a_0,\qquad v_n=\frac{Z\alpha c}{n},\qquad E_n=-(13{,}6\ \text{eV})\frac{Z^2}{n^2},\qquad \frac1\lambda=Z^2R_\infty\Big(\frac1{n_s^2}-\frac1{n_i^2}\Big) \]
+    <p>Virial ilişkisi: \(K=-E\), \(U=2E\). İyonlaşma enerjisi temel durumdan \(|E_1|=13{,}6Z^2\) eV.</p>
+  </div>
+
+  <h3>Hidrojen benzeri iyonlar: \(Z^2\) kuralı</h3>
+  <p>Tek elektronlu bir iyonda (He\(^+\), Li\(^{2+}\), …) bütün enerjiler \(Z^2\) katı, bütün dalga boyları \(1/Z^2\) katı, yarıçaplar \(1/Z\) katıdır. Bilinen bir hidrojen sayısını \(Z^2\)'ye bölmek çoğu zaman en hızlı yoldur.</p>
+  <div class="tbl-wrap"><table class="tbl">
+    <thead><tr><th>İyon</th><th class="c">\(Z\)</th><th>\(E_1\)</th><th>\(r_1\)</th><th>2 → 1 fotonu</th></tr></thead>
+    <tbody>
+      <tr><td>H</td><td class="c">1</td><td class="num">−13,6 eV</td><td class="num">0,0529 nm</td><td class="num">121,6 nm</td></tr>
+      <tr><td>He⁺</td><td class="c">2</td><td class="num">−54,4 eV</td><td class="num">0,0265 nm</td><td class="num">30,4 nm</td></tr>
+      <tr><td>Li²⁺ (Bahar S1)</td><td class="c">3</td><td class="num">−122,4 eV</td><td class="num">0,0176 nm</td><td class="num">13,5 nm</td></tr>
+      <tr><td>B⁴⁺</td><td class="c">5</td><td class="num">−340 eV</td><td class="num">0,0106 nm</td><td class="num">4,86 nm</td></tr>
+      <tr><td>C⁵⁺ (Güz S1)</td><td class="c">6</td><td class="num">−490 eV</td><td class="num">0,0088 nm</td><td class="num">3,37 nm</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="box exam"><span class="box-label">İki sınavın S1'i</span>
+    <p><b>Güz 2025:</b> iyonlaşma enerjisi 490 eV ⇒ \(13{,}6Z^2=490\), \(Z=6\); 2 → 1 fotonu \(490\times\tfrac34=367{,}5\) eV, \(\lambda=3{,}37\) nm. Tuzak: \(Z^2\)'yi unutup hidrojenin 121,6 nm'sini yazmak.</p>
+    <p><b>Bahar 2026:</b> çıplak çekirdek durgun bir elektron yakalıyor, 91,2 ve 11,4 nm'lik iki foton çıkıyor. Başlangıç enerjisi 0, son enerji \(E_1\): \(E_1=-(13{,}6+108{,}8)=-122{,}4\) eV ⇒ \(Z=3\). Tuzak: temel durumda \(n\)'yi de bilinmeyen saymak (\(n=1\)).</p>
+  </div>
+
+  <h3>İndirgenmiş kütle ve izotop kayması</h3>
+  <p>Çekirdek sonsuz ağır değildir; elektron ve çekirdek ortak kütle merkezi çevresinde döner. Bütün formüllerde \(m\) yerine \(\mu=mM/(m+M)\) yazılır: \(E_n\propto\mu\), \(a_0\propto1/\mu\). Hidrojende düzeltme %0,05; döteryumda yarısı. Bu fark, Balmer-α çizgisini 0,18 nm kaydırır (Krane 6.34) ve döteryum bu kaymayla keşfedildi. Müonlu atomda (\(m_\mu=207m_e\)) enerjiler yaklaşık 186 kat, yarıçaplar 186'da bir.</p>
+
+  <h3>Franck–Hertz deneyi ve uygunluk ilkesi</h3>
+  <p><b>Franck–Hertz (1914):</b> civa buharından geçen elektronların akımı, ivmelendirici gerilim 4,9 V'un katlarına ulaştıkça düşer. Elektron enerjisini atomlara yalnızca paketler hâlinde (4,9 eV) verebilir: düzeylerin varlığı ışıktan bağımsız olarak, çarpışmalarla gösterilmiş olur. Birden çok düzey varsa düşüşler bütün toplamlarda görülür (6.30: 4, 7, 8, 9, 11, … V).</p>
+  <p><b>Uygunluk ilkesi:</b> büyük kuantum sayılarında kuantum sonuçları klasik olanlara yaklaşmalıdır. \(n\to n-1\) geçişinin frekansı büyük \(n\)'de elektronun yörünge frekansına eşit çıkar: klasik ışıma kuramıyla aynı sonuç.</p>
+
+  <h3>Bohr modelinin eksikleri</h3>
+  <ul>
+    <li>Çizgi şiddetlerini ve ince yapıyı açıklamaz; çok elektronlu atomlarda çalışmaz.</li>
+    <li>Belirli yörüngeler belirsizlik ilkesiyle çelişir: hem \(r\) hem \(p\) kesin.</li>
+    <li>Temel durumun açısal momentumu Bohr'da \(\hbar\), dalga mekaniğinde \(0\). Dalga mekaniği aynı enerjileri verir ama açısal momentumu \(\sqrt{l(l+1)}\hbar\) olarak düzeltir (Bölüm 12).</li>
+  </ul>
+
+
+  <div class="quiz-set">
+    <h3>Kendini sına</h3>
+    <div class="quiz" data-answer="b">
+      <p class="quiz-q">He\(^+\) iyonunun temel durum enerjisi?</p>
+      <div class="quiz-opts"><button type="button" data-k="a">\(-27{,}2\) eV</button><button type="button" data-k="b">\(-54{,}4\) eV</button><button type="button" data-k="c">\(-13{,}6\) eV</button><button type="button" data-k="d">\(-6{,}8\) eV</button></div>
+      <p class="quiz-why"><span class="verdict"></span>\(Z=2\): \(-13{,}6\times4=-54{,}4\) eV. Enerji \(Z\) ile değil \(Z^2\) ile ölçeklenir.</p>
+    </div>
+    <div class="quiz" data-answer="a">
+      <p class="quiz-q">Li\(^{2+}\)'nın \(n=3\) yörüngesinin yarıçapı, hidrojenin Bohr yarıçapı \(a_0\) cinsinden?</p>
+      <div class="quiz-opts"><button type="button" data-k="a">\(3a_0\)</button><button type="button" data-k="b">\(a_0\)</button><button type="button" data-k="c">\(9a_0\)</button><button type="button" data-k="d">\(a_0/3\)</button></div>
+      <p class="quiz-why"><span class="verdict"></span>\(r_n=n^2a_0/Z=9a_0/3=3a_0\).</p>
+    </div>
+    <div class="quiz" data-answer="c">
+      <p class="quiz-q">Durgun bir elektronu yakalayan çıplak He çekirdeği önce 3,40 eV'lik bir foton yayıyor. Elektron hangi düzeye indi?</p>
+      <div class="quiz-opts"><button type="button" data-k="a">\(n=2\)</button><button type="button" data-k="b">\(n=3\)</button><button type="button" data-k="c">\(n=4\)</button><button type="button" data-k="d">\(n=8\)</button></div>
+      <p class="quiz-why"><span class="verdict"></span>\(0-E_n=54{,}4/n^2=3{,}40\Rightarrow n^2=16\), \(n=4\). Bahar S1'in mantığı: ilk foton, sıfırdan \(E_n\)'ye düşüşün enerjisidir.</p>
+    </div>
+  </div>
+  <div class="ch-foot"><button type="button" class="btn done-btn" data-done="bohr">Bu bölümü tamamladım</button><a href="#kuantum">Sonraki: Kuantum sayıları ve açısal olasılık →</a></div>
+</section>
+
+
+<!-- ============================================================ 12 -->
+<section class="chapter" id="kuantum" data-ch="kuantum">
+  <header class="ch-head">
+    <p class="eyebrow"><span>Bölüm 12 · 2. ara sınav</span><span class="sess">Krane 7.1–7.3, 7.5–7.7 · Sınav yuvası S2, ÇS</span></p>
+    <h2>Hidrojen atomu dalga mekaniğinde: kuantum sayıları ve açısal olasılık</h2>
+    <p class="ch-lede">Bohr yörüngelerinin yerini üç boyutlu Schrödinger denkleminin çözümleri alır. Üç kuantum sayısı ve spin; Güz S2, iki sınavın ÇS6'sı ve iki sınavda da aynen sorulan ÇS7 bu bölümden.</p>
+  </header>
+
+  <h3>Isınma: bir boyutlu atom</h3>
+  <p>Krane önce \(x>0\)'da \(U=-ke^2/x\) potansiyelini çözer. \(\psi=Axe^{-bx}\) denenir; denkleme konunca \(b=1/a_0\) ve \(E=-13{,}6\) eV çıkar (Krane 7.1). Olasılık yoğunluğu \(|\psi|^2\propto x^2e^{-2x/a_0}\), tepesi tam \(x=a_0\)'da (7.2). Bohr'un enerjisi ve yarıçapı kendiliğinden çıkar; ama artık bir yörünge değil, bir olasılık dağılımı vardır.</p>
+
+  <h3>Üç boyutta: ayrılabilir çözüm ve üç kuantum sayısı</h3>
+  <p>Coulomb potansiyeli yalnızca \(r\)'ye bağlı olduğu için küresel koordinatlarda çözüm çarpanlara ayrılır: \(\psi_{n,l,m_l}(r,\theta,\phi)=R_{n,l}(r)\,\Theta_{l,m_l}(\theta)\,\Phi_{m_l}(\phi)\). Her çarpanın sınır koşulu bir kuantum sayısı getirir:</p>
+  <dl class="kv">
+    <dt>\(\Phi(\phi)\)</dt><dd>\(\Phi=e^{im_l\phi}/\sqrt{2\pi}\); \(\phi\)'ye \(2\pi\) eklenince aynı değer ⇒ \(m_l\) tam sayı.</dd>
+    <dt>\(\Theta(\theta)\)</dt><dd>\(\theta=0\) ve \(\pi\)'de sonlu kalmalı ⇒ \(l=0,1,2,\dots\) ve \(|m_l|\le l\).</dd>
+    <dt>\(R(r)\)</dt><dd>\(r\to\infty\)'da sönmeli ⇒ \(n=1,2,\dots\) ve \(l\le n-1\). Radyal düğüm sayısı \(n-l-1\).</dd>
+  </dl>
+  <p>Enerji yalnızca \(n\)'ye bağlıdır: \(E_n=-13{,}6\ \text{eV}/n^2\), Bohr'unkiyle aynı. Aynı \(n\)'nin bütün \((l,m_l)\) durumları aynı enerjidedir; bu, \(1/r\) potansiyeline özgü bir dejenereliktir (Bahar 2026 ÇS5'in cevabı: enerji \(l\)'ye bağlı değil).</p>
+
+  <div class="box"><span class="box-label">Kurallar</span>
+    \[ n=1,2,3,\dots\qquad l=0,1,\dots,n-1\qquad m_l=-l,\dots,+l\qquad m_s=\pm\tfrac12 \]
+    \[ \text{alt kabuk: }2(2l+1)\ \text{durum},\qquad \text{kabuk: }\sum_{l=0}^{n-1}2(2l+1)=2n^2\ \text{durum} \]
+    <p>Spektroskopik harfler: \(l=0,1,2,3,4\) → s, p, d, f, g. “4f” = \(n=4,l=3\): 14 durum (Güz 2025 S2).</p>
+  </div>
+
+  <h3>Açısal momentum: boy ve \(z\) bileşeni</h3>
+  <p>Klasik bir yörüngenin aksine açısal momentum vektörünün yalnızca boyu ve bir bileşeni aynı anda kesin olabilir:</p>
+  \[ |\vec L|=\sqrt{l(l+1)}\,\hbar,\qquad L_z=m_l\hbar,\qquad \cos\theta_L=\frac{m_l}{\sqrt{l(l+1)}} . \]
+  <p>\(|m_l|\le l\lt\sqrt{l(l+1)}\): vektör hiçbir zaman tam \(z\) ekseni boyunca duramaz; \(L_x\) ve \(L_y\) belirsizdir ve vektör bir koni üzerinde düşünülür (“uzay kuantumlanması”). \(l=3\) için \(|\vec L|=3{,}46\hbar\), yedi bileşen ve açılar 30°, 55°, 73°, 90°, … (Krane 7.4). Güz ÇS6 ve Bahar ÇS6'nın ikisi de \(2l+1\) sayımıdır.</p>
+
+  <h3>Spin ve dördüncü kuantum sayısı</h3>
+  <p>Stern–Gerlach deneyi gümüş atomlarının manyetik alanda <em>iki</em> demete ayrıldığını gösterdi; yörünge açısal momentumu her zaman tek sayıda (\(2l+1\)) demet verirdi. Elektronun kendine özgü bir açısal momentumu vardır: \(s=\tfrac12\), \(|\vec S|=\sqrt{3/4}\,\hbar\), \(S_z=m_s\hbar\), \(m_s=\pm\tfrac12\). Spin–yörünge etkileşmesi düzeyleri \(j=l\pm\tfrac12\)'ye göre çok az ayırır (ince yapı).</p>
+
+  <h3>Seçim kuralları</h3>
+  <p>Foton bir birim açısal momentum taşır. Bu yüzden ışınımlı geçişlerde (elektrik dipol):</p>
+  \[ \Delta l=\pm1,\qquad \Delta m_l=0,\pm1 . \]
+  <p>Güz 2025 S2(c): 4f elektronunun en kısa dalga boylu fotonu. 1s (\(\Delta l=3\)) ve 2p (\(\Delta l=2\)) yasak; \(l=2\)'li en alçak düzey 3d: <b>4f → 3d</b>. “En büyük enerji farkı” refleksini seçim kuralıyla süzün.</p>
+
+  <h3>Açısal olasılık yoğunluğu</h3>
+  <p>Elektronu \(\theta\) doğrultusunda bulma olasılığı \(|\Theta_{l,m_l}|^2\sin\theta\,d\theta\) ile orantılıdır; \(|\Phi|^2=1/2\pi\) sabit olduğu için bütün dağılımlar \(z\) ekseni çevresinde simetriktir. Sınavda verilen tablo:</p>
+  <div class="tbl-wrap"><table class="tbl">
+    <thead><tr><th class="c">\(l\)</th><th class="c">\(m_l\)</th><th>\(\Theta(\theta)\)</th><th>\(|\Theta|^2\)</th><th>Yoğunluk nerede?</th></tr></thead>
+    <tbody>
+      <tr><td class="c">0</td><td class="c">0</td><td>\(1/\sqrt2\)</td><td>\(1/2\)</td><td>küresel</td></tr>
+      <tr><td class="c">1</td><td class="c">0</td><td>\(\sqrt{3/2}\cos\theta\)</td><td>\(\tfrac32\cos^2\theta\)</td><td>\(z\) ekseni boyunca (iki lob)</td></tr>
+      <tr><td class="c">1</td><td class="c">±1</td><td>\(\mp\tfrac{\sqrt3}2\sin\theta\)</td><td>\(\tfrac34\sin^2\theta\)</td><td>\(xy\) düzleminde (simit)</td></tr>
+      <tr><td class="c">2</td><td class="c">±1</td><td>\(\propto\sin\theta\cos\theta\)</td><td>\(\propto\sin^2\theta\cos^2\theta\)</td><td>45° ve 135° konileri</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="derive">
+    <div class="derive-head"><span class="tag">Adım adım</span><h4>İki sınavın ÇS7'si: \(n=2,l=1,m=1\) elektronu eksene mi düzleme mi yakın?</h4></div>
+    <ol class="steps">
+      <li class="step"><p>\(|\Theta_{1,1}|^2=\tfrac34\sin^2\theta\). \(\theta\) \(z\) ekseninden ölçülür: eksende \(\sin\theta=0\), düzlemde 1. Daha hesap yapmadan: yoğunluk düzlemde.</p></li>
+      <li class="step"><p>“Eksene daha yakın” bölgesini tanımlayın: eksene uzaklık \(r\sin\theta\), düzleme uzaklık \(r|\cos\theta|\). \(\sin\theta\lt|\cos\theta|\Leftrightarrow\theta\lt45^\circ\) ya da \(\theta>135^\circ\): iki koni.</p></li>
+      <li class="step"><p>Koni içindeki olasılık (\(\int\sin^3\theta\,d\theta=-\cos\theta+\tfrac13\cos^3\theta\)):</p>\[ P_z=2\cdot\tfrac34\int_0^{\pi/4}\sin^3\theta\,d\theta=\tfrac32\Big[\big(-\tfrac1{\sqrt2}+\tfrac1{6\sqrt2}\big)-\big(-1+\tfrac13\big)\Big]=0{,}116 . \]</li>
+      <li class="step"><p>\(P_{xy}=0{,}884\): eksene yakın bulma olasılığı <b>daha küçük</b>, cevap (b). \(m=0\) olsaydı \(|\Theta|^2\propto\cos^2\theta\) ve \(P_z=0{,}646\): cevap (a) olurdu. Sorunun bütün bilgisi \(m\)'nin değerinde.</p></li>
+    </ol>
+  </div>
+
+  <div class="box mine"><span class="box-label">İki kâğıtta da</span>
+    <p>ÇS7'de iki sınavda da (a) işaretlendi. \(\sin\theta\)'yı “\(z\) yönü” ile eşleştirmek kolay bir hata; \(\theta\) eksenden ölçüldüğü için \(\sin\theta\) eksende sıfırdır. \(m=\pm1\) durumunun yoğunluğu \(z\) ekseni çevresinde bir simittir.</p>
+  </div>
+
+  <h3>Zeeman etkisi</h3>
+  <p>\(B\) alanında yörünge manyetik momenti \(\mu_z=-m_l\mu_B\) enerjiyi \(\Delta E=m_l\mu_BB\) kadar kaydırır (\(\mu_B=5{,}79\times10^{-5}\) eV/T). Bir p düzeyi üçe ayrılır; \(\Delta m_l=0,\pm1\) kuralıyla 2p → 1s çizgisi üç bileşene bölünür (normal Zeeman). Bu, \(m_l\)'nin fiziksel olarak ölçülebilir olduğunun kanıtıdır.</p>
+
+
+  <div class="quiz-set">
+    <h3>Kendini sına</h3>
+    <div class="quiz" data-answer="c">
+      <p class="quiz-q">Hidrojendeki bir elektron için hangi \((n,l,m_l,m_s)\) kümesi izinlidir? (Krane örnek sınav A2)</p>
+      <div class="quiz-opts"><button type="button" data-k="a">\((3,2,3,\tfrac12)\)</button><button type="button" data-k="b">\((3,3,2,-\tfrac12)\)</button><button type="button" data-k="c">\((3,1,0,-\tfrac12)\)</button><button type="button" data-k="d">\((2,1,1,0)\)</button></div>
+      <p class="quiz-why"><span class="verdict"></span>(a) \(|m_l|>l\); (b) \(l=n\); (d) \(m_s=0\) olamaz.</p>
+    </div>
+    <div class="quiz" data-answer="b">
+      <p class="quiz-q">Açısal kısmı \(\Theta=C\sin\theta\cos\theta\) olan bir durumda elektron en çok nerede bulunur? (Kavramsal B2)</p>
+      <div class="quiz-opts"><button type="button" data-k="a">\(z\) eksenine yakın</button><button type="button" data-k="b">Arada bir yerde (45° ve 135° çevresi)</button><button type="button" data-k="c">\(xy\) düzlemine yakın</button><button type="button" data-k="d">Bütün doğrultularda eşit</button></div>
+      <p class="quiz-why"><span class="verdict"></span>\(|\Theta|^2\propto\sin^22\theta\): eksende ve düzlemde sıfır, 45°'de en büyük.</p>
+    </div>
+    <div class="quiz" data-answer="d">
+      <p class="quiz-q">4f durumundaki (\(n=4,l=3\)) bir elektronun açısal momentum vektörünün \(z\) eksenine göre kaç olası doğrultusu vardır? (A8)</p>
+      <div class="quiz-opts"><button type="button" data-k="a">3</button><button type="button" data-k="b">4</button><button type="button" data-k="c">5</button><button type="button" data-k="d">7</button></div>
+      <p class="quiz-why"><span class="verdict"></span>\(2l+1=7\) farklı \(m_l\), yani yedi koni. \(n\) bu sayıyı etkilemez.</p>
+    </div>
+  </div>
+  <div class="ch-foot"><button type="button" class="btn done-btn" data-done="kuantum">Bu bölümü tamamladım</button><a href="#radyal">Sonraki: Radyal olasılık →</a></div>
+</section>
+
+
+<!-- ============================================================ 13 -->
+<section class="chapter" id="radyal" data-ch="radyal">
+  <header class="ch-head">
+    <p class="eyebrow"><span>Bölüm 13 · 2. ara sınav</span><span class="sess">Krane 7.4 · Sınav yuvası S3</span></p>
+    <h2>Radyal olasılık yoğunluğu ve olasılık hesabı</h2>
+    <p class="ch-lede">S3 iki sınavda da aynı tabloyla ve aynı iki integral formülüyle geldi: bir dalga fonksiyonundan bir kabuktaki olasılığı bulun. Puan, doğru yoğunluğu (\(r^2R^2\)) yazmakta ve integralin gerekip gerekmediğine karar vermekte.</p>
+  </header>
+
+  <h3>\(r^2\) çarpanı nereden gelir?</h3>
+  <p>Küresel koordinatlarda hacim elemanı \(dV=r^2\sin\theta\,dr\,d\theta\,d\phi\). Elektronu \(r\) ile \(r+dr\) arasındaki ince kabukta, <em>herhangi bir doğrultuda</em> bulma olasılığı, \(|\psi|^2dV\)'nin bütün açılar üzerinden integralidir. \(\Theta\) ve \(\Phi\) ayrı ayrı normalize olduğu için açısal integraller 1 verir:</p>
+  \[ P(r)\,dr=|R_{n,l}(r)|^2\,r^2\,dr . \]
+  <p>1s durumunda \(|\psi|^2\) çekirdekte en büyüktür, ama \(P(0)=0\): çekirdeğin çevresindeki kabukların hacmi \(4\pi r^2dr\) sıfıra gider. En olası yarıçap ise \(a_0\)'dır (Krane 7.12).</p>
+
+  <div class="tbl-wrap"><table class="tbl">
+    <thead><tr><th>Durum</th><th>\(R_{n,l}(r)\)</th><th>\(P(r)=r^2R^2\)</th><th>En olası \(r\)</th></tr></thead>
+    <tbody>
+      <tr><td>1s</td><td>\(\dfrac{2}{a_0^{3/2}}e^{-r/a_0}\)</td><td>\(\dfrac{4r^2}{a_0^3}e^{-2r/a_0}\)</td><td>\(a_0\)</td></tr>
+      <tr><td>2s</td><td>\(\dfrac{1}{(2a_0)^{3/2}}\Big(2-\dfrac r{a_0}\Big)e^{-r/2a_0}\)</td><td>\(\dfrac{r^2}{8a_0^3}\Big(2-\dfrac r{a_0}\Big)^2e^{-r/a_0}\)</td><td>\(5{,}24a_0\) (düğüm \(2a_0\))</td></tr>
+      <tr><td>2p</td><td>\(\dfrac{1}{\sqrt3(2a_0)^{3/2}}\dfrac r{a_0}e^{-r/2a_0}\)</td><td>\(\dfrac{r^4}{24a_0^5}e^{-r/a_0}\)</td><td>\(4a_0\)</td></tr>
+      <tr><td>3d</td><td>\(Ca_0^{-7/2}r^2e^{-r/3a_0}\)</td><td>\(C^2a_0^{-7}r^6e^{-2r/3a_0}\)</td><td>\(9a_0\)</td></tr>
+    </tbody>
+  </table></div>
+  <p>Kural: \(l=n-1\) durumlarında (1s, 2p, 3d, …) \(P(r)\propto r^{2n}e^{-2r/na_0}\) tek tepeli ve tepe tam Bohr yarıçapında, \(r=n^2a_0\). Radyal düğüm sayısı \(n-l-1\). Ortalama yarıçap \(\langle r\rangle=\tfrac{a_0}2\big[3n^2-l(l+1)\big]\): 1s için \(1{,}5a_0\) (7.30), 2p için \(5a_0\).</p>
+
+  <h3>Sınavdaki iki formül</h3>
+  \[ \int_0^\infty x^ne^{-cx}dx=\frac{n!}{c^{n+1}}\quad(7.3),\qquad \int x^ne^{-cx}dx=-\frac{e^{-cx}}c\Big(x^n+\frac{nx^{n-1}}c+\frac{n(n-1)x^{n-2}}{c^2}+\dots+\frac{n!}{c^n}\Big)\quad(7.4) \]
+  <p>(7.3) normalizasyon ve ortalama değerler içindir (sınırlar \(0\)–\(\infty\)). (7.4) sonlu bir aralıktaki olasılık içindir: ters türevi iki sınırda hesaplayıp çıkarın. Aralık çok darsa (\(\Delta r\ll a_0\)) ikisine de gerek yoktur: \(P\approx P(r)\Delta r\).</p>
+
+  <div class="derive">
+    <div class="derive-head"><span class="tag">Adım adım</span><h4>(7.4) ile tam integral: 1s elektronunu \(r\lt a_0\)'da bulma olasılığı</h4></div>
+    <ol class="steps">
+      <li class="step"><p>\(x=r/a_0\): \(P=\displaystyle\int_0^{a_0}\frac{4r^2}{a_0^3}e^{-2r/a_0}dr=4\int_0^1x^2e^{-2x}dx\).</p></li>
+      <li class="step"><p>(7.4), \(n=2\), \(c=2\): \(\int x^2e^{-2x}dx=-\dfrac{e^{-2x}}2\Big(x^2+x+\dfrac12\Big)\).</p></li>
+      <li class="step"><p>\(4\Big[-\dfrac{e^{-2x}}{2}\Big(x^2+x+\dfrac12\Big)\Big]_0^1=4\Big[-\dfrac{e^{-2}}2\cdot\dfrac52+\dfrac14\Big]=1-5e^{-2}=\boxed{0{,}323}\).</p></li>
+      <li class="step"><p>Yorum: en olası yarıçap \(a_0\) olsa da elektron zamanın yalnızca üçte birinde \(a_0\)'ın içindedir; dağılımın sağ kuyruğu uzundur.</p></li>
+    </ol>
+  </div>
+
+  <div class="derive">
+    <div class="derive-head"><span class="tag">Adım adım</span><h4>İki sınavın S3'ü: 2p elektronu ve dar aralıklar</h4></div>
+    <ol class="steps">
+      <li class="step"><p>Tablodan \(R_{21}\): \(P(r)=r^2R_{21}^2=\dfrac13\cdot\dfrac1{8a_0^3}\cdot\dfrac{r^2}{a_0^2}\cdot r^2e^{-r/a_0}=\dfrac{r^4e^{-r/a_0}}{24a_0^5}\). \((2a_0)^3=8a_0^3\); \(r^2\) çarpanını unutmayın: sonuç \(r^4\).</p></li>
+      <li class="step"><p><b>Güz 2025</b> (\(1{,}1a_0\)–\(1{,}101a_0\)): \(\Delta r=0{,}001a_0\). \(P\approx\dfrac{1{,}1^4e^{-1{,}1}}{24}(0{,}001)=2{,}03\times10^{-5}\).</p></li>
+      <li class="step"><p><b>Bahar 2026</b> (\(2a_0\)'ın iki yanında ε): birinci mertebede ikisi de \(P(2a_0)\varepsilon=\tfrac23e^{-2}\varepsilon/a_0=0{,}0902\,\varepsilon/a_0\). İkinci mertebede eğim karar verir: \(2a_0\) tepenin (\(4a_0\)) solunda, yoğunluk artıyor ⇒ \(P_{\text{out}}>P_{\text{in}}\), oran \(\approx1+\varepsilon/a_0\).</p></li>
+      <li class="step"><p>Tam ifade istenirse (7.4): \(\int x^4e^{-x}dx=-e^{-x}(x^4+4x^3+12x^2+24x+24)\); \(P_{\text{out}}=\tfrac1{24}\big[G(2)-G(2+\varepsilon/a_0)\big]\), \(G(x)=e^{-x}(x^4+\dots+24)\), \(G(2)=168e^{-2}\).</p></li>
+    </ol>
+  </div>
+
+  <div class="box mine"><span class="box-label">İki kâğıtta da</span>
+    <p>Güz'de \(|\psi|^2\) içine \(\cos^2\theta\) katıldı ve \(r^4\) yerine \(r^2\) integrali yazıldı; Bahar'da \((2a_0)^3\) yerine \(4a_0^3\) alındı ve yine \(r^2\) integrali yazıldı. Reçete: tablodan yalnızca \(R(r)\)'yi alın, karesini \(r^2\) ile çarpın, aralığın darlığına bakın.</p>
+  </div>
+
+
+  <div class="quiz-set">
+    <h3>Kendini sına</h3>
+    <div class="quiz" data-answer="a">
+      <p class="quiz-q">Kalınlığı aynı iki ince kabuk: 2p elektronu için \(4a_0\)'daki olasılığın \(2a_0\)'dakine oranı? (Örnek sınav C1)</p>
+      <div class="quiz-opts"><button type="button" data-k="a">\(16e^{-2}\approx2{,}17\)</button><button type="button" data-k="b">\(4\)</button><button type="button" data-k="c">\(2e^{-1}\approx0{,}74\)</button><button type="button" data-k="d">\(1\)</button></div>
+      <p class="quiz-why"><span class="verdict"></span>\(P\propto r^4e^{-r/a_0}\): \(2^4e^{-2}\). \(4a_0\) tepedir.</p>
+    </div>
+    <div class="quiz" data-answer="c">
+      <p class="quiz-q">1s durumunda \(|\psi|^2\) çekirdekte en büyük olduğu hâlde radyal olasılık \(P(r)\) neden \(r=0\)'da sıfırdır?</p>
+      <div class="quiz-opts"><button type="button" data-k="a">Çekirdeğin içinde Schrödinger denklemi geçersiz</button><button type="button" data-k="b">Dalga fonksiyonu orada sıfır</button><button type="button" data-k="c">Kabuğun hacmi \(4\pi r^2dr\) sıfıra gider</button><button type="button" data-k="d">Elektronun açısal momentumu onu dışarı iter</button></div>
+      <p class="quiz-why"><span class="verdict"></span>\(P(r)=r^2|R|^2\): yoğunluk büyük ama hacim yok. 1s'de \(l=0\), merkezcil engel de yok.</p>
+    </div>
+    <div class="quiz" data-answer="b">
+      <p class="quiz-q">3p durumunun (\(n=3,l=1\)) kaç radyal düğümü var?</p>
+      <div class="quiz-opts"><button type="button" data-k="a">0</button><button type="button" data-k="b">1</button><button type="button" data-k="c">2</button><button type="button" data-k="d">3</button></div>
+      <p class="quiz-why"><span class="verdict"></span>\(n-l-1=1\). (\(R_{31}\propto r(6-r/a_0)e^{-r/3a_0}\): düğüm \(6a_0\)'da.)</p>
+    </div>
+  </div>
+  <div class="ch-foot"><button type="button" class="btn done-btn" data-done="radyal">Bu bölümü tamamladım</button><a href="#cokelektron">Sonraki: Çok elektronlu atomlar →</a></div>
+</section>
+
+
+<!-- ============================================================ 14 -->
+<section class="chapter" id="cokelektron" data-ch="cokelektron">
+  <header class="ch-head">
+    <p class="eyebrow"><span>Bölüm 14 · 2. ara sınav</span><span class="sess">Krane 8.1–8.6 · Sınav yuvası ÇS</span></p>
+    <h2>Çok elektronlu atomlar: Pauli ilkesi, periyodik tablo ve X ışınları</h2>
+    <p class="ch-lede">İki sınavda ayrı bir soru olarak çıkmadı, ama kuantum sayısı saymak S2'nin ve çoktan seçmelilerin dili. Eğitmen kitabının bu bölüm için dokuz çoktan seçmelisi var; birinin gelmesi olası.</p>
+  </header>
+
+  <h3>Pauli dışarlama ilkesi</h3>
+  <p>Bir atomda iki elektron aynı \((n,l,m_l,m_s)\) kümesine sahip olamaz. Sonuç olarak bir alt kabuk en çok \(2(2l+1)\), bir kabuk en çok \(2n^2\) elektron alır. Pauli ilkesi olmasaydı bütün elektronlar 1s'ye iner ve kimya olmazdı. İlke, yarım tam sayı spinli bütün parçacıklar (fermiyonlar) için geçerlidir; Bölüm 15'teki Fermi–Dirac istatistiğinin kökü budur.</p>
+
+  <h3>Doldurma sırası, perdeleme ve etkin yük</h3>
+  <p>Çok elektronlu atomda enerji yalnızca \(n\)'ye değil \(l\)'ye de bağlıdır: iç elektronlar çekirdeği perdeler ve düşük \(l\)'li yörüngeler (s) çekirdeğe daha çok “sızar”, daha büyük etkin yük görür. Bu yüzden 3s \(\lt\) 3p \(\lt\) 3d ve 4s, 3d'den önce dolar:</p>
+  <p class="mono" style="font-size:.92rem">1s · 2s · 2p · 3s · 3p · 4s · 3d · 4p · 5s · 4d · 5p · 6s · 4f · 5d · 6p · …</p>
+  <p>Dış elektronun bağlanma enerjisi \(E=-13{,}6\ \text{eV}\,Z_{\text{etk}}^2/n^2\) ile etkin yüke çevrilir. Sodyum 3s: \(Z_{\text{etk}}=1{,}84\); aynı elektron 4f'ye taşınınca \(1{,}00\) (Krane 8.21): f yörüngesi neredeyse hiç sızmaz, çekirdek + 10 elektron \(+e\) gibi görünür.</p>
+  <p><b>Hund kuralı:</b> dolmamış bir alt kabukta elektronlar önce farklı \(m_l\)'lere, aynı spinle yerleşir; toplam \(m_s\) en büyük olur. Azot \(2p^3\): \((2,1,+1,+\tfrac12),(2,1,0,+\tfrac12),(2,1,-1,+\tfrac12)\). Oksijen \(2p^4\): üç ↑ ve bir ↓, toplam \(m_s=1\) (örnek sınav A7).</p>
+
+  <div class="tbl-wrap"><table class="tbl">
+    <thead><tr><th>Element</th><th class="c">\(Z\)</th><th>Yapılanma</th><th>Not</th></tr></thead>
+    <tbody>
+      <tr><td>Be</td><td class="c">4</td><td>\(1s^22s^2\)</td><td>en küçük uyarma 2s → 2p (≈ 3 eV)</td></tr>
+      <tr><td>Ne</td><td class="c">10</td><td>\(1s^22s^22p^6\)</td><td>kapalı kabuk; uyarma 2p → 3s (≈ 17 eV)</td></tr>
+      <tr><td>Na</td><td class="c">11</td><td>\([\text{Ne}]\,3s^1\)</td><td>iyonlaşma 5,14 eV; 3s, 3p'den alçak (A2)</td></tr>
+      <tr><td>Fe</td><td class="c">26</td><td>\([\text{Ar}]\,4s^23d^6\)</td><td>4s önce dolar</td></tr>
+      <tr><td>Zn</td><td class="c">30</td><td>\([\text{Ar}]\,4s^23d^{10}\)</td><td>Kα = 8,6 keV</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Periyodik tablonun biçimi</h3>
+  <p>Satır uzunlukları 2, 8, 8, 18, 18, 32: her satır yeni bir s alt kabuğuyla başlar ve bir soy gazla (kapalı p alt kabuğu) biter. Soy gazların iyonlaşma enerjisi en büyük, alkalilerinki en küçüktür. Spin olmasaydı her durum tek elektron alırdı ve ikinci satırda 4 element olurdu (A3). Lantanitlerin kimyasının neredeyse aynı olması, değişen elektronların içteki 4f'de, kimyayı belirleyen 6s'nin dışarıda kalmasındandır (kavramsal B1).</p>
+
+  <h3>İç elektronlar: X ışınları ve Moseley yasası</h3>
+  <p>Hızlı bir elektron 1s'den bir elektron sökerse, üst kabuktan bir elektron boşluğa düşer ve bir X ışını fotonu yayılır: 2 → 1 Kα, 3 → 1 Kβ, 3 → 2 Lα. Düşen 2p elektronu, kalan tek 1s elektronunun perdelediği yaklaşık \((Z-1)e\) yükü görür.</p>
+
+  <div class="derive">
+    <div class="derive-head"><span class="tag">Adım adım</span><h4>Moseley yasası ve 8585 eV'lik Kα (örnek sınav C1)</h4></div>
+    <ol class="steps">
+      <li class="step"><p>Bohr enerjilerini \(Z\) yerine \(Z-1\) ile yazın: \(E_{K\alpha}\approx13{,}6\ \text{eV}\,(Z-1)^2\Big(1-\dfrac14\Big)=10{,}2\ \text{eV}\,(Z-1)^2\). Yani \(\sqrt f\propto Z-1\): Moseley'nin doğrusu.</p></li>
+      <li class="step"><p>\(E_{K\alpha}=8585\) eV ⇒ \((Z-1)^2=842\), \(Z-1=29\), \(\boxed{Z=30}\) (çinko).</p></li>
+      <li class="step"><p>Kβ: \(13{,}6(29)^2(1-\tfrac19)=10{,}2\) keV. Genel oran \(E_{K\beta}/E_{K\alpha}=\dfrac{8/9}{3/4}=1{,}19\) (A4: \(1{,}2E\)). Sıralama Lα \(\lt\) Kα \(\lt\) Kβ (A5).</p></li>
+      <li class="step"><p>“1” yaklaşıktır: 1s boşluğu yanında kalan elektron her zaman tam içeride değildir. L serisinde perde çok daha büyüktür (≈ 7,4): \(\sqrt f\)–\(Z\) doğrusu \(x\) eksenini 1'den çok büyük bir değerde keser (kavramsal B3).</p></li>
+    </ol>
+  </div>
+
+  <h3>Açısal momentumların toplanması (kısaca)</h3>
+  <p>Birden çok elektronun yörünge ve spin açısal momentumları toplanır: \(\vec L=\sum\vec l_i\), \(\vec S=\sum\vec s_i\), \(\vec J=\vec L+\vec S\). Kapalı alt kabukların toplam \(L\) ve \(S\)'si sıfırdır; atomun açısal momentumunu yalnızca açık kabuktaki elektronlar belirler. Toplam \(m_s\) ve \(m_l\) sayma soruları (8.3, 8.20) bunun basit yüzüdür: “en büyük toplam \(m_s\)” için Pauli'ye uyarak spinleri hizalayın.</p>
+
+  <div class="quiz-set">
+    <h3>Kendini sına</h3>
+    <div class="quiz" data-answer="c">
+      <p class="quiz-q">\(Z=17\) olan elementin Kα dalga boyu \(\lambda\). Kα dalga boyu \(4\lambda\) olan elementin atom numarası? (Örnek sınav A1)</p>
+      <div class="quiz-opts"><button type="button" data-k="a">3</button><button type="button" data-k="b">7</button><button type="button" data-k="c">9</button><button type="button" data-k="d">33</button></div>
+      <p class="quiz-why"><span class="verdict"></span>\(\lambda\propto1/(Z-1)^2\): \((Z-1)^2=16^2/4\Rightarrow Z-1=8\), \(Z=9\).</p>
+    </div>
+    <div class="quiz" data-answer="a">
+      <p class="quiz-q">Sodyumun (11 elektron) temel durumunda değerlik elektronu neden 3p'ye değil 3s'ye girer? (A2)</p>
+      <div class="quiz-opts"><button type="button" data-k="a">3s, 3p'den daha düşük enerjilidir</button><button type="button" data-k="b">3p zaten doludur</button><button type="button" data-k="c">3s yörüngesi daha az yer kaplar</button><button type="button" data-k="d">3s yörüngesi her zaman çekirdeğe 3p'den yakındır</button></div>
+      <p class="quiz-why"><span class="verdict"></span>3s çekirdeğe daha çok sızar, daha büyük etkin yük görür, enerjisi daha düşüktür. (d) “her zaman” yüzünden yanlış: 3s'nin dış tepesi 3p'ninkinden uzaktadır.</p>
+    </div>
+    <div class="quiz" data-answer="b">
+      <p class="quiz-q">Oksijenin dört 2p elektronunun \(z\) spin bileşenlerinin Pauli ilkesine uyan en büyük toplamı? (A9)</p>
+      <div class="quiz-opts"><button type="button" data-k="a">\(+2\hbar\)</button><button type="button" data-k="b">\(+\hbar\)</button><button type="button" data-k="c">\(+\tfrac32\hbar\)</button><button type="button" data-k="d">\(0\)</button></div>
+      <p class="quiz-why"><span class="verdict"></span>Üç \(m_l\) yerine üç ↑, dördüncü elektron mecburen ↓: \(\tfrac32-\tfrac12=1\).</p>
+    </div>
+  </div>
+  <div class="ch-foot"><button type="button" class="btn done-btn" data-done="cokelektron">Bu bölümü tamamladım</button><a href="#istatistik">Sonraki: İstatistik fizik →</a></div>
+</section>
+
+
+<!-- ============================================================ 15 -->
+<section class="chapter" id="istatistik" data-ch="istatistik">
+  <header class="ch-head">
+    <p class="eyebrow"><span>Bölüm 15 · 2. ara sınav</span><span class="sess">Krane 10.1–10.7 · Sınav yuvası S4, ÇS</span></p>
+    <h2>İstatistik fizik: mikrodurumlar, Boltzmann çarpanı ve kuantum dağılımları</h2>
+    <p class="ch-lede">İki sınavın S4'ü ve Bahar'ın ÇS8–9'u buradan. Üç araç yetiyor: mikrodurum saymak, \(g\,e^{-E/kT}\) ve durum yoğunluğu. Hepsinde gizli değişken aynı: <b>spin</b>.</p>
+  </header>
+
+  <h3>Makrodurum, mikrodurum ve eşit olasılık</h3>
+  <p>\(N\) parçacık \(Q\) birim enerjiyi paylaşsın. <b>Makrodurum</b>: kaç parçacığın hangi enerjide olduğu (örneğin “biri 3 birim, ikisi 0”). <b>Mikrodurum</b>: hangi parçacığın hangi enerjide olduğu. Temel varsayım: <em>bütün mikrodurumlar eşit olasılıklıdır</em>. Bir makrodurumun olasılığı mikrodurum sayısıyla (çokluk \(W\)) orantılıdır. Ayırt edilebilir (klasik) parçacıklar için:</p>
+  \[ W=\frac{N!}{N_0!\,N_1!\,N_2!\cdots},\qquad W_{\text{toplam}}=\frac{(N+Q-1)!}{Q!\,(N-1)!},\qquad p(E)=\frac{\sum_iN_i(E)\,W_i}{N\sum_iW_i}. \]
+  <p>Üç parçacık, üç birim (Krane 10.1): \(\{3,0,0\}\), \(\{2,1,0\}\), \(\{1,1,1\}\) makrodurumlarının çoklukları 3, 6, 1; toplam 10. \(p(0)=0{,}4\), \(p(1)=0{,}3\), \(p(2)=0{,}2\), \(p(3)=0{,}1\): enerji arttıkça olasılık üstel gibi azalır. Bu, Boltzmann çarpanının çekirdeğidir.</p>
+
+  <h3>Özdeş kuantum parçacıkları: bozon ve fermiyon</h3>
+  <p>Kuantum mekaniğinde özdeş parçacıklar <b>ayırt edilemez</b>: “1. parçacık 3 birim” ile “2. parçacık 3 birim” aynı durumdur. Her makrodurum tek bir kuantum durumudur. Spin ikinci farkı getirir:</p>
+  <dl class="kv">
+    <dt>Bozon</dt><dd>Tam sayı spin (foton, alfa, \(^4\)He). Bir durumda istediği kadar parçacık olabilir. Bose–Einstein istatistiği.</dd>
+    <dt>Fermiyon</dt><dd>Yarım tam sayı spin (elektron, proton, nötron). Pauli: her kuantum durumunda en çok bir parçacık; spin-1/2'de her enerji düzeyinde iki durum (↑, ↓). Fermi–Dirac istatistiği.</dd>
+  </dl>
+
+  <div class="derive">
+    <div class="derive-head"><span class="tag">Adım adım</span><h4>Bahar 2026 ÇS8–9: üç parçacık, üç birim, spin 0 ve spin 1/2</h4></div>
+    <ol class="steps">
+      <li class="step"><p>Makrodurumlar \(\{3,0,0\},\{2,1,0\},\{1,1,1\}\). Soru “bir parçacığın 3 birimi var” olasılığını, yani \(\{3,0,0\}\)'ın olasılığını soruyor.</p></li>
+      <li class="step"><p><b>Spin 0:</b> düzey başına tek durum, sınır yok, her makrodurum tek durum. \(P=1/3\).</p></li>
+      <li class="step"><p><b>Spin 1/2:</b> \(\{1,1,1\}\) yasak (bir düzeyde üç parçacık). Spin yönlerini sayın: \(\{3,0,0\}\)'da \(E=0\)'daki çift ↑↓ zorunlu, \(E=3\)'teki ↑ ya da ↓ ⇒ 2 durum; \(\{2,1,0\}\)'da her düzeyde 2 seçenek ⇒ 8 durum. \(P=2/10=1/5\).</p></li>
+      <li class="step"><p>Krane'in Tablo 10.3 kısayolu spini yalnızca “düzey başına en çok iki” sınırı olarak kullanır ve her izinli makrodurumu bir kez sayar: o zaman \(P=1/2\). Hocanın bozon sorusunda özellikle spin-<b>0</b> seçmesi spin durumlarını saydığını gösteriyor; sınavda varsayımınızı bir satırla yazın.</p></li>
+    </ol>
+  </div>
+
+
+  <h3>Boltzmann çarpanı ve dejenerelik</h3>
+  <p>Büyük bir sistemle ısıl dengedeki bir atomun enerjisi \(E\) olan <em>belirli bir durumda</em> bulunma olasılığı \(\propto e^{-E/kT}\). Bir düzeyde \(g\) durum varsa (dejenerelik) düzeyin nüfusu:</p>
+  \[ N(E)\propto g(E)\,e^{-E/kT},\qquad \frac{N_2}{N_1}=\frac{g_2}{g_1}\,e^{-(E_2-E_1)/kT},\qquad kT(300\ \text{K})=0{,}0259\ \text{eV}\approx\tfrac1{40}\ \text{eV}. \]
+  <p>Dejenerelik bazen açıkça verilir (Güz S4: \(g\propto n^2\)), bazen harflerin içine gizlenir: bir p düzeyi \(2l+1=3\) katlıdır (örnek sınav C2: 6000 K'de uyarılmış p durumunun olasılığı 0,21; dejenereliği unutan 0,08 bulur). Yüksek sıcaklıkta oran \(g_2/g_1\)'e, düşük sıcaklıkta sıfıra gider.</p>
+
+  <div class="derive">
+    <div class="derive-head"><span class="tag">Adım adım</span><h4>Güz 2025 S4: \(g_n=n^2\), \(E_1=1{,}00\) eV</h4></div>
+    <ol class="steps">
+      <li class="step"><p>400 K, \(kT=0{,}03447\) eV. \(N_2/N_1=4e^{-\Delta_{21}/kT}=\tfrac12\Rightarrow\Delta_{21}=kT\ln8=0{,}0717\) eV ⇒ \(E_2=1{,}072\) eV.</p></li>
+      <li class="step"><p>\(N_3/N_2=\tfrac94e^{-\Delta_{32}/kT}=1\Rightarrow\Delta_{32}=kT\ln\tfrac94=0{,}0280\) eV ⇒ \(E_3=1{,}100\) eV.</p></li>
+      <li class="step"><p>800 K: \(\dfrac{N_2}{N_3}=\dfrac49\Big(\dfrac94\Big)^{400/800}=\dfrac49\cdot\dfrac32=\dfrac23\). (a)'nın sayıları gerekmez; yalnızca “400 K'de oran 1” bilgisi.</p></li>
+    </ol>
+  </div>
+
+
+  <h3>Durum yoğunluğu</h3>
+  <p>\(g(E)\,dE\): \(E\) ile \(E+dE\) arasında <em>mevcut</em> (dolu ya da boş) durum sayısı (Güz ÇS8). Kutudaki duran dalgaları \(k\) uzayında sayarak bulunur; spin çarpanı \(2s+1\) her zaman içindedir:</p>
+  \[ g_{3B}(E)=(2s+1)\frac{4\pi\sqrt2\,V\,m^{3/2}}{h^3}E^{1/2},\qquad g_{2B}(E)=(2s+1)\frac{mA}{2\pi\hbar^2}\ (\text{sabit}),\qquad g_{\text{foton}}\propto E^2 . \]
+  <p>Bahar S4'teki “durum yoğunluğu enerjiden bağımsız elektron gazı” iki boyutlu gazdır (Krane 10.9). Bir hâldeki parçacık sayısı \(N(E)\,dE=g(E)\,f(E)\,dE\): durum yoğunluğu × doluluk olasılığı.</p>
+
+  <h3>Üç dağılım fonksiyonu</h3>
+  \[ f_{\text{MB}}=Ae^{-E/kT},\qquad f_{\text{BE}}=\frac{1}{Ae^{E/kT}-1},\qquad f_{\text{FD}}=\frac{1}{e^{(E-E_F)/kT}+1} . \]
+  <ul>
+    <li><b>Ne zaman klasik?</b> Parçacıklar arası ortalama uzaklık de Broglie dalga boyundan büyükse (örnek sınav A4): oda sıcaklığında gazlar. Metaldeki elektronlar, beyaz cüceler ve sıvı helyum kuantumdur.</li>
+    <li><b>Fotonlar</b> BE'dir ve sayıları korunmaz (\(A=1\)): Planck yasası, enerji tayfının tepesi \(2{,}82kT\)'de (10.22).</li>
+    <li><b>FD</b> \(T=0\)'da basamak: \(E_F\)'nin altı tam dolu, üstü boş. Oda sıcaklığında basamak yalnızca \(\sim4kT\approx0{,}1\) eV genişliğinde yumuşar (10.35).</li>
+  </ul>
+
+  <h3>Fermi enerjisi ve \(T=0\)'daki ortalama enerji</h3>
+  <p>\(T=0\)'da \(N\) fermiyon en alttan başlayarak her duruma birer birer yerleşir; son dolan durumun enerjisi \(E_F\). \(N=\int_0^{E_F}g\,dE\) ve \(E_m=\frac1N\int_0^{E_F}E\,g\,dE\):</p>
+  <div class="tbl-wrap"><table class="tbl">
+    <thead><tr><th>Gaz</th><th>\(E_F\)</th><th>\(E_m(T=0)\)</th><th>Spin \(2s+1\) iki katına çıkarsa</th></tr></thead>
+    <tbody>
+      <tr><td>3B (metal)</td><td>\(\dfrac{\hbar^2}{2m}\Big(\dfrac{6\pi^2n}{2s+1}\Big)^{2/3}\)</td><td>\(\tfrac35E_F\)</td><td>\(E_m\times2^{-2/3}\)</td></tr>
+      <tr><td>2B (sabit \(g\))</td><td>\(N/g\)</td><td>\(\tfrac12E_F\)</td><td>\(E_m\times\tfrac12\) (Bahar S4b)</td></tr>
+      <tr><td>Bozon (her boyut)</td><td>yok</td><td>en alçak durum (\(\approx0\))</td><td>değişmez (Bahar S4a)</td></tr>
+    </tbody>
+  </table></div>
+  <p>Spin-1/2 için \(6\pi^2n/2=3\pi^2n\): bilinen \(E_F=\frac{\hbar^2}{2m}(3\pi^2n)^{2/3}\). Bakırda 7,0 eV, magnezyumda 7,1 eV (10.24): \(kT\)'den yüzlerce kat büyük.</p>
+
+  <div class="box exam"><span class="box-label">Bahar 2026 S4 tek paragrafta</span>
+    <p>Sabit durum yoğunluğunda elektronlar için \(E_m=E_F/2=N/2g\), \(g=2g_0\). <b>(a) Spin 1:</b> parçacıklar bozon olur, Pauli kalkar, \(T=0\)'da hepsi en alçak duruma iner: ortalama enerji 0. <b>(b) Spin 3/2:</b> hâlâ fermiyon ama düzey başına 4 yer, \(g\) iki katı: \(E_F\) ve ortalama enerji yarıya iner, \(E_m/2\). Gerekçesiz ifade puan almıyordu: “neden” cümlesi (Pauli var/yok, yer sayısı) şart.</p>
+  </div>
+
+  <div class="quiz-set">
+    <h3>Kendini sına</h3>
+    <div class="quiz" data-answer="c">
+      <p class="quiz-q">Bir kaptaki foton “gazında” enerjinin fotonlar arasında paylaşımı hangi istatistikle betimlenir? (Örnek sınav A3)</p>
+      <div class="quiz-opts"><button type="button" data-k="a">Maxwell–Boltzmann</button><button type="button" data-k="b">Fermi–Dirac</button><button type="button" data-k="c">Bose–Einstein</button><button type="button" data-k="d">Hiçbiri</button></div>
+      <p class="quiz-why"><span class="verdict"></span>Foton spini 1: bozon. Planck yasası BE dağılımının \(A=1\) hâlidir.</p>
+    </div>
+    <div class="quiz" data-answer="a">
+      <p class="quiz-q">0 K'deki bir metal parçasındaki elektronların ortalama enerjisi \(E\). Elektronların spini 1/2 yerine 1 olsaydı ortalama enerji ne olurdu? (Kavramsal B1)</p>
+      <div class="quiz-opts"><button type="button" data-k="a">\(E\)'den küçük</button><button type="button" data-k="b">\(E\)'ye eşit</button><button type="button" data-k="c">\(E\)'den büyük</button><button type="button" data-k="d">Sonsuz</button></div>
+      <p class="quiz-why"><span class="verdict"></span>Spin-1 parçacıklar bozondur; Pauli yok, hepsi en alçak duruma iner. Bahar S4(a)'nın çekirdeği.</p>
+    </div>
+    <div class="quiz" data-answer="b">
+      <p class="quiz-q">İki düzey: temel durum dejenere değil, 0,25 eV yukarıdaki düzey 3 katlı. 960 K'de (\(kT=0{,}0827\) eV) uyarılmış düzeydeki kesir? (Krane 10.12)</p>
+      <div class="quiz-opts"><button type="button" data-k="a">0,046</button><button type="button" data-k="b">0,127</button><button type="button" data-k="c">0,25</button><button type="button" data-k="d">0,75</button></div>
+      <p class="quiz-why"><span class="verdict"></span>\(N_1/N_0=3e^{-3{,}02}=0{,}146\); kesir \(0{,}146/1{,}146=0{,}127\). (a) dejenereliği unutanın cevabı.</p>
+    </div>
+  </div>
+  <div class="ch-foot"><button type="button" class="btn done-btn" data-done="istatistik">Bu bölümü tamamladım</button><a href="#ozet">Sonraki: Formül kartı →</a></div>
 </section>
 
 
@@ -1410,8 +1917,9 @@ body.nav-lock { overflow: hidden; }
   <header class="ch-head">
     <p class="eyebrow"><span>Özet</span><span class="sess">Kopya kâğıdına geçirilecekler</span></p>
     <h2>Formül kartı</h2>
-    <p class="ch-lede">İki sınavın yönergesi kopya kâğıdına izin veriyor. Aşağıdaki kartlar sınavda gerçekten kullanılan formüllerin tamamı; sabitler eV birimlerinde.</p>
+    <p class="ch-lede">Dört sınavın da yönergesi kopya kâğıdına izin veriyordu. Kartlar iki grupta: 1. ara sınav (Krane 2–5) ve 2. ara sınav (Krane 6–10). Sabitler eV birimlerinde.</p>
   </header>
+  <h3>1. ara sınav kartları</h3>
   <div class="cards">
     <div class="card"><h5>Sabitler · eV dünyası</h5>
       \[ hc=1240\ \text{eV·nm}=1240\ \text{MeV·fm} \]
@@ -1458,8 +1966,45 @@ body.nav-lock { overflow: hidden; }
       \[ T\approx16\frac{E}{U_0}\Big(1-\frac{E}{U_0}\Big)e^{-2\kappa L} \]
       \[ R_{\text{basamak}}=\Big(\frac{k_0-k_1}{k_0+k_1}\Big)^2\ (E>U_0) \]</div>
   </div>
+
+  <h3>2. ara sınav kartları</h3>
+  <div class="cards">
+    <div class="card"><h5>Rutherford saçılması</h5>
+      \[ d=\frac{zZe^2}{4\pi\varepsilon_0K},\quad \frac{e^2}{4\pi\varepsilon_0}=1{,}44\ \text{MeV·fm} \]
+      \[ b=\frac d2\cot\frac\theta2,\quad r_{\min}=\frac d2\Big(1+\frac1{\sin(\theta/2)}\Big) \]
+      \[ f_{>\theta}=nt\pi b^2,\quad N(\theta)\propto\frac{(zZ)^2}{K^2\sin^4(\theta/2)} \]</div>
+    <div class="card"><h5>Bohr modeli · hidrojen benzeri</h5>
+      \[ r_n=\frac{n^2}{Z}a_0,\quad v_n=\frac{Z\alpha c}{n},\quad E_n=-13{,}6\ \text{eV}\,\frac{Z^2}{n^2} \]
+      \[ \frac1\lambda=Z^2R_\infty\Big(\frac1{n_s^2}-\frac1{n_i^2}\Big),\quad mvr=n\hbar \]
+      \[ a_0=0{,}0529\ \text{nm},\ R_\infty=1{,}097\times10^7\ \text{m}^{-1},\ \alpha=\tfrac1{137} \]
+      <p>\(K=-E\), \(U=2E\); Lyman sınırı 91,2 nm; \(\mu=mM/(m+M)\).</p></div>
+    <div class="card"><h5>Kuantum sayıları</h5>
+      \[ l=0,\dots,n-1,\quad m_l=-l,\dots,l,\quad m_s=\pm\tfrac12 \]
+      \[ |\vec L|=\sqrt{l(l+1)}\hbar,\quad L_z=m_l\hbar,\quad \cos\theta_L=\frac{m_l}{\sqrt{l(l+1)}} \]
+      <p>Alt kabuk \(2(2l+1)\), kabuk \(2n^2\). Foton: \(\Delta l=\pm1\), \(\Delta m_l=0,\pm1\). Hidrojende \(E\) yalnızca \(n\)'ye bağlı.</p></div>
+    <div class="card"><h5>Hidrojen dalga fonksiyonları</h5>
+      \[ R_{10}=\frac{2}{a_0^{3/2}}e^{-r/a_0},\quad R_{21}=\frac{1}{\sqrt3(2a_0)^{3/2}}\frac r{a_0}e^{-r/2a_0} \]
+      \[ R_{20}=\frac{1}{(2a_0)^{3/2}}\Big(2-\frac r{a_0}\Big)e^{-r/2a_0} \]
+      \[ \Theta_{00}=\tfrac1{\sqrt2},\ \Theta_{10}=\sqrt{\tfrac32}\cos\theta,\ \Theta_{1,\pm1}=\mp\tfrac{\sqrt3}2\sin\theta,\ \Phi=\tfrac{e^{im_l\phi}}{\sqrt{2\pi}} \]</div>
+    <div class="card"><h5>Radyal olasılık</h5>
+      \[ P(r)=r^2R^2,\quad P\approx P(r)\Delta r\ (\Delta r\ll a_0) \]
+      \[ \int_0^\infty x^ne^{-cx}dx=\frac{n!}{c^{n+1}},\quad \langle r\rangle=\frac{a_0}2\big[3n^2-l(l+1)\big] \]
+      <p>2p: \(P=\dfrac{r^4e^{-r/a_0}}{24a_0^5}\). \(l=n-1\) için tepe \(r=n^2a_0\). Düğüm \(n-l-1\). Yön sorulmuyorsa açısal kısım yok.</p></div>
+    <div class="card"><h5>Çok elektronlu atomlar</h5>
+      \[ E_{K\alpha}\approx10{,}2\ \text{eV}\,(Z-1)^2,\quad \frac{E_{K\beta}}{E_{K\alpha}}\approx1{,}19 \]
+      \[ E=-13{,}6\ \text{eV}\,\frac{Z_{\text{etk}}^2}{n^2} \]
+      <p>Pauli: aynı \((n,l,m_l,m_s)\) yok. Hund: toplam \(m_s\) en büyük. Sıra 1s 2s 2p 3s 3p 4s 3d 4p.</p></div>
+    <div class="card"><h5>Sayma ve Boltzmann</h5>
+      \[ W=\frac{N!}{N_0!N_1!\cdots},\quad W_{\text{top}}=\frac{(N+Q-1)!}{Q!(N-1)!} \]
+      \[ \frac{N_2}{N_1}=\frac{g_2}{g_1}e^{-(E_2-E_1)/kT},\quad kT_{300\,\text{K}}=0{,}0259\ \text{eV} \]
+      <p>Özdeş parçacık: her makrodurum bir durum. Bozon sınırsız; spin-1/2 fermiyon düzey başına ↑↓. p düzeyi \(g=3\).</p></div>
+    <div class="card"><h5>Kuantum dağılımları</h5>
+      \[ f_{\text{BE}}=\frac{1}{Ae^{E/kT}-1},\quad f_{\text{FD}}=\frac{1}{e^{(E-E_F)/kT}+1} \]
+      \[ g_{2B}=(2s+1)\frac{mA}{2\pi\hbar^2},\quad E_F=\frac{\hbar^2}{2m}(3\pi^2n)^{2/3}\ (3B,\ s=\tfrac12) \]
+      <p>\(T=0\): \(E_m=\tfrac35E_F\) (3B), \(\tfrac12E_F\) (sabit \(g\)); bozonlar en alçak durumda. Foton tepe \(2{,}82kT\).</p></div>
+  </div>
   <div class="ch-foot"><button type="button" class="btn done-btn" data-done="ozet">Özeti gözden geçirdim</button><a href="#postulat">Başa dön ↑</a></div>
-  <footer class="end">Kaynaklar: K. S. Krane, <em>Modern Physics</em>, 3. baskı (Wiley, 2012) ve eğitmen el kitabındaki örnek sınav soruları; PHYS 202 Güz 2025 (5 Kasım) ve Bahar 2026 (2 Nisan) 1. ara sınavları. Bütün sayısal sonuçlar ayrıca hesaplanarak kontrol edildi.</footer>
+  <footer class="end">Kaynaklar: K. S. Krane, <em>Modern Physics</em>, 3. baskı (Wiley, 2012) ve eğitmen el kitabındaki örnek sınav soruları; PHYS 202 Güz 2025 (5 Kasım, 10 Aralık) ve Bahar 2026 (2 Nisan, 12 Mayıs) ara sınavları. Bütün sayısal sonuçlar ayrıca hesaplanarak kontrol edildi.</footer>
 </section>
   </main>
 </div>
@@ -2383,6 +2928,7 @@ const gam = b => 1 / Math.sqrt(1 - b * b);
   };
   S.onDraw = lab.draw; register(lab); lab.draw();
 })();
+
 
 </script>
 <script>
