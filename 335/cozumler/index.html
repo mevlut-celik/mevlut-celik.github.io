@@ -438,7 +438,7 @@ body.nav-lock { overflow: hidden; }
     <ul>
       <li><a href="../" data-key="home"><b>Giriş</b><span>Üç sayfanın özeti</span></a></li>
       <li><a href="../notlar/" data-key="notlar"><b>Klasik Mekanik Defteri</b><span>Ders notları · 19 simülasyon</span></a></li>
-      <li><a href="../cozumler/" data-key="cozumler"><b>Çözüm Defteri</b><span>51 soru · çıkmış sınavlar</span></a></li>
+      <li><a href="../cozumler/" data-key="cozumler"><b>Çözüm Defteri</b><span>72 soru · çıkmış sınavlar</span></a></li>
       <li><a href="../kit/" data-key="kit"><b>Yöntem Kiti</b><span>16 yöntem · 8 tablo · plan</span></a></li>
     </ul>
     <p class="nav-foot"><a href="/">mevlut-celik.github.io</a></p>
@@ -452,7 +452,7 @@ body.nav-lock { overflow: hidden; }
     <div>
       <p class="eyebrow"><span>ODTÜ PHYS 335</span><span>Güz 2026–27</span><span>Thornton &amp; Marion</span></p>
       <h1>PHYS 335 <i>Çözüm Defteri</i></h1>
-      <p class="lede">“Complete Problem Book” içindeki her konudan seçilmiş sorular ve 2024–2025 çıkmış ara sınav soruları, Türkçe ve adım adım çözümleriyle. Kitap çözümleri bilerek vermiyor; buradakileri ben yazdım ve sayısal sonuçları ayrıca kontrol ettim.</p>
+      <p class="lede">“Complete Problem Book” içindeki her konudan seçilmiş sorular, 2024–2025 çıkmış 1. ve 2. ara sınav soruları, 8 Aralık 2026 recitation'ı ve derste türetilen örnekler, Türkçe ve adım adım çözümleriyle. Kitap çözümleri bilerek vermiyor; buradakileri ben yazdım ve sayısal sonuçları ayrıca kontrol ettim.</p>
     </div>
     <div class="hero-card">
       <div class="hero-stats">
@@ -465,7 +465,7 @@ body.nav-lock { overflow: hidden; }
         <li><b>2 · Adım</b><span>Takılınca “Sonraki adım” ile yalnızca bir satır aç.</span></li>
         <li><b>3 · Kontrol</b><span>Sonuç kutusuyla karşılaştır, “Çözdüm” diye işaretle.</span></li>
       </ul>
-      <p class="note-src" style="margin:0">Kitabın notu: 2 Kasım ve 14 Aralık önerilen sınav tarihleri; ara sınav kapsamı resmî olarak belirtilmemiş.</p>
+      <p class="note-src" style="margin:0"><b>2. ara sınav:</b> 14 Aralık, 18:00 · 4 soru, hepsi şıklı · dönemin başından roket hareketine kadar her şey; eylemsiz olmayan çerçeveler (Konu 5) hariç.</p>
     </div>
   </div>
 </header>
@@ -651,6 +651,158 @@ body.nav-lock { overflow: hidden; }
         <li class="step"><p><b>Eylemsiz çerçeveden kontrol:</b> Top \(r\) yarıçaplı çemberde açısal hızı artarak dönüyor. Bunun için merkeze doğru \(m\omega^2r\) (merkezcil), dönme yönünde \(m\alpha r\) (teğetsel ivme) ve ağırlığı dengelemek için \(mg\) gerekir. Aynı sonuç ✓.</p></li>
       </ol></div>
     <label class="solved"><input type="checkbox" id="sv-exS-6"> Çözdüm</label>
+  </article>
+</section>
+
+<!-- ================================================= ÇIKMIŞ 2. ARA SINAV -->
+<section class="topic exam-sec" id="cikmis2" data-topic="2025 MT2 + recitation">
+  <header class="ch-head">
+    <p class="eyebrow"><span>2. ara sınav</span><span class="sess">2025 Sarıoğlu · 2024 Rafatov · Recitation 8 Aralık 2026</span></p>
+    <h2>Çıkmış 2. ara sınav soruları ve recitation</h2>
+    <p class="ch-lede">Sarıoğlu'nun 23 Aralık 2025 sınavının 5 sorusu, Rafatov'un 23 Aralık 2024 sınavından bu yılın kapsamına giren 3 soru ve 8 Aralık 2026 recitation'ındaki yeni problem. Puanlar çözüm anahtarındaki gibi.</p>
+  </header>
+  <div class="box exam"><span class="box-label">Sınav öncesi okuyun</span>
+    <p><b>14 Aralık 2026, 18:00:</b> 4 soru, hepsi şıklı. Kapsam dönemin başından roket hareketine kadar her şey. Dönen çerçeve, merkezkaç ve Coriolis (Konu 5) <b>dahil değil</b>.</p>
+    <p><b>2025 MT2'nin 5 sorusundan 4'ü T&amp;M'den:</b> S1 = 8-3 + 8-10, S2 = 8-14, S3 = 9-10, S5 = 9-46. Bunlardan 8-10, 8-14 ve 9-10 bu yılın self-study listesinde de var. <b>8 Aralık recitation'ı S1, S3 ve S5'i yeniden çözdü</b>; dördüncü problem (\(V=-k/r+\alpha/r^2\)) yeni. Anahtarda puan derste türetilen formülü doğru kurmaya (Binet, \(\varepsilon\), \(\sigma(\theta)\)), korunum yasasını gerekçesiyle yazmaya ve sonucu kutulamaya veriliyor.</p>
+  </div>
+
+  <article class="prob" id="mt25-1" data-short="k aniden yarıya: parabol">
+    <div class="prob-head"><span class="pid">MT2'25 · S1</span><span class="lvl">5 + 10 + 5 puan · Sarıoğlu 2. ara sınav, 23 Aralık 2025 · = T&amp;M 8-3 + 8-10 · Recitation P1</span></div>
+    <h3>Çembersel yörüngede \(k\) aniden yarıya inerse</h3>
+    <div class="box q"><span class="box-label">Soru</span><p>Parçacık \(F=-k/\rho^2\) kuvvet alanında çembersel yörüngede. Derste türetilenler: \(\dfrac{\alpha}{\rho}=1+\varepsilon\cos\varphi\), \(\alpha=\dfrac{\ell^2}{\mu k}\), \(\varepsilon=\sqrt{1+\dfrac{2E\ell^2}{\mu k^2}}\). (a) Sistemin indirgenmiş kütlesi \(\mu\) ise toplam enerjiyi kutupsal koordinatlarda \((\rho,\varphi)\) yazın. (b) \(k\) aniden yarıya inerse parçacığın sonraki yörüngesini tarif edin. (c) Dünya'nın yörüngesi çembersel ve Güneş'in kütlesi aniden yarıya iniyor. Dünya'nın yörüngesi ne olur?</p></div>
+    <div class="derive"><div class="derive-head"><span class="tag">Adım adım</span><h4>Ani değişimde \(T\) ve \(\ell\) aynı kalır, yalnız \(U\) değişir</h4></div>
+      <ol class="steps">
+        <li class="step"><p><b>(a)</b> \(\vec F=-\vec\nabla U\) ve \(U(\infty)=0\) ⇒ \(U=-k/\rho\). \(T=\tfrac12\mu(\dot\rho^2+\rho^2\dot\varphi^2)\) ve \(\ell=\mu\rho^2\dot\varphi\) sabit:</p>\[ \boxed{E=\tfrac12\mu\dot\rho^2+\frac{\ell^2}{2\mu\rho^2}-\frac{k}{\rho}} . \]</li>
+        <li class="step"><p><b>(b) Önce.</b> Çember: \(\varepsilon=0\) ⇒ \(\rho=\alpha\), \(\dot\rho=0\). \(\rho=\ell^2/\mu k\) ⇒ \(\ell^2=\mu k\rho\). Enerjiye koy:</p>\[ E=\frac{\mu k\rho}{2\mu\rho^2}-\frac{k}{\rho}=-\frac{k}{2\rho}\lt0,\qquad T=E-U=\frac{k}{2\rho} . \]<p>(Aynı sonuç \(\varepsilon=0\Rightarrow1+2E\ell^2/\mu k^2=0\Rightarrow E=-\mu k^2/2\ell^2\) ile de çıkar.)</p></li>
+        <li class="step"><p><b>Sonra.</b> “Aniden” demek: o anda \(\rho\) ve \(\vec v\) değişmez, yani \(T=k/2\rho\) ve \(\ell\) aynı kalır. Yalnız \(U\to-k/2\rho\):</p>\[ E'=\frac{k}{2\rho}-\frac{k}{2\rho}=0\ \Rightarrow\ \varepsilon'=\sqrt{1+\frac{2E'\ell^2}{\mu(k/2)^2}}=1 . \]</li>
+        <li class="step"><div class="box" style="margin:.4rem 0"><span class="box-label">Sonuç</span><p>\(\varepsilon'=1\): yörünge <b>parabol</b>. Parçacık kaçış sınırındadır ve sonsuza gider.</p></div></li>
+        <li class="step"><p><b>(c)</b> \(U=-GM_\odot M_E/\rho\), yani \(k=GM_\odot M_E\). \(M_\odot\to M_\odot/2\) tam olarak \(k\to k/2\) demektir. (b)'deki gibi \(E'=0\): Dünya <b>parabolik</b> yörüngeye geçer ve Güneş sisteminden kaçar. (\(M_\odot\gg M_E\) olduğu için \(\mu\approx M_E\) değişmez.)</p></li>
+      </ol></div>
+    <p class="tip"><b>Sınav ipucu:</b> Çembersel yörüngede virial bağıntısı \(T=-\tfrac12U\). \(U\)'yu yarıya indirmek \(E=T+U/2=0\) yapar. Ama anahtar puanı \(\varepsilon\) formülüyle yapılan gerekçeye veriyor; ikisini de yazın.</p>
+    <label class="solved"><input type="checkbox" id="sv-mt25-1"> Çözdüm</label>
+  </article>
+
+  <article class="prob" id="mt25-2" data-short="Spiral yörünge ρ = kφ²">
+    <div class="prob-head"><span class="pid">MT2'25 · S2</span><span class="lvl">15 puan · = T&amp;M 8-14 (bu yılın listesinde)</span></div>
+    <h3>Spiral yörüngeden kuvvet yasası: \(\rho=k\varphi^2\)</h3>
+    <div class="box q"><span class="box-label">Soru</span><p>Derste merkezi kuvvet hareketinin yörünge denklemini şöyle yazdık:</p>\[ \frac{d^2u}{d\varphi^2}+u=-\frac{\mu}{\ell^2}\frac{1}{u^2}F(1/u),\qquad u=1/\rho . \]<p>Parçacığın \(\rho=k\varphi^2\) (\(k\) sabit) spiral yörüngesinde hareket etmesine izin veren merkezi kuvvet yasasını bulun.</p></div>
+    <div class="derive"><div class="derive-head"><span class="tag">Adım adım</span><h4>\(u\)'ya çevir, iki kez türet, \(\varphi\)'yi \(u\) ile yok et</h4></div>
+      <ol class="steps">
+        <li class="step"><p>\(u=\dfrac{1}{k\varphi^2}\). Türevler:</p>\[ \frac{du}{d\varphi}=-\frac{2}{k\varphi^3},\qquad \frac{d^2u}{d\varphi^2}=\frac{6}{k\varphi^4} . \]</li>
+        <li class="step"><p>\(\varphi\)'yi yok et: \(\varphi^2=\dfrac{1}{ku}\Rightarrow\varphi^4=\dfrac{1}{k^2u^2}\), yani \(\dfrac{d^2u}{d\varphi^2}=6ku^2\):</p>\[ \frac{d^2u}{d\varphi^2}+u=6ku^2+u . \]</li>
+        <li class="step"><p>Yörünge denklemine koy:</p>\[ 6ku^2+u=-\frac{\mu}{\ell^2u^2}F(1/u)\ \Rightarrow\ F(1/u)=-\frac{\ell^2}{\mu}\big(6ku^4+u^3\big) . \]</li>
+        <li class="step"><div class="box" style="margin:.4rem 0"><span class="box-label">Sonuç</span>\[ F(\rho)=-\frac{\ell^2}{\mu}\Big(\frac{6k}{\rho^4}+\frac{1}{\rho^3}\Big)\qquad(\text{çekici}). \]</div></li>
+        <li class="step"><p><b>Kontrol.</b> \(k\)'nın boyutu uzunluk, yani \(6k/\rho^4\) ile \(1/\rho^3\) aynı boyutta ✓. Kuvvet yasası \(\ell\)'yi içerir: bu yörünge, bu kuvvetle yalnız o açısal momentum için mümkündür. Aynı yöntem T&amp;M 8-11 ve 8-15'te de kullanılır.</p></li>
+      </ol></div>
+    <label class="solved"><input type="checkbox" id="sv-mt25-2"> Çözdüm</label>
+  </article>
+
+  <article class="prob" id="mt25-3" data-short="Tepede yatay patlama">
+    <div class="prob-head"><span class="pid">MT2'25 · S3</span><span class="lvl">15 + 5 puan · = T&amp;M 9-10 (bu yılın listesinde) · Recitation P2</span></div>
+    <h3>Tepe noktasında yatay patlayan top mermisi</h3>
+    <div class="box q"><span class="box-label">Soru</span><p>Denize bakan bir kaledeki top, \(M\) kütleli mermiyi \(\theta\) yükselme açısı ve \(v_0\) namlu hızıyla atıyor (top deniz seviyesinde). En yüksek noktada mermi, ek \(E\) enerjisiyle \(m_1\) ve \(m_2\) parçalarına (\(m_1+m_2=M\)) ayrılıyor. Patlamadan hemen sonra iki parça da ilk yatay doğrultuda, \(v_1\) ve \(v_2\) hızlarıyla gidiyor. (a) Göreli hız \(u:=|v_1-v_2|\)'yi yalnız \(E\), \(m_1\), \(m_2\) cinsinden bulun. (b) Denize düştüklerinde parçalar arasındaki uzaklık (\(v_0,\theta,E,m_1,m_2\) cinsinden)?</p></div>
+    <div class="derive"><div class="derive-head"><span class="tag">Adım adım</span><h4>Momentum + enerji, ya da doğrudan KM enerjisi</h4></div>
+      <ol class="steps">
+        <li class="step"><p><b>(a)</b> Tepede hız yatay: \(V=v_0\cos\theta\). Patlama çok kısa sürer; dış kuvvetin itmesi ihmal edilir, momentum korunur. Yükseklik değişmediği için potansiyel enerji iki tarafta sadeleşir:</p>\[ m_1v_1+m_2v_2=MV,\qquad \tfrac12m_1v_1^2+\tfrac12m_2v_2^2=\tfrac12MV^2+E . \]</li>
+        <li class="step"><p>\(V=(m_1v_1+m_2v_2)/M\)'yi enerjiye koyup 2 ile çarp. \(m_1-m_1^2/M=m_1m_2/M\) olduğundan:</p>\[ m_1v_1^2+m_2v_2^2-\frac{(m_1v_1+m_2v_2)^2}{M}=\frac{m_1m_2}{M}(v_1-v_2)^2=2E . \]</li>
+        <li class="step"><div class="box" style="margin:.4rem 0"><span class="box-label">Sonuç</span>\[ u=|v_1-v_2|=\sqrt{\frac{2E}{\mu}}=\sqrt{\frac{2E(m_1+m_2)}{m_1m_2}},\qquad \mu=\frac{m_1m_2}{m_1+m_2}. \]</div></li>
+        <li class="step"><p><b>Tek satırlık yol (19 Kasım dersi).</b> \(T=\tfrac12M\dot R^2+\sum\tfrac12m_a|\dot{\vec y}_a|^2\); iki parçacıkta ikinci terim \(\tfrac12\mu u^2\). Patlama KM hızını değiştirmez, yalnız iç enerjiyi sıfırdan \(E\)'ye çıkarır: \(\tfrac12\mu u^2=E\).</p></li>
+        <li class="step"><p><b>(b)</b> Tepe yüksekliği \(h=\dfrac{v_0^2\sin^2\theta}{2g}\). İki parça da düşey hızsız başlar ve aynı sürede düşer: \(t_f=\sqrt{2h/g}=\dfrac{v_0\sin\theta}{g}\). Yataydaki ayrılma \(u\,t_f\):</p>\[ \boxed{\Delta x=\frac{v_0\sin\theta}{g}\sqrt{\frac{2E(m_1+m_2)}{m_1m_2}}} . \]</li>
+      </ol></div>
+    <p class="tip"><b>Anahtarda:</b> momentum denklemi 4, enerji denklemi 4, kutulu \(u\) 5 puan. Gerekçeyi (“patlama anında dış kuvvetin itmesi ihmal”) yazmak puanın parçası.</p>
+    <label class="solved"><input type="checkbox" id="sv-mt25-3"> Çözdüm</label>
+  </article>
+
+  <article class="prob" id="mt25-4" data-short="Dönen küre üstünde böcek">
+    <div class="prob-head"><span class="pid">MT2'25 · S4</span><span class="lvl">10 + 10 + 5 puan · açısal momentum korunumu</span></div>
+    <h3>Dönen oyuncak küre üzerinde yürüyen böcek</h3>
+    <div class="box q"><span class="box-label">Soru</span><p>Oyuncak küre (kütlesi \(M\), yarıçapı \(R\), merkezi orijinde dolu küre; Kuzey–Güney eksenine göre \(I=\tfrac25MR^2\)) KG (\(z\)) ekseni etrafında sabit \(\omega\) ile serbestçe dönüyor. \(m\) kütleli küçük böcek Kuzey kutbundan (\(\theta=0\)) başlayıp bir boylam (\(\varphi=0\)) boyunca küreye göre sabit \(v\) hızıyla yürüyor. (a) Böcek \(\theta\) “enlemindeyken” (\(0\le\theta\le\pi\)) kürenin açısal hızı \(\Omega(\theta)\)? (b) Böcek Güney kutbuna (\(\theta=\pi\)) ulaştığında kürenin toplam dönme açısı? İpucu: \(\displaystyle\int\frac{dx}{1+a\sin^2(cx)}=\frac{1}{c\sqrt{1+a}}\arctan\big(\sqrt{1+a}\tan(cx)\big)\). (c) Böcek Güney kutbuna ulaştığında kürenin dönmesi hangi açı kadar geride kalmıştır?</p></div>
+    <div class="derive"><div class="derive-head"><span class="tag">Adım adım</span><h4>\(L_z\) korunumu, sonra zaman integrali</h4></div>
+      <ol class="steps">
+        <li class="step"><p><b>(a) Neden \(L_z\) korunur?</b> Böceğe etkiyen yerçekimi ve normal kuvvet böceğin boylam (Greenwich) düzleminde kalır; bunların torku \(z\) eksenine diktir. Küre serbestçe döndüğü için eksen de \(z\) etrafında tork uygulamaz. Bu yüzden \(z\) eksenine göre toplam açısal momentum korunur (anahtarda 4 puan).</p></li>
+        <li class="step"><p>Başlangıçta böcek eksen üzerinde, katkısı yok: \(L_i=I\omega=\tfrac25MR^2\omega\). \(\theta\)'da böcek eksenden \(R\sin\theta\) uzakta ve küreyle birlikte \(\Omega\) ile dönüyor. Boylam boyunca hızı \(v\) meridyen düzleminde olduğu için \(L_z\)'ye katkı vermez:</p>\[ L_f=I\Omega+m(R\sin\theta)^2\Omega=L_i . \]</li>
+        <li class="step"><div class="box" style="margin:.4rem 0"><span class="box-label">Sonuç (a)</span>\[ \Omega(\theta)=\frac{\tfrac25MR^2\omega}{\tfrac25MR^2+mR^2\sin^2\theta}=\frac{\omega}{1+\frac{5m}{2M}\sin^2\theta} . \]</div><p>Kontrol: kutuplarda \(\Omega=\omega\); ekvatorda en yavaş (buz patencisinin kollarını açması gibi).</p></li>
+        <li class="step"><p><b>(b)</b> \(\Omega=d\varphi/dt\). Böcek \(\theta=vt/R\) ile ilerler (\(dt=R\,d\theta/v\)); Güney kutbuna varış süresi \(T=\pi R/v\):</p>\[ \Delta\varphi=\int_0^T\Omega\,dt=\frac{R\omega}{v}\int_0^\pi\frac{d\theta}{1+a\sin^2\theta},\qquad a=\frac{5m}{2M} . \]</li>
+        <li class="step"><p><b>Tuzak:</b> İpucundaki ilkel fonksiyon \(\theta=\pi/2\)'de sıçrar (\(\tan\to\infty\)). Sınırları doğrudan koyarsanız \(\arctan0-\arctan0=0\) gibi yanlış bir sonuç çıkar. Simetriyi kullanıp \(2\int_0^{\pi/2}\) alın; \(\arctan(\infty)=\pi/2\):</p>\[ \int_0^\pi\frac{d\theta}{1+a\sin^2\theta}=2\cdot\frac{1}{\sqrt{1+a}}\cdot\frac\pi2=\frac{\pi}{\sqrt{1+a}} . \]</li>
+        <li class="step"><div class="box" style="margin:.4rem 0"><span class="box-label">Sonuç (b)</span>\[ \Delta\varphi=\frac{\pi R\omega}{v}\sqrt{\frac{2M}{2M+5m}} . \]</div></li>
+        <li class="step"><p><b>(c)</b> Böcek olmasaydı küre aynı sürede \(\Delta\varphi_0=\omega T=\pi R\omega/v\) kadar dönerdi. Geride kalma açısı:</p>\[ \boxed{\Delta\varphi_0-\Delta\varphi=\frac{\pi R\omega}{v}\Big(1-\sqrt{\frac{2M}{2M+5m}}\Big)} . \]<p>Kontrol: \(m\to0\) ⇒ gecikme sıfır ✓.</p></li>
+      </ol></div>
+    <label class="solved"><input type="checkbox" id="sv-mt25-4"> Çözdüm</label>
+  </article>
+
+  <article class="prob" id="mt25-5" data-short="Sert küre: σ = a²/4">
+    <div class="prob-head"><span class="pid">MT2'25 · S5</span><span class="lvl">10 + 5 + 5 puan · = T&amp;M 9-46 · Recitation P3</span></div>
+    <h3>Geçilmez küreden esnek saçılma: \(b(\theta)\), \(\sigma(\theta)\), \(\sigma_T\)</h3>
+    <div class="box q"><span class="box-label">Soru</span><p>\(a\) yarıçaplı geçilmez bir küreden esnek saçılma: \(U(r)=0\) (\(r>a\)), \(U=\infty\) (\(r\lt a\)). Hatırlatma: merkezi kuvvet alanında \(\mu\) kütleli parçacığın açı değişimi ve tesir kesiti</p>\[ \Delta\Theta=\int_{r_{\min}}^{r_{\max}}\frac{(\ell/r^2)\,dr}{\sqrt{2\mu\big[E-U-\ell^2/2\mu r^2\big]}},\qquad \sigma(\theta)=\frac{b}{\sin\theta}\Big|\frac{db}{d\theta}\Big| . \]<p>(a) Çarpma parametresi \(b\)'yi saçılma açısı \(\theta\)'nın fonksiyonu olarak bulun. (b) Diferansiyel tesir kesiti \(\sigma(\theta)\)? (c) Toplam tesir kesiti \(\sigma_T\)?</p></div>
+    <div class="derive"><div class="derive-head"><span class="tag">Adım adım</span><h4>Geometri ya da integral; sonra \(\sigma\) formülü</h4></div>
+      <ol class="steps">
+        <li class="step"><p><b>(a) Kolay yol: geometri.</b> Çarpışma yalnız \(b\le a\) ise olur. Parçacık yüzeyden aynasal yansır. Normalle yaptığı gelme açısı \(\alpha\) ise \(\sin\alpha=b/a\) ve (derste olduğu gibi) \(\theta+2\alpha=\pi\):</p>\[ b=a\sin\alpha=a\sin\frac{\pi-\theta}{2}=\boxed{a\cos\frac\theta2} . \]</li>
+        <li class="step"><p><b>İkinci yol: verilen integral.</b> \(r>a\)'da \(U=0\), dönüm noktası \(r_{\min}=a\). Uzakta \(E=p^2/2\mu\) ve \(\ell=bp=b\sqrt{2\mu E}\), yani \(\ell^2/2\mu r^2=Eb^2/r^2\). Gelen ve giden kollar eşit katkı verir:</p>\[ \Delta\Theta=2\int_a^\infty\frac{(b/r^2)\,dr}{\sqrt{1-b^2/r^2}}\ \xrightarrow{\ w=b/r\ }\ 2\int_0^{b/a}\frac{dw}{\sqrt{1-w^2}}=2\sin^{-1}\frac ba . \]<p>Saçılma açısı \(\theta=\pi-\Delta\Theta\) ⇒ \(b/a=\sin\frac{\pi-\theta}{2}=\cos\frac\theta2\) ✓.</p></li>
+        <li class="step"><p><b>(b)</b> \(\dfrac{db}{d\theta}=-\dfrac a2\sin\dfrac\theta2\) ve \(\sin\theta=2\sin\frac\theta2\cos\frac\theta2\):</p>\[ \sigma(\theta)=\frac{a\cos\frac\theta2}{2\sin\frac\theta2\cos\frac\theta2}\cdot\frac a2\sin\frac\theta2=\boxed{\frac{a^2}{4}} . \]<p>İzotrop: her yöne eşit saçılır.</p></li>
+        <li class="step"><p><b>(c)</b></p>\[ \sigma_T=\int\sigma\,d\Omega=\int_0^{2\pi}\!d\varphi\int_0^\pi\frac{a^2}{4}\sin\theta\,d\theta=\frac{a^2}{4}\cdot4\pi=\boxed{\pi a^2}, \]<p>yani kürenin geometrik kesit alanı ✓.</p></li>
+      </ol></div>
+    <p class="tip"><b>Karşılaştırma:</b> Burada \(\sigma_T\) sonlu, çünkü potansiyel kısa menzilli (\(r>a\)'da sıfır). Rutherford'da (\(1/r\)) her \(b\) biraz saçılma verir ve \(\sigma_T=\infty\) olur (Konu 4'teki Rutherford sorusu).</p>
+    <label class="solved"><input type="checkbox" id="sv-mt25-5"> Çözdüm</label>
+  </article>
+
+  <article class="prob" id="rec26-4" data-short="V = −k/r + α/r²: kapalı yörünge">
+    <div class="prob-head"><span class="pid">Rec'26 · P4</span><span class="lvl">Recitation 8 Aralık 2026 · ≈ T&amp;M 8-13 (bu yılın listesinde)</span></div>
+    <h3>\(V=-\dfrac kr+\dfrac{\alpha}{r^2}\): kararlılık ve kapalı yörünge koşulu</h3>
+    <div class="box q"><span class="box-label">Soru</span><p>Kütlesi \(m\), açısal momentumu \(\ell\ne0\) olan parçacık \(V(r)=-\dfrac kr+\dfrac{\alpha}{r^2}\) (\(k>0\)) merkezi potansiyelinde. (a) Etkin potansiyel \(V_{\text{etkin}}\), çembersel yörüngenin yarıçapı \(r_0\) ve enerjisi \(E_{\text{çem}}\)? (b) Çembersel yörüngenin kararlılığını \(\alpha\)'ya göre inceleyin; radyal salınım frekansı \(\omega_r\) ve yörünge açısal frekansı \(\omega_\theta\)? (c) Hafifçe bozulmuş çembersel yörünge hangi \(\alpha\) değerleri için kapalıdır?</p></div>
+    <div class="derive"><div class="derive-head"><span class="tag">Adım adım</span><h4>\(\alpha/r^2\) yalnızca merkezkaç terimini değiştirir</h4></div>
+      <ol class="steps">
+        <li class="step"><p><b>(a)</b></p>\[ V_{\text{etkin}}=\frac{\ell^2}{2mr^2}-\frac kr+\frac{\alpha}{r^2}=\frac{\ell_e^2}{2mr^2}-\frac kr,\qquad \ell_e^2:=\ell^2+2m\alpha . \]</li>
+        <li class="step"><p>\(V'_{\text{etkin}}(r_0)=-\dfrac{\ell_e^2}{mr_0^3}+\dfrac{k}{r_0^2}=0\):</p>\[ \boxed{r_0=\frac{\ell_e^2}{mk}},\qquad \boxed{E_{\text{çem}}=V_{\text{etkin}}(r_0)=-\frac{mk^2}{2\ell_e^2}=-\frac{mk^2}{2(\ell^2+2m\alpha)}} . \]<p>Çembersel yörünge ancak \(\ell_e^2>0\), yani \(\alpha>-\ell^2/2m\) ise vardır (her \(\alpha>0\) için var).</p></li>
+        <li class="step"><p><b>(b)</b> \(V''_{\text{etkin}}=\dfrac{3\ell_e^2}{mr^4}-\dfrac{2k}{r^3}\). \(\ell_e^2=mkr_0\) kullanılırsa:</p>\[ V''_{\text{etkin}}(r_0)=\frac{3k}{r_0^3}-\frac{2k}{r_0^3}=\frac{k}{r_0^3}>0\ \Rightarrow\ \textbf{kararlı} \]<p>(çembersel yörünge var olduğu her durumda).</p></li>
+        <li class="step"><p>Frekanslar:</p>\[ \omega_r=\sqrt{\frac{V''_{\text{etkin}}(r_0)}{m}}=\sqrt{\frac{k}{mr_0^3}}=\frac{mk^2}{\ell_e^3},\qquad \omega_\theta=\dot\theta=\frac{\ell}{mr_0^2}=\frac{mk^2\ell}{\ell_e^4} . \]</li>
+        <li class="step"><p><b>(c)</b> Kapalı yörünge için radyal ve açısal hareket ortak ölçülü olmalı: \(\omega_r/\omega_\theta=p/q\) (\(p,q\) pozitif tam sayılar):</p>\[ \frac{\omega_r}{\omega_\theta}=\frac{\ell_e}{\ell}=\sqrt{1+\frac{2m\alpha}{\ell^2}}=\frac pq\ \Rightarrow\ \boxed{\alpha=\frac{\ell^2}{2m}\Big(\frac{p^2}{q^2}-1\Big)} . \]<p>\(\alpha>0\) ise \(p>q\). \(\alpha=0\) (\(p=q\)) Kepler'e döner: \(\omega_r=\omega_\theta\), elips kapanır.</p></li>
+        <li class="step"><p><b>Ek (sınavda işe yarar).</b> Bu potansiyelde yörünge tam çözülür. \(F=-k/r^2+2\alpha/r^3\) ile Binet:</p>\[ u''+u=\frac{mk}{\ell^2}-\frac{2m\alpha}{\ell^2}u\ \Rightarrow\ u''+\gamma^2u=\frac{mk}{\ell^2},\quad \gamma=\frac{\ell_e}{\ell}\ \Rightarrow\ \frac{r_0}{r}=1+\varepsilon\cos(\gamma\theta) . \]<p>Bu bir presesyon yapan elipstir; periapsis her turda \(2\pi(1/\gamma-1)\) kayar. Yani \(\gamma=p/q\) koşulu yalnız küçük bozulmalar için değil, her bağlı yörünge için geçerlidir. T&amp;M 8-13'teki \(-\lambda/r^3\) ek kuvveti aynı problemdir (\(\lambda=-2\alpha\)).</p></li>
+      </ol></div>
+    <label class="solved"><input type="checkbox" id="sv-rec26-4"> Çözdüm</label>
+  </article>
+
+  <article class="prob" id="mt24-1" data-short="L = R×P + L_KM ispatı">
+    <div class="prob-head"><span class="pid">MT2'24 · S1</span><span class="lvl">25 puan · Rafatov 2. ara sınav, 23 Aralık 2024</span></div>
+    <h3>Sistemin açısal momentumu = KM'ninki + KM'ye göre olan</h3>
+    <div class="box q"><span class="box-label">Soru</span><p>\(n\) parçacıklı sistem: \(m_\alpha\) parçacığın kütlesi, \(\vec r_\alpha\) eylemsiz çerçevenin \(O\) orijinine göre konumu, \(\vec r\,'_\alpha\) KM'ye göre konumu, \(\vec R\) KM'nin konumu. Bir orijine göre toplam açısal momentumun, KM'nin o orijine göre açısal momentumu ile sistemin KM'ye göre açısal momentumunun toplamı olduğunu gösterin.</p></div>
+    <div class="derive"><div class="derive-head"><span class="tag">Adım adım</span><h4>\(\vec r_\alpha=\vec R+\vec r\,'_\alpha\) ve \(\sum m_\alpha\vec r\,'_\alpha=0\)</h4></div>
+      <ol class="steps">
+        <li class="step"><p>\(\vec r_\alpha=\vec R+\vec r\,'_\alpha\) ⇒ \(\dot{\vec r}_\alpha=\dot{\vec R}+\dot{\vec r}\,'_\alpha\). KM tanımı \(M\vec R=\sum m_\alpha\vec r_\alpha\) ⇒ \(\sum m_\alpha\vec r\,'_\alpha=0\) ve türevi \(\sum m_\alpha\dot{\vec r}\,'_\alpha=0\) (derste “kısıt”).</p></li>
+        <li class="step"><p>Açalım:</p>\[ \vec L=\sum_\alpha m_\alpha(\vec R+\vec r\,'_\alpha)\times(\dot{\vec R}+\dot{\vec r}\,'_\alpha)=M\vec R\times\dot{\vec R}+\vec R\times\Big(\sum m_\alpha\dot{\vec r}\,'_\alpha\Big)+\Big(\sum m_\alpha\vec r\,'_\alpha\Big)\times\dot{\vec R}+\sum m_\alpha\vec r\,'_\alpha\times\dot{\vec r}\,'_\alpha . \]</li>
+        <li class="step"><p>Ortadaki iki terim KM tanımından sıfır:</p><div class="box" style="margin:.4rem 0"><span class="box-label">Sonuç</span>\[ \vec L=\underbrace{\vec R\times\vec P}_{\text{KM'nin }O\text{'ya göre}}+\underbrace{\sum_\alpha\vec r\,'_\alpha\times\vec p\,'_\alpha}_{\text{KM'ye göre}},\qquad \vec P=M\dot{\vec R} . \]</div></li>
+        <li class="step"><p><b>Aynı hile kinetik enerjide</b> (19 Kasım dersi): \(T=\tfrac12M\dot R^2+\sum\tfrac12m_\alpha|\dot{\vec r}\,'_\alpha|^2\). İki parçacıkta ikinci terim \(\tfrac12\mu\dot r^2\) olur. 2026 MT1 S4 ve 2025 MT2 S3 bunu kullanıyor.</p></li>
+      </ol></div>
+    <label class="solved"><input type="checkbox" id="sv-mt24-1"> Çözdüm</label>
+  </article>
+
+  <article class="prob" id="mt24-2" data-short="U = kr³: çember ve radyal tekme">
+    <div class="prob-head"><span class="pid">MT2'24 · S2</span><span class="lvl">25 puan · Rafatov 2. ara sınav</span></div>
+    <h3>\(U=kr^3\): çembersel yörünge ve küçük radyal tekme</h3>
+    <div class="box q"><span class="box-label">Soru</span><p>\(m\) kütleli parçacık \(U(r)=kr^3\) (\(k>0\)) merkezi kuvvet alanında. (i) Yörüngesi \(r_0\) yarıçaplı çember ise açısal momentum \(\ell\) ve toplam enerji \(E\)? (ii) Çembersel yörüngedeki parçacığa küçük bir radyal tekme vuruluyor. Çembersel yörüngeye göre oluşan salınımların periyodu?</p></div>
+    <div class="derive"><div class="derive-head"><span class="tag">Adım adım</span><h4>\(U'_{\text{etkin}}=0\), sonra \(U''_{\text{etkin}}\)</h4></div>
+      <ol class="steps">
+        <li class="step"><p><b>(i)</b> \(U_{\text{etkin}}=kr^3+\dfrac{\ell^2}{2mr^2}\). \(U'_{\text{etkin}}(r_0)=3kr_0^2-\dfrac{\ell^2}{mr_0^3}=0\):</p>\[ \boxed{\ell=\sqrt{3mk\,r_0^5}} . \]</li>
+        <li class="step"><p>\[ E=U_{\text{etkin}}(r_0)=kr_0^3+\frac{3mkr_0^5}{2mr_0^2}=\boxed{\tfrac52kr_0^3} . \]Kontrol (virial, \(U\propto r^n\) için \(2T=nU\)): \(T=\tfrac32kr_0^3=\tfrac32U\) ✓.</p></li>
+        <li class="step"><p><b>(ii)</b> Radyal tekme \(\ell\)'yi değiştirmez (radyal kuvvetin torku yok). Küçük salınımlar \(U_{\text{etkin}}\)'in minimumu etrafında:</p>\[ U''_{\text{etkin}}(r_0)=6kr_0+\frac{3\ell^2}{mr_0^4}=6kr_0+9kr_0=15kr_0 . \]</li>
+        <li class="step"><div class="box" style="margin:.4rem 0"><span class="box-label">Sonuç</span>\[ \omega_r=\sqrt{\frac{15kr_0}{m}},\qquad T_r=\frac{2\pi}{\omega_r}=2\pi\sqrt{\frac{m}{15kr_0}} . \]</div></li>
+        <li class="step"><p><b>Yorum.</b> Yörünge açısal frekansı \(\omega_\theta=\ell/mr_0^2=\sqrt{3kr_0/m}\) ⇒ \(\omega_r/\omega_\theta=\sqrt5\), irrasyonel: bozulmuş yörünge kapanmaz (rozet). Genel kural: \(U\propto r^n\) ⇒ \(\omega_r^2=(n+2)\,\omega_\theta^2\). \(n=-1\) (Kepler): \(\omega_r=\omega_\theta\); \(n=2\) (yay): \(\omega_r=2\omega_\theta\).</p></li>
+      </ol></div>
+    <label class="solved"><input type="checkbox" id="sv-mt24-2"> Çözdüm</label>
+  </article>
+
+  <article class="prob" id="mt24-3" data-short="Esnek çarpışma: m₁ dursun">
+    <div class="prob-head"><span class="pid">MT2'24 · S3</span><span class="lvl">25 puan · Rafatov 2. ara sınav · = T&amp;M 9-36 (bu yılın listesinde)</span></div>
+    <h3>Esnek çarpışmadan sonra \(m_1\) dursun: \(u_2/u_1\) ve \(m_1/m_2\)</h3>
+    <div class="box q"><span class="box-label">Soru</span><p>\(m_1\) ve \(m_2\) kütleli iki parçacığın esnek çarpışmasında ilk hızlar \(\vec u_1\) ve \(\vec u_2=\alpha\vec u_1\). İlk kinetik enerjiler eşitse, çarpışmadan sonra \(m_1\)'in durması için \(u_2/u_1\) ve \(m_1/m_2\) ne olmalıdır? \(\alpha\lt0\) ve \(\alpha>0\) durumlarının ikisini de inceleyin.</p></div>
+    <div class="derive"><div class="derive-head"><span class="tag">Adım adım</span><h4>Eşit enerji + 1B esnek çarpışma formülü</h4></div>
+      <ol class="steps">
+        <li class="step"><p>Hızlar aynı doğrultuda olduğundan çarpışma tek boyutlu (kafa kafaya). Eşit kinetik enerji:</p>\[ \tfrac12m_1u_1^2=\tfrac12m_2\alpha^2u_1^2\ \Rightarrow\ \frac{m_1}{m_2}=\alpha^2 . \]</li>
+        <li class="step"><p>1B esnek çarpışmada son hız (momentum + enerji, ya da KM'de hızların ters dönmesi):</p>\[ v_1=\frac{(m_1-m_2)u_1+2m_2u_2}{m_1+m_2} . \]<p>\(v_1=0\), \(u_2=\alpha u_1\): \((m_1-m_2)+2m_2\alpha=0\Rightarrow m_1/m_2=1-2\alpha\).</p></li>
+        <li class="step"><p>İki koşulu eşitle: \(\alpha^2=1-2\alpha\Rightarrow\alpha^2+2\alpha-1=0\Rightarrow\alpha=-1\pm\sqrt2\).</p></li>
+        <li class="step"><div class="box" style="margin:.4rem 0"><span class="box-label">Sonuç</span><p>\(\alpha>0\): \(u_2/u_1=\sqrt2-1\approx0{,}414\), \(m_1/m_2=3-2\sqrt2\approx0{,}17\).<br>\(\alpha\lt0\): \(u_2/u_1=-(1+\sqrt2)\approx-2{,}41\), \(m_1/m_2=3+2\sqrt2\approx5{,}83\).</p></div></li>
+        <li class="step"><p><b>Fiziksel kontrol.</b> \(\alpha>0\)'da ikisi aynı yönde gider; \(u_1>u_2\) olduğundan hafif \(m_1\) arkadan yetişir ✓. \(\alpha\lt0\)'da kafa kafaya gelirler ✓. Rafatov'un sorusu \(v_1/v_2\) oranını istiyor: \(1/\alpha\), yani \(\sqrt2+1\) ya da \(-(\sqrt2-1)\).</p></li>
+      </ol></div>
+    <label class="solved"><input type="checkbox" id="sv-mt24-3"> Çözdüm</label>
   </article>
 </section>
 
@@ -977,7 +1129,7 @@ body.nav-lock { overflow: hidden; }
       <ol class="steps">
         <li class="step"><p>\(M=m_1+m_2\). KM'den uzaklıklar \(r_1=\dfrac{m_2}{M}d\), \(r_2=\dfrac{m_1}{M}d\). İki yıldız aynı \(\omega\) ile döner.</p></li>
         <li class="step"><p>\(m_1\) için merkezcil kuvvet = kütleçekim:</p>\[ m_1\omega^2r_1=\frac{Gm_1m_2}{d^2}\ \Rightarrow\ \omega^2\frac{m_2d}{M}=\frac{Gm_2}{d^2}\ \Rightarrow\ \omega^2=\frac{GM}{d^3}. \]</li>
-        <li class="step"><p>\[ \boxed{\tau=\frac{2\pi}{\omega}=\frac{2\pi}{\sqrt{G(m_1+m_2)}}\,d^{3/2}}. \]<p>Orantı sabiti \(2\pi/\sqrt{G(m_1+m_2)}\); toplam kütleye bağlı. \(m_2\ll m_1\) iken Güneş sistemi formuna döner.</p></li>
+        <li class="step"><p>\[ \boxed{\tau=\frac{2\pi}{\omega}=\frac{2\pi}{\sqrt{G(m_1+m_2)}}\,d^{3/2}}. \]</p><p>Orantı sabiti \(2\pi/\sqrt{G(m_1+m_2)}\); toplam kütleye bağlı. \(m_2\ll m_1\) iken Güneş sistemi formuna döner.</p></li>
       </ol></div>
     <label class="solved"><input type="checkbox" id="sv-tm2-49"> Çözdüm</label>
   </article>
@@ -1167,14 +1319,17 @@ body.nav-lock { overflow: hidden; }
 <!-- ================================================= KONU 3 -->
 <section class="topic" id="konu3" data-topic="Merkezi kuvvetler">
   <header class="ch-head">
-    <p class="eyebrow"><span>Konu 3</span><span class="sess">T&amp;M Bölüm 8 · Tong Böl. 5</span></p>
+    <p class="eyebrow"><span>Konu 3</span><span class="sess">T&amp;M Bölüm 8 · Tong Böl. 5 · Ders 12 Kasım</span></p>
     <h2>Merkezi kuvvet hareketi</h2>
-    <p class="ch-lede">Etkin potansiyel, çembersel yörünge etrafında salınım, enerjiden yörünge türü ve radyal düşme süresi.</p>
+    <p class="ch-lede">Etkin potansiyel, çembersel yörünge etrafında salınım, enerjiden yörünge türü, radyal düşme süresi, Binet denklemiyle kuvvet yasası, Runge–Lenz vektörü ve günberi kayması.</p>
   </header>
   <div class="box ex"><span class="box-label">Hatırlatma</span>
     <p>Merkezi kuvvette \(\ell=mr^2\dot\theta\) korunur ve radyal hareket tek boyutlu bir probleme iner:</p>
     \[ E=\tfrac12m\dot r^2+U_{\text{etkin}}(r),\qquad U_{\text{etkin}}(r)=U(r)+\frac{\ell^2}{2mr^2}. \]
     <p>Çembersel yörünge \(U'_{\text{etkin}}(r_0)=0\); etrafındaki küçük radyal salınım \(\omega_r^2=U''_{\text{etkin}}(r_0)/m\). (İki cisim probleminde \(m\to\mu\).)</p>
+    <p>Yörünge denklemi (Binet) ve ters kare kuvvette konik:</p>
+    \[ \frac{d^2u}{d\theta^2}+u=-\frac{\mu}{\ell^2u^2}F(1/u),\quad u=\frac1r;\qquad \frac{\alpha}{r}=1+\varepsilon\cos\theta,\quad \alpha=\frac{\ell^2}{\mu k},\quad \varepsilon=\sqrt{1+\frac{2E\ell^2}{\mu k^2}} . \]
+    <p>\(\varepsilon=0\) çember, \(0\lt\varepsilon\lt1\) elips (\(E\lt0\)), \(\varepsilon=1\) parabol (\(E=0\)), \(\varepsilon>1\) hiperbol (\(E>0\)).</p>
   </div>
 
   <article class="prob" id="tm3-43" data-short="Çembersel yörünge etrafında salınım">
@@ -1220,15 +1375,83 @@ body.nav-lock { overflow: hidden; }
       </ol></div>
     <label class="solved"><input type="checkbox" id="sv-tm8-5"> Çözdüm</label>
   </article>
+
+  <article class="prob" id="tm8-11" data-short="Merkezden geçen çember: n = 5">
+    <div class="prob-head"><span class="pid">T&amp;M 8-11</span><span class="lvl">bu yılın self-study listesi · Binet</span></div>
+    <h3>Kuvvet merkezinden geçen çembersel yörünge: \(n=5\)</h3>
+    <div class="box q"><span class="box-label">Soru</span><p>Parçacık \(F(r)=-k/r^n\) merkezi kuvvetinin etkisinde hareket ediyor. Yörünge, kuvvet merkezinden geçen bir çember ise \(n=5\) olduğunu gösterin.</p></div>
+    <div class="derive"><div class="derive-head"><span class="tag">Adım adım</span><h4>Çemberi kutupsal yaz, Binet'e koy</h4></div>
+      <ol class="steps">
+        <li class="step"><p>Merkezden geçen, çapı \(2a\) olan çember kutupsal koordinatlarda \(r=2a\cos\theta\), yani \(u=\dfrac{\sec\theta}{2a}\).</p></li>
+        <li class="step"><p>Türevler (\((\sec\theta)'=\sec\theta\tan\theta\), \(\tan^2\theta=\sec^2\theta-1\)):</p>\[ u'=\frac{\sec\theta\tan\theta}{2a},\qquad u''=\frac{\sec\theta\,(\tan^2\theta+\sec^2\theta)}{2a}=\frac{\sec\theta\,(2\sec^2\theta-1)}{2a} . \]</li>
+        <li class="step"><p>Toplam:</p>\[ u''+u=\frac{\sec^3\theta}{a}=\frac{(2au)^3}{a}=8a^2u^3 . \]</li>
+        <li class="step"><p>Binet: \(8a^2u^3=-\dfrac{m}{\ell^2u^2}F(1/u)\Rightarrow F(1/u)=-\dfrac{8a^2\ell^2}{m}u^5\):</p><div class="box" style="margin:.4rem 0"><span class="box-label">Sonuç</span>\[ F(r)=-\frac{8a^2\ell^2}{m}\,\frac{1}{r^5}\ \Rightarrow\ n=5 . \]</div></li>
+        <li class="step"><p><b>Yorum.</b> Merkeze yaklaşırken \(\dot\theta=\ell/mr^2\to\infty\): parçacık merkezden sonsuz hızla geçer. Sınavdaki spiral sorusuyla (MT2'25 S2) aynı reçete: \(r(\theta)\to u\), iki türev, \(\theta\)'yı \(u\) ile yok et.</p></li>
+      </ol></div>
+    <label class="solved"><input type="checkbox" id="sv-tm8-11"> Çözdüm</label>
+  </article>
+
+  <article class="prob" id="tm8-17" data-short="Açısal hız oranından ε">
+    <div class="prob-head"><span class="pid">T&amp;M 8-17</span><span class="lvl">bu yılın self-study listesi · + T&amp;M 8-29</span></div>
+    <h3>Açısal hız (ya da hız) oranından eksantriklik</h3>
+    <div class="box q"><span class="box-label">Soru</span><p>(8-17) Ters kare kuvvet alanında eliptik yörüngedeki parçacığın en büyük açısal hızının en küçüğüne oranı \(n\) ise \(\varepsilon=\dfrac{\sqrt n-1}{\sqrt n+1}\) olduğunu gösterin. (8-29) Uranüs'ün bir uydusunun en küçük ve en büyük hızları \(v-w\) ve \(v+w\). Eksantriklik?</p></div>
+    <div class="derive"><div class="derive-head"><span class="tag">Adım adım</span><h4>\(\ell\) korunumu + günberi/günöte uzaklıkları</h4></div>
+      <ol class="steps">
+        <li class="step"><p>\(\ell=\mu r^2\dot\theta\) sabit ⇒ \(\dot\theta\propto1/r^2\). En büyük açısal hız günberide (\(r_{\min}\)), en küçüğü günötede (\(r_{\max}\)):</p>\[ n=\frac{\dot\theta_{\max}}{\dot\theta_{\min}}=\Big(\frac{r_{\max}}{r_{\min}}\Big)^2 . \]</li>
+        <li class="step"><p>\(\alpha/r=1+\varepsilon\cos\theta\): \(r_{\min}=\dfrac{\alpha}{1+\varepsilon}\), \(r_{\max}=\dfrac{\alpha}{1-\varepsilon}\) ⇒ \(\sqrt n=\dfrac{1+\varepsilon}{1-\varepsilon}\):</p>\[ \boxed{\varepsilon=\frac{\sqrt n-1}{\sqrt n+1}} . \]<p>Kontrol: \(n=1\) ⇒ çember ✓.</p></li>
+        <li class="step"><p><b>(8-29)</b> Apsislerde hız yarıçapa dik: \(\ell=\mu rv\) ⇒ \(v\propto1/r\). Yani \(\dfrac{v_{\max}}{v_{\min}}=\dfrac{r_{\max}}{r_{\min}}=\dfrac{1+\varepsilon}{1-\varepsilon}=\dfrac{v+w}{v-w}\):</p>\[ \boxed{\varepsilon=\frac wv} . \]</li>
+      </ol></div>
+    <label class="solved"><input type="checkbox" id="sv-tm8-17"> Çözdüm</label>
+  </article>
+
+  <article class="prob" id="ders-rl" data-short="Runge–Lenz vektörü">
+    <div class="prob-head"><span class="pid">Ders 12.11</span><span class="lvl">derste türetildi · “göster” sorusu adayı</span></div>
+    <h3>Runge–Lenz vektörü korunur ve yörüngeyi verir</h3>
+    <div class="box q"><span class="box-label">Soru</span><p>\(\mu\ddot{\vec r}=-\dfrac{k}{r^2}\hat r\), \(\vec L=\mu\,\vec r\times\dot{\vec r}\) ve</p>\[ \vec A:=\frac{\dot{\vec r}\times\vec L}{k}-\hat r . \]<p>(a) \(d\vec A/dt=0\) olduğunu gösterin. (b) \(\vec A\)'nın yörünge düzleminde olduğunu gösterin. (c) \(\vec A\cdot\vec r\)'yi hesaplayıp yörünge denklemini bulun ve \(|\vec A|\)'yı tanıyın.</p></div>
+    <div class="derive"><div class="derive-head"><span class="tag">Adım adım</span><h4>Üç araç: \(\dot{\vec L}=0\), BAC–CAB, \(\vec r\cdot\dot{\vec r}=r\dot r\)</h4></div>
+      <ol class="steps">
+        <li class="step"><p><b>(a)</b> Merkezi kuvvette \(\dot{\vec L}=0\), bu yüzden \(\dfrac{d}{dt}(\dot{\vec r}\times\vec L)=\ddot{\vec r}\times\vec L\). \(\ddot{\vec r}=-\dfrac{k}{\mu r^3}\vec r\) koy:</p>\[ \frac1k\,\ddot{\vec r}\times\vec L=-\frac{1}{r^3}\,\vec r\times(\vec r\times\dot{\vec r}) . \]</li>
+        <li class="step"><p>BAC–CAB: \(\vec a\times(\vec b\times\vec c)=\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)\). Ayrıca \(\frac{d}{dt}(\vec r\cdot\vec r)=2\vec r\cdot\dot{\vec r}=2r\dot r\) ⇒ \(\vec r\cdot\dot{\vec r}=r\dot r\):</p>\[ \vec r\times(\vec r\times\dot{\vec r})=\vec r\,(r\dot r)-\dot{\vec r}\,r^2\ \Rightarrow\ \frac1k\,\ddot{\vec r}\times\vec L=\frac{\dot{\vec r}}{r}-\frac{\dot r}{r^2}\vec r . \]</li>
+        <li class="step"><p>Öte yandan \(\dfrac{d\hat r}{dt}=\dfrac{d}{dt}\dfrac{\vec r}{r}=\dfrac{\dot{\vec r}}{r}-\dfrac{\dot r}{r^2}\vec r\). İkisi aynı:</p>\[ \boxed{\frac{d\vec A}{dt}=\frac1k\,\ddot{\vec r}\times\vec L-\frac{d\hat r}{dt}=0} . \]</li>
+        <li class="step"><p><b>(b)</b> \(\vec L\) yörünge düzlemine diktir. \((\dot{\vec r}\times\vec L)\perp\vec L\) ve \(\hat r\perp\vec L\) ⇒ \(\vec A\cdot\vec L=0\): \(\vec A\) yörünge düzleminde.</p></li>
+        <li class="step"><p><b>(c)</b> Üçlü çarpım döngüsel: \(\vec r\cdot(\dot{\vec r}\times\vec L)=\vec L\cdot(\vec r\times\dot{\vec r})=\ell^2/\mu\). Böylece</p>\[ \vec A\cdot\vec r=\frac{\ell^2}{\mu k}-r=\alpha-r . \]<p>\(\theta\), \(\vec A\) ile \(\vec r\) arasındaki açı olsun: \(\vec A\cdot\vec r=Ar\cos\theta\).</p></li>
+        <li class="step"><div class="box" style="margin:.4rem 0"><span class="box-label">Sonuç</span>\[ \alpha=r(1+A\cos\theta)\ \Rightarrow\ \frac{\alpha}{r}=1+A\cos\theta,\qquad \alpha=\frac{\ell^2}{\mu k} . \]<p>Konik denklemiyle karşılaştır: \(|\vec A|=\varepsilon\) ve \(\vec A\) günberiyi (\(\theta=0\), en küçük \(r\)) gösterir.</p></div></li>
+        <li class="step"><p><b>Kontrol.</b> \(\dot{\vec r}\perp\vec L\) ⇒ \(|\dot{\vec r}\times\vec L|=v\ell\):</p>\[ A^2=\frac{v^2\ell^2}{k^2}-\frac{2\ell^2}{\mu kr}+1=1+\frac{2\ell^2}{\mu k^2}\Big(\tfrac12\mu v^2-\frac kr\Big)=1+\frac{2E\ell^2}{\mu k^2}=\varepsilon^2\ \checkmark \]</li>
+      </ol></div>
+    <p class="tip"><b>Neden önemli:</b> Kepler yörüngesi kapanır çünkü günberi yönü \(\vec A\) sabittir. Kuvvet \(1/r^2\)'den saparsa (GR düzeltmesi, \(1/r^3\) terimi) \(\vec A\) döner: presesyon. \(\vec A\), \(E\) ve \(\vec L\)'ye ek “fazladan” bir korunan büyüklüktür (kuantum mekaniğinde de önemli).</p>
+    <label class="solved"><input type="checkbox" id="sv-ders-rl"> Çözdüm</label>
+  </article>
+
+  <article class="prob" id="ders-gr" data-short="GR: günberi kayması">
+    <div class="prob-head"><span class="pid">Ders 12.11</span><span class="lvl">derste türetildi · T&amp;M 8.9</span></div>
+    <h3>Genel görelilik düzeltmesi ve Merkür'ün günberi kayması</h3>
+    <div class="box q"><span class="box-label">Soru</span><p>Genel görelilik etkin potansiyele küçük bir terim ekler:</p>\[ U_{\text{etkin}}=-\frac k\rho+\frac{\ell^2}{2\mu\rho^2}-\frac{k\ell^2}{\mu^2c^2\rho^3} . \]<p>Binet denklemini kullanarak hemen hemen çembersel bir yörüngenin günberisinin her turda ne kadar ilerlediğini (\(\Delta\varphi\)) bulun.</p></div>
+    <div class="derive"><div class="derive-head"><span class="tag">Adım adım</span><h4>\(\rho\to1/u\) hilesi + doğrusal bozulma</h4></div>
+      <ol class="steps">
+        <li class="step"><p>Yeni terimin kuvveti \(F_{\text{yeni}}=-\dfrac{dU_{\text{yeni}}}{d\rho}=-\dfrac{3k\ell^2}{\mu^2c^2\rho^4}\). \(u=1/\rho\) ile \(F(1/u)=-ku^2-\dfrac{3k\ell^2}{\mu^2c^2}u^4\).</p></li>
+        <li class="step"><p>Binet:</p>\[ u''+u=-\frac{\mu}{\ell^2u^2}F(1/u)=\frac{\mu k}{\ell^2}+\frac{3k}{\mu c^2}u^2 . \]<p>İlk terim \(u_0=\mu k/\ell^2=1/\alpha\): Newton çemberi.</p></li>
+        <li class="step"><p>Bozulma: \(u=u_0+u_1(\varphi)\), \(u_1\ll u_0\). \(u^2\approx u_0^2+2u_0u_1\) (\(u_1^2\) atılır). \(\frac{3k}{\mu c^2}\cdot2u_0=\frac{6k^2}{\ell^2c^2}\) olduğundan:</p>\[ u_1''+\Big(1-\frac{6k^2}{\ell^2c^2}\Big)u_1=\frac{3\mu k^3}{c^2\ell^4} . \]</li>
+        <li class="step"><p>Çözüm: sabit + \(A\cos(\omega\varphi)\), \(\omega=\sqrt{1-6k^2/\ell^2c^2}\). \(u\) en büyük değerine (günberi) \(\varphi\)'de \(2\pi\) değil, \(2\pi/\omega\) aralıkla döner.</p></li>
+        <li class="step"><p>\(k/\ell c\ll1\): \(1/\omega\approx1+\dfrac{3k^2}{\ell^2c^2}\).</p><div class="box" style="margin:.4rem 0"><span class="box-label">Sonuç</span>\[ \Delta\varphi=\frac{2\pi}{\omega}-2\pi\approx\frac{6\pi k^2}{\ell^2c^2}\quad\text{(her turda, hareket yönünde)} . \]</div></li>
+        <li class="step"><p>Gezegen için \(k=GMm\), \(\ell^2=\mu k\,a(1-\varepsilon^2)\) (\(\mu\approx m\)): \(\Delta\varphi=\dfrac{6\pi GM}{c^2a(1-\varepsilon^2)}\). Merkür'de yüzyılda yaklaşık \(43''\); Newton'cu pertürbasyonların açıklayamadığı kısım budur.</p></li>
+        <li class="step"><p><b>Boyut kontrolü.</b> \([k]=ML^3T^{-2}\), \([\ell]=ML^2T^{-1}\) ⇒ \([k/\ell]=LT^{-1}\), yani \(k/\ell c\) boyutsuz ✓.</p></li>
+      </ol></div>
+    <label class="solved"><input type="checkbox" id="sv-ders-gr"> Çözdüm</label>
+  </article>
 </section>
 
 <!-- ================================================= KONU 4 -->
 <section class="topic" id="konu4" data-topic="Parçacık sistemleri">
   <header class="ch-head">
-    <p class="eyebrow"><span>Konu 4</span><span class="sess">T&amp;M Bölüm 9</span></p>
+    <p class="eyebrow"><span>Konu 4</span><span class="sess">T&amp;M Bölüm 9 · Tong Böl. 4 · Ders 19–23 Kasım</span></p>
     <h2>Parçacık sistemleri</h2>
-    <p class="ch-lede">Kütle merkezi integrali ve momentum ile enerji kısıtlarının birlikte kullanıldığı patlama problemi.</p>
+    <p class="ch-lede">Kütle merkezi, patlama, değişken kütleli sistemler (zincir, ip, roket), LAB ↔ KM çarpışma kinematiği, enerji kaybı ve saçılma tesir kesiti.</p>
   </header>
+  <div class="box ex"><span class="box-label">Hatırlatma</span>
+    <p>Sistem için: \(\dot{\vec P}=\sum\vec F^{\text{dış}}\), \(\dot{\vec L}=\sum\vec r_a\times\vec F_a^{\text{dış}}\) (güçlü III. yasa), \(T=\tfrac12M\dot R^2+\sum\tfrac12m_a|\dot{\vec y}_a|^2\) (\(\vec y_a\): KM'ye göre konum).</p>
+    \[ \tan\psi=\frac{\sin\theta}{\cos\theta+m_1/m_2},\qquad \sigma(\theta)=\frac{b}{\sin\theta}\Big|\frac{db}{d\theta}\Big|,\qquad m\frac{dv}{dt}=F_{\text{dış}}-u\frac{dm}{dt} . \]
+    <p>\(\psi\): LAB'da saçılma açısı, \(\theta\): KM'de saçılma açısı (hedef durgun); \(u\): rokete göre gaz hızı.</p>
+  </div>
 
   <article class="prob" id="tm9-2" data-short="Koninin kütle merkezi">
     <div class="prob-head"><span class="pid">T&amp;M 9-2</span><span class="lvl">Seviye 2 · kitapçık s. 81 · ek soru</span></div>
@@ -1259,6 +1482,130 @@ body.nav-lock { overflow: hidden; }
       </ol></div>
     <label class="solved"><input type="checkbox" id="sv-tm9-9"> Çözdüm</label>
   </article>
+
+  <article class="prob" id="ders-zincir" data-short="Katlanmış zincirde gerilme">
+    <div class="prob-head"><span class="pid">Ders 19.11</span><span class="lvl">derste çözüldü · T&amp;M Örnek 9.2</span></div>
+    <h3>Katlanmış zincir: bir uç bırakılınca tutma noktasındaki gerilme</h3>
+    <div class="box q"><span class="box-label">Soru</span><p>Uzunluğu \(L\), kütlesi \(M\) (\(\rho=M/L\)) olan düzgün zincirin iki ucu yan yana \(A\) ve \(B\)'de tutuluyor; zincir U biçiminde sarkıyor (her kol \(L/2\)). \(t=0\)'da \(B\) ucu bırakılıyor. \(x\), bu ucun düştüğü mesafe; \(A\) kolunun hareket etmediği kabul ediliyor. \(A\)'daki gerilme \(T(x)\)'i iki modelde bulun: (1) serbest uç serbest düşer (\(\ddot x=g\)); (2) mekanik enerji korunur.</p></div>
+    <div class="derive"><div class="derive-head"><span class="tag">Adım adım</span><h4>\(T=Mg-\dot P\), \(P\) yalnız hareketli koldan</h4></div>
+      <ol class="steps">
+        <li class="step"><p><b>Geometri.</b> \(A\) kolu \((L+x)/2\), hareketli \(B\) kolu \((L-x)/2\) uzunlukta; ikisi \((L+x)/2\) derinlikte birleşir. Yalnız \(B\) kolu \(\dot x\) ile hareket eder:</p>\[ P=\frac{\rho}{2}(L-x)\,\dot x . \]</li>
+        <li class="step"><p>Tüm zincire Newton (dış kuvvetler: toplam ağırlık \(Mg\) aşağı, \(A\)'daki gerilme \(T\) yukarı):</p>\[ \dot P=Mg-T\ \Rightarrow\ T=Mg-\dot P,\qquad \dot P=\frac\rho2\big[\ddot x(L-x)-\dot x^2\big] . \]</li>
+        <li class="step"><p><b>(1) Serbest düşme:</b> \(\ddot x=g\), \(\dot x^2=2gx\) ⇒ \(\dot P=\dfrac{\rho g}{2}(L-3x)\):</p><div class="box" style="margin:.4rem 0"><span class="box-label">Sonuç (1)</span>\[ T=\frac{Mg}{2}\Big(1+\frac{3x}{L}\Big),\qquad T_{\max}=T(L)=2Mg . \]</div></li>
+        <li class="step"><p><b>(2) Enerji korunumu.</b> Başta her kolun KM'si \(L/4\) aşağıda: \(U_0=-MgL/4\). Sonra \(U_A=-\frac{\rho g}{8}(L+x)^2\), \(U_B=-\frac{\rho g}{8}(L-x)(L+3x)\) (\(B\) kolunun KM'si \(x+\frac{L-x}{4}\) derinlikte), \(K=\frac\rho4(L-x)\dot x^2\). \((L+x)^2+(L-x)(L+3x)=2L^2+4Lx-2x^2\) ile:</p>\[ \dot x^2=g\,\frac{x(2L-x)}{L-x} . \]</li>
+        <li class="step"><p>Türev alıp \(\ddot x\)'i bul:</p>\[ \ddot x=g\Big[1+\frac{x(2L-x)}{2(L-x)^2}\Big]>g\ (\text{serbest düşmeden hızlı!}),\qquad \ddot x(L-x)-\dot x^2=g\,\frac{2L^2-6Lx+3x^2}{2(L-x)} . \]</li>
+        <li class="step"><div class="box" style="margin:.4rem 0"><span class="box-label">Sonuç (2)</span>\[ T=\frac{Mg}{4L}\,\frac{2L^2+2Lx-3x^2}{L-x}\ \xrightarrow{\ x\to L\ }\ \infty . \]</div><p>\(x=0\)'da iki model de \(Mg/2\) verir ✓ (başta her uç ağırlığın yarısını taşır).</p></li>
+        <li class="step"><p><b>Yorum.</b> Gerçek zincir iki modelin arasındadır. Enerji korunan modelde uç \(g\)'den hızlı ivmelenir ve gerilme ıraksar: kırbaç şaklaması. Serbest düşme modelinde ise kıvrımda enerji kaybolur.</p></li>
+      </ol></div>
+    <label class="solved"><input type="checkbox" id="sv-ders-zincir"> Çözdüm</label>
+  </article>
+
+  <article class="prob" id="tm9-15" data-short="Delikten düşen ip yığını">
+    <div class="prob-head"><span class="pid">T&amp;M 9-15</span><span class="lvl">bu yılın self-study listesi · geçen yılın PS6'sında da var</span></div>
+    <h3>Masadaki delikten düşen yığın hâlindeki ip</h3>
+    <div class="box q"><span class="box-label">Soru</span><p>Pürüzsüz bir ip (toplam uzunluk \(L\)) masadaki bir deliğin üstüne yığılmış. \(t=0\)'da bir ucu delikten düşmeye başlıyor ve kalanını düzgünce çekiyor. Sürtünme yok. İpin hızını ve ivmesini, ucun düştüğü mesafe \(x\)'in fonksiyonu olarak bulun.</p></div>
+    <div class="derive"><div class="derive-head"><span class="tag">Adım adım</span><h4>\(F=dp/dt\), değişken kütle, integral çarpanı</h4></div>
+      <ol class="steps">
+        <li class="step"><p>Sistem: sarkan kısım, \(m=\sigma x\) (yığın durgun). Yığından alınan her parça sıfırdan \(v\)'ye hızlanır:</p>\[ \sigma xg=\frac{d}{dt}(\sigma x\dot x)=\sigma\big(\dot x^2+x\ddot x\big) . \]</li>
+        <li class="step"><p>\(\ddot x=v\,dv/dx\) ve \(w:=v^2\) (\(dw/dx=2v\,dv/dx\)): \(xg=w+\dfrac x2\dfrac{dw}{dx}\). \(2x\) ile çarpınca sol taraf tam türev olur:</p>\[ 2x^2g=\frac{d}{dx}\big(x^2w\big)\ \Rightarrow\ x^2w=\tfrac23gx^3\quad(x=0\text{'da }w=0) . \]</li>
+        <li class="step"><div class="box" style="margin:.4rem 0"><span class="box-label">Sonuç</span>\[ v=\sqrt{\frac{2gx}{3}},\qquad a=v\frac{dv}{dx}=\frac g3\ (\text{sabit}) . \]</div></li>
+        <li class="step"><p><b>Enerji kaybı</b> (ip tamamen düştüğünde, \(x=L\)): \(T_f=\tfrac12m\cdot\tfrac23gL=\tfrac13mgL\), \(U_f=-\tfrac12mgL\) ⇒ \(E_f=-\tfrac16mgL\). Kayıp \(\tfrac16mgL\): her parça yığından ani, esnek olmayan bir sarsıntıyla hız kazanır.</p></li>
+      </ol></div>
+    <p class="tip"><b>Neden \(g\) değil \(g/3\)?</b> Yığından alınan parçayı hızlandırmak için gereken \(\dot m v\) terimi düşen kısmı frenler. Masada düz duran ip (masadan kayan ip) farklı bir problemdir: orada bütün ip baştan hareket eder ve \(\ddot x=gx/L\) olur. (Geçen yılın PS6 çözümü kuvvet serisi tahminiyle aynı sonucu buluyor.)</p>
+    <label class="solved"><input type="checkbox" id="sv-tm9-15"> Çözdüm</label>
+  </article>
+
+  <article class="prob" id="ders-silindir" data-short="Silindirden açılan ip">
+    <div class="prob-head"><span class="pid">Ders 23.11</span><span class="lvl">derste çözüldü · sistemin enerjisi</span></div>
+    <h3>Dönebilen silindirden açılan ip: \(\dot\theta^2(\theta)\)</h3>
+    <div class="box q"><span class="box-label">Soru</span><p>Kütlesi \(M\), yarıçapı \(R\) olan ince cidarlı silindir (\(I=MR^2\)) yatay simetri ekseni etrafında sürtünmesiz dönebiliyor. Kütlesi \(m\), uzunluğu \(2\pi R\) olan düzgün ip (\(\rho=m/2\pi R\)) silindire bir kez sarılı: bir ucu silindire sabit, diğer ucu serbest. \(t\lt0\)'da sistem durgun ve iki uç da silindirin yan noktasında (eksen hizasında). Serbest uç açılmaya başlıyor. Silindir \(\theta\) kadar döndüğünde (açılan ip \(R\theta\)) \(\dot\theta^2\) nedir?</p></div>
+    <div class="derive"><div class="derive-head"><span class="tag">Adım adım</span><h4>Yerçekiminin işi = kinetik enerjideki değişim</h4></div>
+      <ol class="steps">
+        <li class="step"><p><b>Enerji neden korunur?</b> İp kaymadan açılır. Sarılı kısım silindirle, sarkan kısım düşeyde, ikisi de aynı \(R\dot\theta\) hızıyla gider; ani sarsıntı yok. Kinetik enerji:</p>\[ K=\tfrac12MR^2\dot\theta^2+\tfrac12m(R\dot\theta)^2=\tfrac12(m+M)R^2\dot\theta^2 . \]</li>
+        <li class="step"><p><b>Yerçekiminin işi.</b> Son durum = tam halka (potansiyeli sıfır, KM eksende) eksi yan noktanın hemen altındaki \(\theta\) açılık yay + yan noktadan aşağı sarkan \(R\theta\) uzunluk. Yani sanki o yay parçası (yükseklik \(-R\sin\varphi\)) alınıp yan noktanın altına (derinlik \(x=R\varphi\)) asılmış:</p>\[ dW=(\rho\,dx)\,g\Big(x-R\sin\frac xR\Big),\qquad W=\int_0^{R\theta}\rho g\Big(x-R\sin\frac xR\Big)dx=\rho g\Big[\frac{(R\theta)^2}{2}+R^2(\cos\theta-1)\Big] . \]</li>
+        <li class="step"><p>İş–enerji: \(\tfrac12(m+M)R^2\dot\theta^2=W\). \(R^2\) iki tarafta sadeleşir:</p><div class="box" style="margin:.4rem 0"><span class="box-label">Sonuç</span>\[ \dot\theta^2=\frac{\rho g}{m+M}\Big[\theta^2-2(1-\cos\theta)\Big]=\frac{mg}{2\pi R(m+M)}\Big[\theta^2-2(1-\cos\theta)\Big],\qquad 0\le\theta\le2\pi . \]</div></li>
+        <li class="step"><p><b>Kontrol.</b> Küçük \(\theta\): \(\theta^2-2(1-\cos\theta)\approx\theta^4/12\ge0\) ✓. Başlangıç kararsız bir dengedir, sistem yavaşça kalkar. Boyut: \(\rho g/(m+M)\) birimi \(T^{-2}\) ✓.</p></li>
+        <li class="step"><p><b>Derste eklenen not (Noether):</b> zaman ötelemesi ⇒ enerji, uzay ötelemesi ⇒ momentum, dönme ⇒ açısal momentum korunumu. Burada eksene göre açısal momentum korunmaz: sarkan kısmın ağırlığı tork uygular.</p></li>
+      </ol></div>
+    <label class="solved"><input type="checkbox" id="sv-ders-silindir"> Çözdüm</label>
+  </article>
+
+  <article class="prob" id="ders-labkm" data-short="LAB ↔ KM: tan ψ">
+    <div class="prob-head"><span class="pid">Ders 23.11</span><span class="lvl">derste türetildi · T&amp;M 9.6–9.7 · + T&amp;M 9-34</span></div>
+    <h3>Esnek çarpışma: LAB ↔ KM dönüşümü ve en büyük saçılma açısı</h3>
+    <div class="box q"><span class="box-label">Soru</span><p>\(m_1\), \(\vec u_1\) hızıyla durgun \(m_2\)'ye esnek çarpıyor. KM çerçevesinde saçılma açısı \(\theta\); LAB'da \(m_1\)'in saçılma açısı \(\psi\), \(m_2\)'nin geri tepme açısı \(\zeta\). (a) \(\tan\psi\)'yi \(\theta\) ve \(m_1/m_2\) cinsinden bulun. (b) \(\zeta\) ve \(v_2\)? (c) \(m_1>m_2\) ise \(\psi\)'nin en büyük değeri? (d) \(T_1/T_0\)? (e) T&amp;M 9-34: eşit kütleli bilardo topları, \(\psi=45^\circ\). Son hızlar ve \(\zeta\)?</p></div>
+    <div class="derive"><div class="derive-head"><span class="tag">Adım adım</span><h4>KM'de yalnız yön döner; Galile toplamasıyla LAB'a dön</h4></div>
+      <ol class="steps">
+        <li class="step"><p>KM hızı \(\vec V=\dfrac{m_1\vec u_1}{m_1+m_2}\). KM'de ilk hızlar \(u_1'=u_1-V=\dfrac{m_2u_1}{m_1+m_2}\) ve \(u_2'=-V\); toplam momentum sıfır.</p></li>
+        <li class="step"><p>Esnek: KM'de hız büyüklükleri değişmez, yalnız yön \(\theta\) kadar döner: \(v_1'=u_1'\), \(v_2'=V\); \(\vec v_2'\) her zaman \(\vec v_1'\)'ne zıttır.</p></li>
+        <li class="step"><p><b>(a)</b> \(\vec v_1=\vec v_1'+\vec V\) (derste: “Newton mekaniğinde hız toplama”): \(v_1\sin\psi=v_1'\sin\theta\), \(v_1\cos\psi=v_1'\cos\theta+V\). \(V/v_1'=m_1/m_2\):</p>\[ \boxed{\tan\psi=\frac{\sin\theta}{\cos\theta+m_1/m_2}} . \]</li>
+        <li class="step"><p><b>(b)</b> \(\vec v_2=\vec v_2'+\vec V\), \(|\vec v_2'|=V\), yönü \(\theta+\pi\): \(\vec v_2=V(1-\cos\theta,\,-\sin\theta)\). \(\tan\zeta=\dfrac{\sin\theta}{1-\cos\theta}=\cot\dfrac\theta2\):</p>\[ \boxed{\zeta=\frac{\pi-\theta}{2}},\qquad v_2=2V\sin\frac\theta2 . \]</li>
+        <li class="step"><p><b>(c)</b> Derste çizilen diyagram: \(\vec v_1\)'in ucu, \(\vec V\)'nin ucunda merkezli, \(v_1'\) yarıçaplı çember üzerinde. \(V\lt v_1'\) (\(m_1\lt m_2\)): her \(\psi\) mümkün, \(\theta\leftrightarrow\psi\) bire bir. \(V>v_1'\) (\(m_1>m_2\)): \(\vec v_1\) çembere teğetken \(\psi\) en büyük:</p>\[ \boxed{\sin\psi_{\max}=\frac{v_1'}{V}=\frac{m_2}{m_1}} . \]<p>\(\psi\lt\psi_{\max}\) olan her açıya iki \(\theta\) karşılık gelir (derste “ileri” \(\theta_f\) ve “geri” \(\theta_b\)).</p></li>
+        <li class="step"><p><b>(d)</b> Kosinüs teoremi: \(v_1^2=v_1'^2+V^2+2v_1'V\cos\theta\):</p>\[ \boxed{\frac{T_1}{T_0}=\frac{m_1^2+m_2^2+2m_1m_2\cos\theta}{(m_1+m_2)^2}} . \]<p>Kafa kafaya (\(\theta=\pi\)): \(\Big(\dfrac{m_1-m_2}{m_1+m_2}\Big)^2\).</p></li>
+        <li class="step"><p><b>(e)</b> \(m_1=m_2\): \(\tan\psi=\dfrac{\sin\theta}{1+\cos\theta}=\tan\dfrac\theta2\Rightarrow\psi=\theta/2\), yani \(\psi+\zeta=\pi/2\): eşit kütleler dik açıyla ayrılır. Momentum \(\vec u=\vec v_1+\vec v_2\) ve enerji \(u^2=v_1^2+v_2^2\) bir dik üçgen kurar: \(v_1=u\cos\psi\), \(v_2=u\sin\psi\). \(\psi=45^\circ\):</p>\[ \boxed{\zeta=45^\circ,\qquad v_1=v_2=\frac{u}{\sqrt2}} . \]</li>
+      </ol></div>
+    <label class="solved"><input type="checkbox" id="sv-ders-labkm"> Çözdüm</label>
+  </article>
+
+  <article class="prob" id="tm9-28" data-short="Çarpışmada enerji kaybı (3 soru)">
+    <div class="prob-head"><span class="pid">T&amp;M 9-28</span><span class="lvl">+ 9-23, 9-32 · üçü de bu yılın self-study listesinde</span></div>
+    <h3>Çarpışmada kinetik enerji kaybı: üç kısa soru</h3>
+    <div class="box q"><span class="box-label">Soru</span><p>(9-23) \(m_1\), \(u\) hızıyla durgun \(m_2\)'ye çarpıp yapışıyor. İlk kinetik enerjinin ne kadarı kaybolur? (9-28) \(m_1\), durgun \(m_2\) ile esnek çarpışıyor. \(m_1\)'in kaybedebileceği en büyük kinetik enerji oranı nedir? Olayı tarif edin. (9-32) \(m\) kütleli parçacık \(u\) hızıyla durgun \(2m\)'ye kafa kafaya çarpıyor. Toplam kinetik enerji kaybını en büyük yapan sekme katsayısı için son hızlar \(v_1\), \(v_2\)?</p></div>
+    <div class="derive"><div class="derive-head"><span class="tag">Adım adım</span><h4>Kayıp yalnızca KM'deki iç enerjiden gelir</h4></div>
+      <ol class="steps">
+        <li class="step"><p><b>Genel araç.</b> \(T=\tfrac12MV^2+\tfrac12\mu u_{\text{göreli}}^2\). Momentum korunur, yani \(\tfrac12MV^2\) değişmez. Kayıp yalnız iç enerjiden: \(e\) sekme katsayısı ise (\(v_{\text{göreli}}=e\,u_{\text{göreli}}\))</p>\[ Q=\tfrac12\mu u^2(1-e^2) . \]</li>
+        <li class="step"><p><b>(9-23)</b> Yapışma \(e=0\): iç enerjinin tamamı gider:</p>\[ \frac{\Delta T}{T_0}=\frac{\tfrac12\mu u^2}{\tfrac12m_1u^2}=\frac{\mu}{m_1}=\boxed{\frac{m_2}{m_1+m_2}} . \]</li>
+        <li class="step"><p><b>(9-28)</b> Esnek; \(m_1\)'in kalan enerjisi \(T_1/T_0=\dfrac{m_1^2+m_2^2+2m_1m_2\cos\theta}{(m_1+m_2)^2}\) (LAB ↔ KM sorusu). En küçük değer \(\theta=\pi\)'de (kafa kafaya):</p>\[ \Big(\frac{\Delta T_1}{T_0}\Big)_{\max}=1-\Big(\frac{m_1-m_2}{m_1+m_2}\Big)^2=\boxed{\frac{4m_1m_2}{(m_1+m_2)^2}} . \]<p>\(m_1\lt m_2\) ise \(m_1\) geri seker; \(m_1>m_2\) ise yavaşlayarak ileri gider. \(m_1=m_2\)'de enerjinin tamamı aktarılır ve \(m_1\) durur. Reaktörde nötron yavaşlatıcı olarak hafif çekirdekler bu yüzden seçilir (T&amp;M 9-25).</p></li>
+        <li class="step"><p><b>(9-32)</b> \(Q\propto(1-e^2)\) ⇒ en büyük kayıp \(e=0\)'da. Genel \(e\) için momentum \(mu=mv_1+2mv_2\) ve \(v_2-v_1=eu\):</p>\[ v_1=\frac{(1-2e)u}{3},\qquad v_2=\frac{(1+e)u}{3}\ \xrightarrow{\ e=0\ }\ \boxed{v_1=v_2=\frac u3} . \]<p>Kayıp \(\tfrac12\mu u^2=\tfrac13mu^2=\tfrac23T_0\) (9-23 formülüyle aynı: \(m_2/(m_1+m_2)=2/3\)) ✓.</p></li>
+      </ol></div>
+    <label class="solved"><input type="checkbox" id="sv-tm9-28"> Çözdüm</label>
+  </article>
+
+  <article class="prob" id="ders-ruth" data-short="Rutherford: b(θ), σ(θ)">
+    <div class="prob-head"><span class="pid">Ders 12.11</span><span class="lvl">derste türetildi · T&amp;M 9.10</span></div>
+    <h3>Rutherford saçılması: \(b(\theta)\) ve \(\sigma(\theta)\)</h3>
+    <div class="box q"><span class="box-label">Soru</span><p>İtici kuvvet \(F=k/r^2\) (\(k=qQ/4\pi\varepsilon_0>0\)); indirgenmiş kütle \(\mu\), sonsuzdaki hız \(v_0\), çarpma parametresi \(b\), enerji \(E=\tfrac12\mu v_0^2\). Yörünge hiperbol: \(\alpha/r=\varepsilon\cos\varphi-1\). (a) Saçılma açısı \(\theta\) ile \(b\) arasındaki bağıntı? (b) \(\sigma(\theta)\)? (c) Toplam tesir kesiti?</p></div>
+    <div class="derive"><div class="derive-head"><span class="tag">Adım adım</span><h4>Asimptot açısı, sonra \(\sigma\) formülü</h4></div>
+      <ol class="steps">
+        <li class="step"><p>Korunan büyüklükler: \(E=\tfrac12\mu v_0^2>0\) ve \(\ell=\mu bv_0\) (gelen ve giden asimptotlarda aynı \(b\)).</p></li>
+        <li class="step"><p>Asimptot: \(r\to\infty\) ⇒ \(\varepsilon\cos\varphi_\infty=1\). Saçılma açısı \(\theta=\pi-2\varphi_\infty\) (derste \(\psi+2\alpha=\pi\)). \(\cos\varphi_\infty=1/\varepsilon\) ⇒</p>\[ \tan^2\varphi_\infty=\varepsilon^2-1=\frac{2E\ell^2}{\mu k^2}=\frac{\mu^2b^2v_0^4}{k^2} . \]</li>
+        <li class="step"><p>\(\tan\varphi_\infty=\cot\frac\theta2\):</p><div class="box" style="margin:.4rem 0"><span class="box-label">Sonuç (a)</span>\[ \tan\frac\theta2=\frac{k}{\mu bv_0^2}\quad\Longleftrightarrow\quad b=\frac{k}{2E}\cot\frac\theta2 . \]</div></li>
+        <li class="step"><p><b>(b)</b> \(\Big|\dfrac{db}{d\theta}\Big|=\dfrac{k}{2E}\cdot\dfrac{1}{2\sin^2(\theta/2)}\) ve \(\sin\theta=2\sin\frac\theta2\cos\frac\theta2\):</p>\[ \sigma(\theta)=\frac{b}{\sin\theta}\Big|\frac{db}{d\theta}\Big|=\boxed{\Big(\frac{k}{4E}\Big)^2\frac{1}{\sin^4(\theta/2)}} . \]</li>
+        <li class="step"><p><b>(c)</b> \(\theta\to0\)'da \(\sigma\propto\theta^{-4}\), \(\int\sigma\,d\Omega\) ıraksar: \(\sigma_T=\infty\). Neden: \(1/r\) potansiyeli uzun menzilli, her \(b\) bir miktar saçılma verir. (Sert kürede \(\sigma_T=\pi a^2\) sonluydu.)</p></li>
+        <li class="step"><p><b>Bağlantı.</b> \(b=0\) (kafa kafaya) ⇒ \(\theta=\pi\) ve en yakın yaklaşma \(k/r_{\min}=E\) (KM enerjisi). 2026 MT1 S4 tam olarak buydu. Burada \(\theta\) KM'deki açıdır; ağır hedefte LAB açısıyla aynıdır.</p></li>
+      </ol></div>
+    <label class="solved"><input type="checkbox" id="sv-ders-ruth"> Çözdüm</label>
+  </article>
+
+  <article class="prob" id="tm9-50" data-short="F = k/r³ ile tesir kesiti">
+    <div class="prob-head"><span class="pid">T&amp;M 9-50</span><span class="lvl">bu yılın self-study listesi · tesir kesiti</span></div>
+    <h3>\(F=k/r^3\) itici kuvvetle saçılma kesiti</h3>
+    <div class="box q"><span class="box-label">Soru</span><p>Sabit bir kuvvet merkezi, \(m\) kütleli parçacığı \(F(r)=k/r^3\) yasasıyla saçıyor. İlk hız \(u_0\) ise</p>\[ \sigma(\theta)=\frac{k\pi^2}{mu_0^2}\,\frac{\pi-\theta}{\theta^2(2\pi-\theta)^2\sin\theta} \]<p>olduğunu gösterin.</p></div>
+    <div class="derive"><div class="derive-head"><span class="tag">Adım adım</span><h4>Binet → süpürülen açı → \(b(\theta)\) → \(\sigma\)</h4></div>
+      <ol class="steps">
+        <li class="step"><p>Binet (\(F(1/u)=+ku^3\), itici):</p>\[ u''+u=-\frac{m}{\ell^2u^2}\,ku^3\ \Rightarrow\ u''+\gamma^2u=0,\qquad \gamma^2=1+\frac{mk}{\ell^2} . \]</li>
+        <li class="step"><p>Sonsuzdan gelir (\(\phi=0\)'da \(u=0\)): \(u=A\sin(\gamma\phi)\). \(\gamma\phi=\pi\)'de tekrar \(u=0\), yani sonsuza gider. Süpürülen açı \(\Delta\phi=\pi/\gamma\); saçılma açısı \(\theta=\pi-\Delta\phi\):</p>\[ \gamma=\frac{\pi}{\pi-\theta} . \]</li>
+        <li class="step"><p>\(\ell=mu_0b\) ⇒ \(\gamma^2-1=\dfrac{k}{mu_0^2b^2}\). Öte yandan \(\gamma^2-1=\dfrac{\pi^2-(\pi-\theta)^2}{(\pi-\theta)^2}=\dfrac{\theta(2\pi-\theta)}{(\pi-\theta)^2}\):</p>\[ b^2=\frac{k}{mu_0^2}\,\frac{(\pi-\theta)^2}{\theta(2\pi-\theta)} . \]</li>
+        <li class="step"><p><b>Hile:</b> \(\sigma=\dfrac{b}{\sin\theta}\Big|\dfrac{db}{d\theta}\Big|=\dfrac{1}{2\sin\theta}\Big|\dfrac{d(b^2)}{d\theta}\Big|\) karekökten kurtarır. \(x=\pi-\theta\) ile \(\dfrac{d}{dx}\dfrac{x^2}{\pi^2-x^2}=\dfrac{2\pi^2x}{(\pi^2-x^2)^2}\):</p>\[ \Big|\frac{d(b^2)}{d\theta}\Big|=\frac{k}{mu_0^2}\,\frac{2\pi^2(\pi-\theta)}{\theta^2(2\pi-\theta)^2} . \]</li>
+        <li class="step"><div class="box" style="margin:.4rem 0"><span class="box-label">Sonuç</span>\[ \sigma(\theta)=\frac{k\pi^2}{mu_0^2}\,\frac{\pi-\theta}{\theta^2(2\pi-\theta)^2\sin\theta}\ \checkmark \]</div></li>
+      </ol></div>
+    <label class="solved"><input type="checkbox" id="sv-tm9-50"> Çözdüm</label>
+  </article>
+
+  <article class="prob" id="tm9-54" data-short="Roket: p_max, Stumblebum">
+    <div class="prob-head"><span class="pid">T&amp;M 9-54</span><span class="lvl">+ 9-12 · ikisi de bu yılın self-study listesinde · roket</span></div>
+    <h3>Roket: momentum ne zaman en büyük? Stumblebum araca yetişebilir mi?</h3>
+    <div class="box q"><span class="box-label">Soru</span><p>(9-54) Boş uzayda durgundan başlayan roket kütle atarak hızlanıyor (gaz hızı rokete göre \(u\)). Momentumu, ilk kütlenin hangi kesrinde en büyüktür? (9-12) Astronot Stumblebum ve itme ünitesi toplam 100 kg; bunun 10 kg'ı basınçlı tank, tankın içinde 2 kg gaz var. Gaz rokete göre 100 m/s ile çıkıyor. Yörünge aracı ona göre 3 m/s ile uzaklaşıyor. (a) Gazı biterken araca yetişebilir mi? (b) Yetişmek için boş tankı hangi hızla fırlatmalı?</p></div>
+    <div class="derive"><div class="derive-head"><span class="tag">Adım adım</span><h4>Tsiolkovsky: \(v=u\ln(m_0/m)\)</h4></div>
+      <ol class="steps">
+        <li class="step"><p>Dış kuvvet yok: \(m\,dv=-u\,dm\Rightarrow v=u\ln\dfrac{m_0}{m}\). (Genel hâl: sistemi \(t\) ve \(t+dt\)'de yaz, \(dP=F_{\text{dış}}dt\) ⇒ \(m\dot v=F_{\text{dış}}-u\dot m\).)</p></li>
+        <li class="step"><p><b>(9-54)</b> \(p=mv=um\ln\dfrac{m_0}{m}\). \(\dfrac{dp}{dm}=u\Big(\ln\dfrac{m_0}{m}-1\Big)=0\):</p>\[ \boxed{m=\frac{m_0}{e}\approx0{,}37\,m_0},\qquad p_{\max}=\frac{um_0}{e},\quad v=u . \]<p>Kontrol: \(m=m_0\)'da \(p=0\), \(m\to0\)'da \(p\to0\); arada maksimum olmalı ✓.</p></li>
+        <li class="step"><p><b>(9-12a)</b> Astronotun ilk durgun çerçevesinde: \(\ln\dfrac{100}{98}=-\ln(0{,}98)\approx0{,}02+\tfrac12(0{,}02)^2=0{,}0202\):</p>\[ \Delta v=100\ln\frac{100}{98}\approx2{,}02\ \text{m/s}\lt3\ \text{m/s} . \]<p><b>Yetişemez:</b> araç hâlâ yaklaşık 0,98 m/s ile uzaklaşıyor.</p></li>
+        <li class="step"><p><b>(9-12b)</b> Gaz bitince kütle 98 kg, hız 2,02 m/s. 8 kg'lık boş tankı geriye fırlatıp kalan 90 kg'ı en az 3 m/s'ye çıkarmalı:</p>\[ 98(2{,}02)=90(3)+8v_t\ \Rightarrow\ v_t\approx-9{,}0\ \text{m/s} . \]<p>Tank ilk çerçevede yaklaşık 9 m/s ile geriye, yani astronota göre yaklaşık <b>12 m/s</b> ile fırlatılmalı.</p></li>
+      </ol></div>
+    <p class="tip"><b>Sınavda roket:</b> Duyuruda özellikle anılıyor. Sarıoğlu'nun eski roket sorusu (yerçekimi + \(bmv\) direnci, kalkış koşulu, \(v(t)\), \(h(t)\)) “Çıkmış ara sınav soruları” bölümünde.</p>
+    <label class="solved"><input type="checkbox" id="sv-tm9-54"> Çözdüm</label>
+  </article>
 </section>
 
 <!-- ================================================= KONU 5 -->
@@ -1266,7 +1613,7 @@ body.nav-lock { overflow: hidden; }
   <header class="ch-head">
     <p class="eyebrow"><span>Konu 5</span><span class="sess">T&amp;M Bölüm 10</span></p>
     <h2>Eylemsiz olmayan referans sistemleri</h2>
-    <p class="ch-lede">Dönen Dünya'da etkin yerçekimi ve Coriolis sapması.</p>
+    <p class="ch-lede">Dönen Dünya'da etkin yerçekimi ve Coriolis sapması. <b>2. ara sınavın (14 Aralık) kapsamı dışında.</b></p>
   </header>
   <div class="box ex"><span class="box-label">Hatırlatma</span>
     \[ \vec a_{\text{dönen}}=\frac{\vec F}{m}-\underbrace{\vec\omega\times(\vec\omega\times\vec r)}_{\text{merkezkaç}}-\underbrace{2\vec\omega\times\vec v_{\text{dönen}}}_{\text{Coriolis}}\qquad(\vec\omega\ \text{sabit}). \]
