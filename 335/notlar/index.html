@@ -237,6 +237,14 @@ main { min-width: 0; max-width: 48rem; padding-block: 1rem 6rem; }
 .box.ext { --lbl: var(--acc); }
 .box p { margin: .5rem 0; }
 
+/* Video kutusu: bölüme uygun ders kayıtları */
+.box.vid { --lbl: var(--vel); }
+.chapter .vid-list { list-style: none; padding-left: 0; margin: 0; }
+.vid-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .65rem; }
+.chapter .vid-list li + li { margin-top: .45rem; }
+.vid-src { font: 500 .7rem/1.4 var(--font-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.box .vid-note { font-size: .92rem; color: var(--muted); margin-top: .7rem; }
+
 /* Adım adım türetim */
 .derive { margin: 1.6rem 0; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--panel); }
 .derive-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .8rem; padding: .85rem 1.15rem .2rem; }
@@ -565,6 +573,12 @@ body.nav-lock { overflow: hidden; }
     <p class="lab-try"><b>Dene:</b> \(V\)'yi atışın yatay hızına eşitleyin. Arabadaki gözlemci topu dümdüz yukarı çıkıp inerken görür, ama iki panelde de ivme oku aynıdır.</p>
   </figure>
 
+  <div class="box vid"><span class="box-label">Videolar</span>
+    <ul class="vid-list">
+      <li><a href="https://archive.org/details/MIT8.01F99/06.mp4" target="_blank" rel="noopener">Ders 6: Newton's Laws</a><span class="vid-src">MIT 8.01 · <span lang="en">Lewin</span> · giriş düzeyi</span></li>
+    </ul>
+  </div>
+
   <div class="quiz-set">
     <h3>Kendini sına</h3>
     <div class="quiz" data-answer="c">
@@ -708,6 +722,13 @@ body.nav-lock { overflow: hidden; }
     <p class="lab-try"><b>Dene:</b> \(\alpha\)'yı \(g\)'ye yaklaştırın: ip gerilmesi sıfıra iner ve kütleler asansöre göre durur. \(\alpha\) negatifken (yukarı ivmelenme) etkin yerçekimi artar.</p>
   </figure>
 
+  <div class="box vid"><span class="box-label">Videolar</span>
+    <ul class="vid-list">
+      <li><a href="https://archive.org/details/MIT8.01F99/08.mp4" target="_blank" rel="noopener">Ders 8: Friction</a><span class="vid-src">MIT 8.01 · <span lang="en">Lewin</span> · giriş düzeyi</span></li>
+      <li><a href="https://archive.org/details/MIT8.01F99/12.mp4" target="_blank" rel="noopener">Ders 12: Resistive Forces – Air Drag – Terminal Velocity</a><span class="vid-src">MIT 8.01 · <span lang="en">Lewin</span> · giriş düzeyi</span></li>
+    </ul>
+  </div>
+
   <div class="quiz-set">
     <h3>Kendini sına</h3>
     <div class="quiz" data-answer="b">
@@ -828,6 +849,13 @@ body.nav-lock { overflow: hidden; }
     <dl class="readout"></dl>
     <p class="lab-try"><b>Dene:</b> \(u\)'yu büyütün: \(\lambda\) büyüdükçe dönüş hızı fırlatma hızından bağımsızlaşır ve limit hız \(\sqrt{mg/k}\)'ye yapışır.</p>
   </figure>
+
+  <div class="box vid"><span class="box-label">Videolar</span>
+    <ul class="vid-list">
+      <li><a href="https://archive.org/details/MIT8.01F99/05.mp4" target="_blank" rel="noopener">Ders 5: Circular Motion – Perceived Gravity</a><span class="vid-src">MIT 8.01 · <span lang="en">Lewin</span> · giriş düzeyi</span></li>
+    </ul>
+    <p class="vid-note">Lewin düzgün çembersel hareketi ve merkezcil ivmeyi anlatıyor. \(F_r\), \(F_\theta\) türetimi için defterdeki adımlara bakın.</p>
+  </div>
 
   <div class="quiz-set">
     <h3>Kendini sına</h3>
@@ -1014,6 +1042,15 @@ body.nav-lock { overflow: hidden; }
     </ol>
   </div>
 
+  <div class="box vid"><span class="box-label">Videolar</span>
+    <ul class="vid-list">
+      <li><a href="https://www.youtube.com/watch?v=dL7wypLMY2Y" target="_blank" rel="noopener">Ders 9: Conservation laws and symmetries, Part 1</a><span class="vid-src">NTNU TFY4345 · <span lang="en">Linder</span> · T&amp;M düzeyi</span></li>
+      <li><a href="https://www.youtube.com/watch?v=_xFpZOLXBXk" target="_blank" rel="noopener">Ders 10: Conservation laws and symmetries, Part 2</a><span class="vid-src">NTNU TFY4345 · <span lang="en">Linder</span> · T&amp;M düzeyi</span></li>
+      <li><a href="https://archive.org/details/MIT8.01F99/11.mp4" target="_blank" rel="noopener">Ders 11: Work – Kinetic Energy – Potential Energy – Conservative Forces</a><span class="vid-src">MIT 8.01 · <span lang="en">Lewin</span> · giriş düzeyi</span></li>
+    </ul>
+    <p class="vid-note">NTNU dersleri Lagrange formalizmini kullanıyor; simetri ⇔ korunum fikri bu bölümdekiyle aynı.</p>
+  </div>
+
   <div class="quiz-set">
     <h3>Kendini sına: korunumlu mu?</h3>
     <div class="quiz" data-answer="a">
@@ -1118,6 +1155,12 @@ body.nav-lock { overflow: hidden; }
     <p class="lab-try"><b>Dene:</b> \(m_2\)'yi \(2m_1\)'e yaklaştırın. Denge noktası aşağı kayar ve ip yataylaşamaz hâle gelir; \(m_2\ge2m_1\) için denge yoktur.</p>
   </figure>
 
+  <div class="box vid"><span class="box-label">Videolar</span>
+    <ul class="vid-list">
+      <li><a href="https://archive.org/details/MIT8.01F99/13.mp4" target="_blank" rel="noopener">Ders 13: Potential Energy – Energy Considerations to Derive SHM</a><span class="vid-src">MIT 8.01 · <span lang="en">Lewin</span> · giriş düzeyi</span></li>
+    </ul>
+  </div>
+
   <div class="quiz-set">
     <h3>Kendini sına</h3>
     <div class="quiz" data-answer="c">
@@ -1204,6 +1247,13 @@ body.nav-lock { overflow: hidden; }
     <dl class="readout"></dl>
     <p class="lab-try"><b>Dene:</b> \(1:\sqrt2\) oranını seçin ve bekleyin. Eğri hiç kapanmaz, dikdörtgeni giderek doldurur. \(1:1\)'de faz farkını \(0^\circ\)'den \(90^\circ\)'ye çevirin: doğru, elipse dönüşür.</p>
   </figure>
+
+  <div class="box vid"><span class="box-label">Videolar</span>
+    <ul class="vid-list">
+      <li><a href="https://archive.org/details/MIT8.01F99/10.mp4" target="_blank" rel="noopener">Ders 10: Hooke's Law – Springs – Simple Harmonic Motion – Pendulum</a><span class="vid-src">MIT 8.01 · <span lang="en">Lewin</span> · giriş düzeyi</span></li>
+      <li><a href="https://archive.org/details/MIT8.01F99/30.mp4" target="_blank" rel="noopener">Ders 30: Simple Harmonic Oscillations – Energy Considerations</a><span class="vid-src">MIT 8.01 · <span lang="en">Lewin</span> · giriş düzeyi</span></li>
+    </ul>
+  </div>
 
   <div class="quiz-set">
     <h3>Kendini sına</h3>
@@ -1440,6 +1490,12 @@ body.nav-lock { overflow: hidden; }
     <p class="lab-try"><b>Dene:</b> Kare puls modunda pulsun genişliğini osilatörün periyoduna (\(2\pi/\omega_1\)) eşitleyin. İkinci basamak birinci salınımı neredeyse tam söndürür; bu doğrusallığın (süperpozisyonun) bir sonucudur.</p>
   </figure>
 
+  <div class="box vid"><span class="box-label">Videolar</span>
+    <ul class="vid-list">
+      <li><a href="https://archive.org/details/MIT8.01F99/31.mp4" target="_blank" rel="noopener">Ders 31: Forced Oscillations – Normal Modes – Resonance</a><span class="vid-src">MIT 8.01 · <span lang="en">Lewin</span> · giriş düzeyi</span></li>
+    </ul>
+  </div>
+
   <div class="quiz-set">
     <h3>Kendini sına</h3>
     <div class="quiz" data-answer="c">
@@ -1525,6 +1581,17 @@ body.nav-lock { overflow: hidden; }
       <li class="step"><p>Kuvvet yasası \(F=-k/\rho^n\): \(U''_{\text{etkin}}(\rho_0)=\dfrac{3\ell^2}{\mu\rho_0^4}-F'(\rho_0)=\dfrac{(3-n)k}{\rho_0^{n+1}}\).</p><div class="box" style="margin:.4rem 0"><span class="box-label">Sonuç</span><p>Çembersel yörünge kararlı \(\iff n\lt3\).</p></div></li>
       <li class="step"><p>Frekans oranı: \(\omega_\varphi^2=\ell^2/\mu^2\rho_0^4=k/\mu\rho_0^{n+1}\) ⇒ \(\omega_\rho/\omega_\varphi=\sqrt{3-n}\). Günberiden günöteye taranan açı (apsis açısı) \(\pi/\sqrt{3-n}\): Kepler'de (\(n=2\)) \(\pi\), yayda (\(n=-1\)) \(\pi/2\). Bertrand teoremi: <b>her</b> bağlı yörüngenin kapandığı yalnız bu iki kuvvet yasası vardır.</p></li>
     </ol>
+  </div>
+
+  <div class="box vid"><span class="box-label">Videolar</span>
+    <ul class="vid-list">
+      <li><a href="https://www.youtube.com/watch?v=Ow1SIHh1H4M" target="_blank" rel="noopener">Ders 13: Central forces, Part 1</a><span class="vid-src">NTNU TFY4345 · <span lang="en">Linder</span> · T&amp;M düzeyi</span></li>
+      <li><a href="https://www.youtube.com/watch?v=S3itDloAs7g" target="_blank" rel="noopener">Ders 14: Central forces, Part 2</a><span class="vid-src">NTNU TFY4345 · <span lang="en">Linder</span> · T&amp;M düzeyi</span></li>
+      <li><a href="https://www.youtube.com/watch?v=I2JUk5Wrujg" target="_blank" rel="noopener">Ders 15: Particle orbits and Virial theorem</a><span class="vid-src">NTNU TFY4345 · <span lang="en">Linder</span> · T&amp;M düzeyi</span></li>
+      <li><a href="https://www.youtube.com/watch?v=9HbxnBtkdQo" target="_blank" rel="noopener">Ders 16: Particle orbits and Virial theorem, Part 2</a><span class="vid-src">NTNU TFY4345 · <span lang="en">Linder</span> · T&amp;M düzeyi</span></li>
+      <li><a href="https://archive.org/details/MIT8.01F99/14.mp4" target="_blank" rel="noopener">Ders 14: Escape Velocities – Bound and Unbound Orbits – Circular Orbits</a><span class="vid-src">MIT 8.01 · <span lang="en">Lewin</span> · giriş düzeyi</span></li>
+    </ul>
+    <p class="vid-note">T&amp;M'ye yakın düzeydeki türetimler için NTNU 13–16. Lewin 14 bağlı ve bağlı olmayan yörüngeler için sezgi veriyor.</p>
   </div>
 
   <div class="quiz-set">
@@ -1630,6 +1697,15 @@ body.nav-lock { overflow: hidden; }
     </ul>
   </div>
 
+  <div class="box vid"><span class="box-label">Videolar</span>
+    <ul class="vid-list">
+      <li><a href="https://www.youtube.com/watch?v=S2iGF6u0YjU" target="_blank" rel="noopener">Ders 17: Kepler problem</a><span class="vid-src">NTNU TFY4345 · <span lang="en">Linder</span> · T&amp;M düzeyi</span></li>
+      <li><a href="https://www.youtube.com/watch?v=urOH9jdYPDc" target="_blank" rel="noopener">Ders 18: Kepler problem, Part 2</a><span class="vid-src">NTNU TFY4345 · <span lang="en">Linder</span> · T&amp;M düzeyi</span></li>
+      <li><a href="https://archive.org/details/MIT8.01F99/22.mp4" target="_blank" rel="noopener">Ders 22: Kepler's Laws – Elliptical Orbits – Change of Orbits</a><span class="vid-src">MIT 8.01 · <span lang="en">Lewin</span> · giriş düzeyi</span></li>
+    </ul>
+    <p class="vid-note">Lewin 22 yörünge değiştirmeyi de işliyor; 2025 MT2 S1'deki ani değişim fikrine yakın.</p>
+  </div>
+
   <div class="quiz-set">
     <h3>Kendini sına</h3>
     <div class="quiz" data-answer="a">
@@ -1719,6 +1795,12 @@ body.nav-lock { overflow: hidden; }
     </ol>
   </div>
 
+  <div class="box vid"><span class="box-label">Videolar</span>
+    <ul class="vid-list">
+      <li><a href="https://archive.org/details/MIT8.01F99/15.mp4" target="_blank" rel="noopener">Ders 15: Momentum – Conservation of Momentum – Center of Mass</a><span class="vid-src">MIT 8.01 · <span lang="en">Lewin</span> · giriş düzeyi</span></li>
+    </ul>
+  </div>
+
   <div class="quiz-set">
     <h3>Kendini sına</h3>
     <div class="quiz" data-answer="a">
@@ -1800,6 +1882,13 @@ body.nav-lock { overflow: hidden; }
     </ol>
   </div>
 
+  <div class="box vid"><span class="box-label">Videolar</span>
+    <ul class="vid-list">
+      <li><a href="https://archive.org/details/MIT8.01F99/16.mp4" target="_blank" rel="noopener">Ders 16: Collisions – Elastic and Inelastic – Center of Mass Frame</a><span class="vid-src">MIT 8.01 · <span lang="en">Lewin</span> · giriş düzeyi</span></li>
+    </ul>
+    <p class="vid-note">Lewin çarpışmaları ve KM çerçevesini giriş düzeyinde anlatıyor. LAB ↔ KM açı dönüşümü (\(\tan\psi\)) için defterdeki türetime bakın.</p>
+  </div>
+
   <div class="quiz-set">
     <h3>Kendini sına</h3>
     <div class="quiz" data-answer="b">
@@ -1865,6 +1954,14 @@ body.nav-lock { overflow: hidden; }
   \[ \sigma_{\text{LAB}}(\psi)=4\cos\psi\;\sigma_{\text{KM}}(2\psi),\qquad 0\le\psi\le\frac\pi2 . \]
   <p>Ağır hedefte (\(m_2\gg m_1\)) \(\psi\approx\theta\) ve iki tesir kesiti aynıdır.</p>
 
+  <div class="box vid"><span class="box-label">Videolar</span>
+    <ul class="vid-list">
+      <li><a href="https://www.youtube.com/watch?v=_rFD5tedtEw" target="_blank" rel="noopener">Ders 19: Scattering cross section</a><span class="vid-src">NTNU TFY4345 · <span lang="en">Linder</span> · T&amp;M düzeyi</span></li>
+      <li><a href="https://www.youtube.com/watch?v=Ly5COxgjl14" target="_blank" rel="noopener">Ders 20: Scattering cross section, Part 2</a><span class="vid-src">NTNU TFY4345 · <span lang="en">Linder</span> · T&amp;M düzeyi</span></li>
+    </ul>
+    <p class="vid-note">\(b(\theta)\), \(\sigma(\theta)\) ve Rutherford kesiti için T&amp;M düzeyinde video kaynağı.</p>
+  </div>
+
   <div class="quiz-set">
     <h3>Kendini sına</h3>
     <div class="quiz" data-answer="a">
@@ -1928,6 +2025,12 @@ body.nav-lock { overflow: hidden; }
       <li class="step"><p>Yanma sonu \(T=(m_0-m_b)/\alpha\): \(v_b=-gT+u\ln(m_0/m_b)\), yükseklik \(y(T)\). Sonrası serbest atış: ek yükseklik \(v_b^2/2g\). \(-gT\) terimi “yerçekimi kaybı”dır: yakıtı hızlı yakmak bu yüzden avantajlı.</p></li>
       <li class="step"><p><b>Hava direnciyle</b> (Sarıoğlu'nun eski sorusu): \(\dot m=\gamma m\) (\(\gamma\lt0\)), direnç \(bmv\) ⇒ \(\dot v=-u\gamma-g-bv\). Kalkış \(-u\gamma>g\), \(v(t)=-\dfrac{u\gamma+g}{b}\big(1-e^{-bt}\big)\): limit hız itme = ağırlık + direnç dengesinden gelir.</p></li>
     </ol>
+  </div>
+
+  <div class="box vid"><span class="box-label">Videolar</span>
+    <ul class="vid-list">
+      <li><a href="https://archive.org/details/MIT8.01F99/17.mp4" target="_blank" rel="noopener">Ders 17: Impulse – Rockets</a><span class="vid-src">MIT 8.01 · <span lang="en">Lewin</span> · giriş düzeyi</span></li>
+    </ul>
   </div>
 
   <div class="quiz-set">
