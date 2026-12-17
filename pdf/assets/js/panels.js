@@ -220,6 +220,7 @@ function itemProps(body, it) {
       break;
     }
     case "image":
+      if (it.kind) body.append(group("İmza rengi", sigui.inkRow(it.ink, (c) => inkSignature(it, c), { original: true })));
       body.append(group("Görünüm",
         row("Opaklık", rangeCtl(it.opacity == null ? 1 : it.opacity, 0.1, 1, 0.05, L((o, v) => { o.opacity = v; }), L.commit, (v) => Math.round(v * 100) + "%")),
         row("Açı", h("div.toggle-row", {}, numberCtl(Math.round(it.rotation || 0), -360, 360, 1, (v) => ed((o) => { o.rotation = ((v % 360) + 360) % 360; })),
@@ -300,6 +301,18 @@ function itemProps(body, it) {
     h("button.btn.btn--sm", { type: "button", html: icon("arrow-down") + "Arkaya gönder", onclick: () => reorder(it, -1) }),
     h("button.btn.btn--sm", { type: "button", html: icon("copy") + "Çoğalt", onclick: () => E.duplicateSelection() }),
     h("button.btn.btn--sm.btn--danger-ghost", { type: "button", html: icon("trash-2") + "Sil", onclick: () => E.deleteSelection() }))));
+}
+
+/* Recolour a placed signature. The recoloured picture is an asset of its own;
+   baseAsset remembers the untouched one, so "Orijinal" always works. */
+async function inkSignature(it, color) {
+  const base = it.baseAsset || it.asset;
+  const asset = color ? base + "_" + color.slice(1) : base;
+  try {
+    if (!E.state.assets[asset]) E.state.assets[asset] = await sigui.tintImage(E.state.assets[base], color);
+  } catch (e) { toast(e.message, "error"); renderProps(); return; }
+  const now = E.item(it.id); // undo may have replaced the object meanwhile
+  if (now) edit(now, (o) => { o.baseAsset = base; o.asset = asset; o.ink = color; });
 }
 
 function reorder(it, dir) {

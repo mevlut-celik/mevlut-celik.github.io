@@ -1449,7 +1449,9 @@ select.fw { appearance: auto; }
 .pad__x { position: absolute; left: 30px; bottom: 56px; color: #b3afa6; font-size: 18px; pointer-events: none; }
 .pad__hint { position: absolute; left: 0; right: 0; top: 46%; color: #b3afa6; font-size: 13px; text-align: center; pointer-events: none; }
 .pad__bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
-.inkdots { display: flex; gap: 6px; }
+.inkdots { display: flex; align-items: center; gap: 6px; }
+.inkdots .btn { margin-right: 4px; }
+.inkdots .btn.is-active { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
 .typed { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 .typed__opt {
   display: grid;

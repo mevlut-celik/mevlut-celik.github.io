@@ -2734,7 +2734,7 @@ export async function closeEditor() {
   if (!E.open) return;
   await flushEditor();
   // drop images no object uses any more
-  const used = new Set(items().filter((it) => it.asset).map((it) => it.asset));
+  const used = new Set(items().flatMap((it) => [it.asset, it.baseAsset]).filter(Boolean));
   const before = Object.keys(E.state.assets).length;
   for (const k of Object.keys(E.state.assets)) if (!used.has(k)) delete E.state.assets[k];
   if (Object.keys(E.state.assets).length !== before) await store.putState(E.doc.id, E.state).catch(() => null);

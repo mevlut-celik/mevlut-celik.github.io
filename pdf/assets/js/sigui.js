@@ -21,6 +21,19 @@ import * as kart from "./kart.js";
 const INKS = [["#111111", "Siyah"], ["#1d3fbf", "Mavi"], ["#0b4d2c", "Yeşil"]];
 const SCRIPTS = [["Dancing Script", 600], ["Great Vibes", 400], ["Caveat", 500], ["Allura", 400]];
 
+/* A row of ink dots. With `original`, it starts with a button that keeps the
+   signature's own colours (null). row.mark(c) moves the highlight. */
+export function inkRow(current, onPick, { original = false } = {}) {
+  const row = h("div.inkdots");
+  const marks = [];
+  row.mark = (c) => marks.forEach(([v, b]) => { b.classList.toggle("is-active", v === c); b.setAttribute("aria-pressed", String(v === c)); });
+  const add = (v, b) => { b.addEventListener("click", () => { row.mark(v); onPick(v); }); marks.push([v, b]); row.append(b); };
+  if (original) add(null, h("button.btn.btn--sm", { type: "button", text: "Orijinal" }));
+  for (const [c, label] of INKS) add(c, h("button.swatch", { type: "button", style: { background: c }, title: label, "aria-label": label }));
+  row.mark(current || null);
+  return row;
+}
+
 /* ============================ Saved signatures ========================== */
 async function signatures() {
   if (E.open) return E.signatures;
@@ -129,15 +142,11 @@ export function createSignature(kind) {
   surface.addEventListener("pointerup", end);
   surface.addEventListener("pointercancel", end);
 
+  // the draw and type tabs share one ink
+  const inkRows = [];
   const inkDots = (onPick) => {
-    const row = h("div.inkdots");
-    for (const [c, label] of INKS) {
-      row.append(h("button.swatch", { type: "button", class: "swatch" + (c === ink ? " is-active" : ""), style: { background: c }, title: label, "aria-label": label, onclick: (e) => {
-        ink = c;
-        $$(".inkdots .swatch", body).forEach((s) => s.classList.toggle("is-active", s.style.background === e.currentTarget.style.background));
-        onPick();
-      } }));
-    }
+    const row = inkRow(ink, (c) => { ink = c; inkRows.forEach((r) => r.mark(c)); onPick(); });
+    inkRows.push(row);
     return row;
   };
 
@@ -163,13 +172,18 @@ export function createSignature(kind) {
 
   // --- upload
   let uploaded = null;
+  let upInk = null; // null keeps the colours of the photo
+  let upRun = 0;
   const upInput = h("input", { type: "file", accept: "image/*", hidden: true });
   const removeBg = h("input", { type: "checkbox", checked: true });
   const preview = h("div.upload", { html: icon("upload", "icon--lg") + "<span>İmzanın fotoğrafını ya da taramasını seç<br><small>Beyaz kâğıt üzerinde koyu mürekkep en iyi sonucu verir</small></span>" });
   preview.addEventListener("click", () => upInput.click());
   const refreshUpload = async () => {
     if (!uploaded) return;
-    const url = await cleanImage(uploaded, removeBg.checked);
+    const run = ++upRun;
+    let url = await cleanImage(uploaded, removeBg.checked);
+    if (upInk) url = await tintImage(url, upInk);
+    if (run !== upRun) return; // a newer choice is on its way
     preview.innerHTML = "";
     preview.append(h("img", { src: url, alt: "Yüklenen imza" }));
     preview.dataset.url = url;
@@ -181,7 +195,9 @@ export function createSignature(kind) {
     refreshUpload();
   });
   removeBg.addEventListener("change", refreshUpload);
-  const upPane = h("div.pad", { hidden: true }, preview, upInput, h("label.check", {}, removeBg, h("span", { text: "Arka planı kaldır (kâğıdı saydam yap)" })));
+  const upPane = h("div.pad", { hidden: true }, preview, upInput,
+    h("div.pad__bar", {}, h("span.field__label", { text: "Mürekkep rengi" }), inkRow(upInk, (c) => { upInk = c; refreshUpload(); }, { original: true })),
+    h("label.check", {}, removeBg, h("span", { text: "Arka planı kaldır (kâğıdı saydam yap)" })));
 
   const seg = h("div.segment", { role: "tablist" });
   const panes = { draw: drawPane, type: typePane, upload: upPane };
@@ -304,6 +320,42 @@ function loadImage(file) {
   });
 }
 
+/* How much ink a pixel of a photographed signature holds (0 paper … 1 ink). */
+function inkMeter(d) {
+  // estimate paper brightness from the brightest tenth of pixels
+  const lum = (i) => 0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2];
+  const lums = [];
+  for (let i = 0; i < d.length; i += 4 * 16) lums.push(lum(i));
+  lums.sort((a, b) => a - b);
+  const paper = lums[Math.floor(lums.length * 0.9)] || 240;
+  const hi = paper - 18, lo = Math.max(40, paper - 110);
+  return (i) => { const l = lum(i); return l >= hi ? 0 : l <= lo ? 1 : (hi - l) / (hi - lo); };
+}
+
+/* The same signature in another ink. On a transparent background every pixel
+   is ink and only its alpha matters; a photo that kept its paper is
+   recoloured where it is dark, so the paper stays as it is. */
+export async function tintImage(url, color) {
+  const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = () => rej(new Error("Görsel okunamadı.")); i.src = url; });
+  const c = document.createElement("canvas");
+  c.width = img.naturalWidth;
+  c.height = img.naturalHeight;
+  const cx = c.getContext("2d", { willReadFrequently: true });
+  cx.drawImage(img, 0, 0);
+  const data = cx.getImageData(0, 0, c.width, c.height);
+  const d = data.data;
+  const rgb = [1, 3, 5].map((i) => parseInt(color.slice(i, i + 2), 16));
+  let clear = 0;
+  for (let i = 3; i < d.length; i += 4) if (d[i] < 250) clear++;
+  const inkAt = clear > (d.length / 4) * 0.05 ? () => 1 : inkMeter(d);
+  for (let i = 0; i < d.length; i += 4) {
+    const a = inkAt(i);
+    for (let k = 0; k < 3; k++) d[i + k] = Math.round(d[i + k] * (1 - a) + rgb[k] * a);
+  }
+  cx.putImageData(data, 0, 0);
+  return c.toDataURL("image/png");
+}
+
 async function cleanImage(img, removeBg) {
   const max = 1400;
   const s = Math.min(1, max / Math.max(img.naturalWidth, img.naturalHeight));
@@ -315,15 +367,9 @@ async function cleanImage(img, removeBg) {
   if (removeBg) {
     const data = cx.getImageData(0, 0, c.width, c.height);
     const d = data.data;
-    // estimate paper brightness from the brightest tenth of pixels
-    const lums = [];
-    for (let i = 0; i < d.length; i += 4 * 16) lums.push(0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2]);
-    lums.sort((a, b) => a - b);
-    const paper = lums[Math.floor(lums.length * 0.9)] || 240;
-    const hi = paper - 18, lo = Math.max(40, paper - 110);
+    const inkAt = inkMeter(d);
     for (let i = 0; i < d.length; i += 4) {
-      const l = 0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2];
-      const a = l >= hi ? 0 : l <= lo ? 1 : (hi - l) / (hi - lo);
+      const a = inkAt(i);
       d[i + 3] = Math.round(d[i + 3] * a);
       // deepen the remaining ink a little
       if (a > 0) { d[i] *= 0.85; d[i + 1] *= 0.85; d[i + 2] *= 0.85; }
@@ -592,6 +638,7 @@ export async function openDigitalSign(saved) {
       tiles.append(t);
     }
     fieldBox.append(h("span.field__label", { text: "Kutuda görünecek imza" }), tiles);
+    if (st.sigId) fieldBox.append(h("div.form__row", {}, h("span.field__label", { text: "İmza rengi" }), inkRow(st.ink, (c) => { st.ink = c; }, { original: true })));
   };
   for (const [k, label] of [[false, "Görünmez"], [true, "Sayfada göster"]]) {
     visSeg.append(h("button.segment__btn", { type: "button", role: "radio", "aria-checked": String(st.visible === k), class: "segment__btn" + (st.visible === k ? " is-active" : ""), text: label, onclick: (e) => {
@@ -1013,7 +1060,7 @@ async function performSign(st, who, user, { incremental }) {
         rect = [Math.min(x1, x2), Math.min(y1, y2), Math.max(x1, x2), Math.max(y1, y2)];
         const sig = E.signatures.find((s) => s.id === st.sigId);
         appearance = {
-          imagePng: sig ? base64ToBytes(sig.url.split(",")[1]) : null,
+          imagePng: sig ? base64ToBytes((st.ink ? await tintImage(sig.url, st.ink) : sig.url).split(",")[1]) : null,
           lines: ["Dijital olarak imzalayan:", who.name, formatDateTime(now) + " " + tzLabel(now), st.reason ? "Neden: " + st.reason : null].filter(Boolean),
           fontBytes: await fontBytes("LiberationSans-Regular.ttf"),
         };
