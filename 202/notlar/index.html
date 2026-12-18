@@ -237,6 +237,14 @@ main { min-width: 0; max-width: 48rem; padding-block: 1rem 6rem; }
 .box.ext { --lbl: var(--acc); }
 .box p { margin: .5rem 0; }
 
+/* Video kutusu: bölüme uygun ders kayıtları */
+.box.vid { --lbl: var(--vel); }
+.chapter .vid-list { list-style: none; padding-left: 0; margin: 0; }
+.vid-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .65rem; }
+.chapter .vid-list li + li { margin-top: .45rem; }
+.vid-src { font: 500 .7rem/1.4 var(--font-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.box .vid-note { font-size: .92rem; color: var(--muted); margin-top: .7rem; }
+
 /* Adım adım türetim */
 .derive { margin: 1.6rem 0; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--panel); }
 .derive-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .8rem; padding: .85rem 1.15rem .2rem; }
@@ -1458,6 +1466,15 @@ body.nav-lock { overflow: hidden; }
   </ul>
 
 
+  <div class="box vid"><span class="box-label">Videolar</span>
+    <ul class="vid-list">
+      <li><a href="https://www.youtube.com/watch?v=ygfPA1QhIdI" target="_blank" rel="noopener">Rutherford Scattering</a><span class="vid-src"><span lang="en">Coffey</span> · slayt · 2017</span></li>
+      <li><a href="https://www.youtube.com/watch?v=Io_4ZckeQ1k&amp;t=449s" target="_blank" rel="noopener">Ders 3: Atomic Models: Rutherford &amp; Bohr</a><span class="vid-src">MIT 3.091SC · <span lang="en">Sadoway</span> · kara tahta · 2010</span></li>
+      <li><a href="https://www.youtube.com/watch?v=-MJfbleBomc" target="_blank" rel="noopener">Rutherford Scattering</a><span class="vid-src">AccPhys · tablet, el yazısı</span></li>
+    </ul>
+    <p class="vid-note">Coffey, Krane'in şekilleriyle çarpma parametresini, \(f=nt\pi b^2\)'yi ve en yakın yaklaşma uzaklığını anlatıyor; Örnek 6.2'ye benzeyen bir altın folyo hesabı da çözüyor (600 nm, 1°'den büyük saçılma). Sadoway bağlantısı Thomson modelinden (7:29) açılır, Rutherford kısmı 27. dakikaya kadar sürer. AccPhys, \(b\)–\(\theta\) bağıntısını ve Rutherford formülünü momentum değişiminden 8 dakikada türetiyor.</p>
+  </div>
+
   <div class="quiz-set">
     <h3>Kendini sına</h3>
     <div class="quiz" data-answer="c">
@@ -1558,6 +1575,16 @@ body.nav-lock { overflow: hidden; }
   </ul>
 
 
+  <div class="box vid"><span class="box-label">Videolar</span>
+    <ul class="vid-list">
+      <li><a href="https://www.youtube.com/watch?v=5l_S8WwBVnM" target="_blank" rel="noopener">Ders 4: Matter/Energy Interactions: Atomic Spectra</a><span class="vid-src">MIT 3.091SC · <span lang="en">Sadoway</span> · kara tahta · 2010</span></li>
+      <li><a href="https://www.youtube.com/watch?v=K30HeE8fEq8&amp;t=886s" target="_blank" rel="noopener">Ders 5: Electron Shell Model &amp; Quantum Numbers</a><span class="vid-src">MIT 3.091SC · <span lang="en">Sadoway</span> · kara tahta · 2010</span></li>
+      <li><a href="https://www.youtube.com/watch?v=3VVNeMhHHkY" target="_blank" rel="noopener">The Hydrogen Atom, Part 1</a><span class="vid-src"><span lang="en">Coffey</span> · slayt · 2016</span></li>
+      <li><a href="https://www.youtube.com/watch?v=29ZEud8z5Ak" target="_blank" rel="noopener">What is the Reduced Mass?</a><span class="vid-src"><span lang="en">van Biezen</span> · beyaz tahta</span></li>
+    </ul>
+    <p class="vid-note">Sadoway Ders 4'te Bohr modelini tek elektronlu atomlara (H, He⁺, Li²⁺) uyguluyor ve Li²⁺'nın iyonlaşma enerjisini modelden hesaplıyor: Bahar 2026 S1'deki \(Z=3\) iyonu. Dersin ikinci yarısında gaz boşalma tüpü ve Balmer serisi var. Ders 5 bağlantısı Franck–Hertz deneyinden (14:46) açılır, ardından Bohr modelinin sınırları geliyor. Coffey, Krane 7. bölümün girişinde Bohr modelini ve neden yetmediğini özetliyor. van Biezen indirgenmiş kütleyi momentum korunumundan türetiyor.</p>
+  </div>
+
   <div class="quiz-set">
     <h3>Kendini sına</h3>
     <div class="quiz" data-answer="b">
@@ -1649,6 +1676,17 @@ body.nav-lock { overflow: hidden; }
   <p>\(B\) alanında yörünge manyetik momenti \(\mu_z=-m_l\mu_B\) enerjiyi \(\Delta E=m_l\mu_BB\) kadar kaydırır (\(\mu_B=5{,}79\times10^{-5}\) eV/T). Bir p düzeyi üçe ayrılır; \(\Delta m_l=0,\pm1\) kuralıyla 2p → 1s çizgisi üç bileşene bölünür (normal Zeeman). Bu, \(m_l\)'nin fiziksel olarak ölçülebilir olduğunun kanıtıdır.</p>
 
 
+  <div class="box vid"><span class="box-label">Videolar</span>
+    <ul class="vid-list">
+      <li><a href="https://www.youtube.com/watch?v=iEEblzz8hhk" target="_blank" rel="noopener">Hydrogen Atom, Part 2</a><span class="vid-src"><span lang="en">Coffey</span> · slayt · 2016</span></li>
+      <li><a href="https://www.youtube.com/watch?v=m5KzP41GH9U&amp;t=565s" target="_blank" rel="noopener">L6.3: Vector Model of Angular Momentum</a><span class="vid-src">Purdue PHYS 342 · <span lang="en">Reifenberger</span> · slayt · 2014</span></li>
+      <li><a href="https://www.youtube.com/watch?v=MVl0MDiLcbc&amp;t=570s" target="_blank" rel="noopener">L6.6: Allowed Transitions, Selection Rules and Lasers</a><span class="vid-src">Purdue PHYS 342 · <span lang="en">Reifenberger</span> · slayt · 2014</span></li>
+      <li><a href="https://www.youtube.com/watch?v=VsLy3V2IDY4" target="_blank" rel="noopener">Spin</a><span class="vid-src"><span lang="en">Coffey</span> · slayt · 2016</span></li>
+      <li><a href="https://www.youtube.com/watch?v=iFO3FPm84sY" target="_blank" rel="noopener">Calculating the Zeeman Effect</a><span class="vid-src"><span lang="en">van Biezen</span> · beyaz tahta</span></li>
+    </ul>
+    <p class="vid-note">Coffey kuantum sayılarını, kabuk ve alt kabuk adlarını, orbitallerin açısal biçimlerini ve \(|\vec L|=\sqrt{l(l+1)}\,\hbar\) bağıntısını anlatıyor (radyal kısmı Bölüm 13'te). L6.3 bağlantısı vektör modelinden (9:25) açılır; ondan önceki operatör hesabı Krane'de yok. L6.6 bağlantısı \(\Delta l=\pm1\) kuralından (9:30) açılır; lazer kısmı defterde yok. Coffey'nin Spin dersi Stern–Gerlach deneyini ve seçim kurallarını, van Biezen ise \(\Delta E=m_l\mu_BB\) hesabını gösteriyor.</p>
+  </div>
+
   <div class="quiz-set">
     <h3>Kendini sına</h3>
     <div class="quiz" data-answer="c">
@@ -1724,6 +1762,14 @@ body.nav-lock { overflow: hidden; }
   </div>
 
 
+  <div class="box vid"><span class="box-label">Videolar</span>
+    <ul class="vid-list">
+      <li><a href="https://www.youtube.com/watch?v=5wawSvW2Al8" target="_blank" rel="noopener">L6.1: The Radial Probability Density</a><span class="vid-src">Purdue PHYS 342 · <span lang="en">Reifenberger</span> · slayt · 2014</span></li>
+      <li><a href="https://www.youtube.com/watch?v=iEEblzz8hhk&amp;t=410s" target="_blank" rel="noopener">Hydrogen Atom, Part 2</a><span class="vid-src"><span lang="en">Coffey</span> · slayt · 2016</span></li>
+    </ul>
+    <p class="vid-note">Reifenberger \(P(r)=r^2R^2\) tanımını küresel hacim elemanından çıkarıyor; 1s'nin \(a_0\)'da, 2p'nin türevle \(4a_0\)'da tepe yaptığını ve 2s'nin düğümünü gösteriyor. Coffey bağlantısı radyal olasılık yoğunluğundan (6:50) açılır: en olası yarıçapı türevle, \(\langle r\rangle\)'yi integralle buluyor.</p>
+  </div>
+
   <div class="quiz-set">
     <h3>Kendini sına</h3>
     <div class="quiz" data-answer="a">
@@ -1792,6 +1838,16 @@ body.nav-lock { overflow: hidden; }
 
   <h3>Açısal momentumların toplanması (kısaca)</h3>
   <p>Birden çok elektronun yörünge ve spin açısal momentumları toplanır: \(\vec L=\sum\vec l_i\), \(\vec S=\sum\vec s_i\), \(\vec J=\vec L+\vec S\). Kapalı alt kabukların toplam \(L\) ve \(S\)'si sıfırdır; atomun açısal momentumunu yalnızca açık kabuktaki elektronlar belirler. Toplam \(m_s\) ve \(m_l\) sayma soruları (8.3, 8.20) bunun basit yüzüdür: “en büyük toplam \(m_s\)” için Pauli'ye uyarak spinleri hizalayın.</p>
+
+  <div class="box vid"><span class="box-label">Videolar</span>
+    <ul class="vid-list">
+      <li><a href="https://www.youtube.com/watch?v=YBpEwh5xR4I" target="_blank" rel="noopener">Pauli Exclusion Principle</a><span class="vid-src"><span lang="en">Coffey</span> · slayt · 2016</span></li>
+      <li><a href="https://www.youtube.com/watch?v=p4KOPQ1B5Ac" target="_blank" rel="noopener">Structure of the Periodic Table</a><span class="vid-src"><span lang="en">Coffey</span> · slayt · 2016</span></li>
+      <li><a href="https://www.youtube.com/watch?v=auJAWvxf04M&amp;t=235s" target="_blank" rel="noopener">Fluorescence, X-rays and Lasers</a><span class="vid-src"><span lang="en">Coffey</span> · slayt · 2016</span></li>
+      <li><a href="https://www.youtube.com/watch?v=Crut4GvgU6g" target="_blank" rel="noopener">Moseley's Law</a><span class="vid-src">MIT 3.091 · <span lang="en">Grossman</span> · kara tahta · 2018</span></li>
+    </ul>
+    <p class="vid-note">Coffey, Krane 8. bölümü üç derste işliyor: Pauli ilkesi, kabuk başına \(2n^2\) elektron, 4s'nin 3d'den önce dolması, perdeleme ve etkin yük; sonra periyodik tablodaki eğilimler; en son karakteristik X ışınları ve Moseley yasası (bağlantı 3:55'ten açılır; floresans ve lazer kısımları defterde yok). Grossman, \(K_\alpha\) için \(h\nu=\tfrac34(13{,}6\ \text{eV})(Z-1)^2\) bağıntısını tek elektronluk perdelemeyle açıklıyor.</p>
+  </div>
 
   <div class="quiz-set">
     <h3>Kendini sına</h3>
@@ -1888,6 +1944,16 @@ body.nav-lock { overflow: hidden; }
 
   <div class="box exam"><span class="box-label">Bahar 2026 S4 tek paragrafta</span>
     <p>Sabit durum yoğunluğunda elektronlar için \(E_m=E_F/2=N/2g\), \(g=2g_0\). <b>(a) Spin 1:</b> parçacıklar bozon olur, Pauli kalkar, \(T=0\)'da hepsi en alçak duruma iner: ortalama enerji 0. <b>(b) Spin 3/2:</b> hâlâ fermiyon ama düzey başına 4 yer, \(g\) iki katı: \(E_F\) ve ortalama enerji yarıya iner, \(E_m/2\). Gerekçesiz ifade puan almıyordu: “neden” cümlesi (Pauli var/yok, yer sayısı) şart.</p>
+  </div>
+
+  <div class="box vid"><span class="box-label">Videolar</span>
+    <ul class="vid-list">
+      <li><a href="https://www.youtube.com/watch?v=sr_JozTUawc" target="_blank" rel="noopener">Classical vs. Quantum Statistics</a><span class="vid-src"><span lang="en">Coffey</span> · slayt · 2016</span></li>
+      <li><a href="https://www.youtube.com/watch?v=pDcJMUq12zk" target="_blank" rel="noopener">L9.3: Boltzmann Factor and Quantized Energy States</a><span class="vid-src">Purdue PHYS 342 · <span lang="en">Reifenberger</span> · slayt · 2014</span></li>
+      <li><a href="https://www.youtube.com/watch?v=lDVS-VwwkKI" target="_blank" rel="noopener">Fermi Energy</a><span class="vid-src"><span lang="en">Coffey</span> · slayt · 2021</span></li>
+      <li><a href="https://www.youtube.com/watch?v=w-_NUJ1Oe_M" target="_blank" rel="noopener">L5.2: 2D Density of States</a><span class="vid-src">Purdue PHYS 342 · <span lang="en">Reifenberger</span> · slayt · 2014</span></li>
+    </ul>
+    <p class="vid-note">Coffey, 6 parçacık ve toplam \(8E\) örneğinde mikrodurumları önce ayırt edilebilir, sonra özdeş parçacıklar için sayıyor; ardından bozon ve fermiyon dağılımlarına geçiyor. Reifenberger L9.3'te 4 parçacık ve \(5\varepsilon\) için 56 mikrodurumu sayıp Boltzmann çarpanını çıkarıyor; sondaki dejenerelikli oran \(N_b/N_a=(g_b/g_a)\,e^{-(E_b-E_a)/kT}\) Güz 2025 S4'ün aynısı. Coffey'nin Fermi enerjisi dersi gümüş için \(E_F\approx5{,}5\) eV buluyor. L5.2, iki boyutta durum yoğunluğunun enerjiden bağımsız olduğunu gösteriyor: Bahar 2026 S4'teki sabit \(g\) buradan gelir.</p>
   </div>
 
   <div class="quiz-set">
