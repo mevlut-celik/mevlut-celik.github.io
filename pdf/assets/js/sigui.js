@@ -34,6 +34,25 @@ export function inkRow(current, onPick, { original = false } = {}) {
   return row;
 }
 
+/* Pen weight of the pad (a factor on the stroke width) and the extra weight a
+   finished signature can be given (levels, see styleImage). */
+const PEN_WEIGHTS = [[1, "Normal"], [1.6, "Kalın"], [2.3, "Çok kalın"]];
+export const WEIGHT_LEVELS = [[0, "Normal"], [1, "Kalın"], [2, "Çok kalın"]];
+
+/* A row of small text buttons, one of them active. row.mark(v) moves it. */
+export function choiceRow(options, current, onPick) {
+  const row = h("div.inkdots");
+  const marks = [];
+  row.mark = (v) => marks.forEach(([x, b]) => { b.classList.toggle("is-active", x === v); b.setAttribute("aria-pressed", String(x === v)); });
+  for (const [v, label] of options) {
+    const b = h("button.btn.btn--sm", { type: "button", text: label, onclick: () => { row.mark(v); onPick(v); } });
+    marks.push([v, b]);
+    row.append(b);
+  }
+  row.mark(current);
+  return row;
+}
+
 /* ============================ Saved signatures ========================== */
 async function signatures() {
   if (E.open) return E.signatures;
@@ -96,6 +115,7 @@ export function createSignature(kind) {
   const isInit = kind === "initials";
   let tab = "draw";
   let ink = INKS[0][0];
+  let pen = 1; // stroke width factor, shared by the draw and type tabs
   let result = null;
 
   // --- draw
@@ -122,7 +142,7 @@ export function createSignature(kind) {
     e.preventDefault();
     surface.setPointerCapture(e.pointerId);
     const r = surface.getBoundingClientRect();
-    cur = { color: ink, pts: [{ x: e.clientX - r.left, y: e.clientY - r.top, t: e.timeStamp, w: null }] };
+    cur = { color: ink, weight: pen, pts: [{ x: e.clientX - r.left, y: e.clientY - r.top, t: e.timeStamp, w: null }] };
     strokes.push(cur);
     redraw();
   });
@@ -149,9 +169,16 @@ export function createSignature(kind) {
     inkRows.push(row);
     return row;
   };
+  const penRows = [];
+  const penDots = (onPick) => {
+    const row = choiceRow(PEN_WEIGHTS, pen, (v) => { pen = v; penRows.forEach((r) => r.mark(v)); onPick(); });
+    penRows.push(row);
+    return row;
+  };
+  const styleBar = (onPick) => h("div.pad__style", {}, inkDots(onPick), penDots(onPick));
 
   const drawPane = h("div.pad", {}, surface, h("div.pad__bar", {},
-    inkDots(() => { for (const s of strokes) s.color = ink; redraw(); }),
+    styleBar(() => { for (const s of strokes) { s.color = ink; s.weight = pen; } redraw(); }),
     h("div.toggle-row", {},
       h("button.btn.btn--sm.btn--ghost", { type: "button", html: icon("undo-2") + "Geri al", onclick: () => { strokes.pop(); redraw(); } }),
       h("button.btn.btn--sm.btn--ghost", { type: "button", html: icon("eraser") + "Temizle", onclick: () => { strokes.length = 0; redraw(); } }))));
@@ -163,16 +190,17 @@ export function createSignature(kind) {
   const drawTyped = () => {
     typed.textContent = "";
     for (const [f, wgt] of SCRIPTS) {
-      typed.append(h("button.typed__opt", { type: "button", class: "typed__opt" + (f === script ? " is-active" : ""), style: { fontFamily: `"${f}", cursive`, fontWeight: wgt, color: ink }, text: nameInput.value || "İmza", onclick: () => { script = f; drawTyped(); } }));
+      typed.append(h("button.typed__opt", { type: "button", class: "typed__opt" + (f === script ? " is-active" : ""), style: { fontFamily: `"${f}", cursive`, fontWeight: wgt, color: ink, webkitTextStroke: `${typedStroke(25, pen)}px ${ink}` }, text: nameInput.value || "İmza", onclick: () => { script = f; drawTyped(); } }));
     }
   };
   nameInput.addEventListener("input", drawTyped);
   nameInput.addEventListener("keydown", (e) => e.stopPropagation());
-  const typePane = h("div.pad", { hidden: true }, h("label.field", {}, h("span.field__label", { text: isInit ? "Parafın" : "Adın" }), nameInput), typed, h("div.pad__bar", {}, inkDots(drawTyped), h("span.fineprint", { text: "Yazı tipini seçmek için tıkla." })));
+  const typePane = h("div.pad", { hidden: true }, h("label.field", {}, h("span.field__label", { text: isInit ? "Parafın" : "Adın" }), nameInput), typed, h("div.pad__bar", {}, styleBar(drawTyped), h("span.fineprint", { text: "Yazı tipini seçmek için tıkla." })));
 
   // --- upload
   let uploaded = null;
   let upInk = null; // null keeps the colours of the photo
+  let upWeight = 0;
   let upRun = 0;
   const upInput = h("input", { type: "file", accept: "image/*", hidden: true });
   const removeBg = h("input", { type: "checkbox", checked: true });
@@ -182,7 +210,7 @@ export function createSignature(kind) {
     if (!uploaded) return;
     const run = ++upRun;
     let url = await cleanImage(uploaded, removeBg.checked);
-    if (upInk) url = await tintImage(url, upInk);
+    if (upInk || upWeight) url = await styleImage(url, { ink: upInk, weight: upWeight });
     if (run !== upRun) return; // a newer choice is on its way
     preview.innerHTML = "";
     preview.append(h("img", { src: url, alt: "Yüklenen imza" }));
@@ -197,6 +225,7 @@ export function createSignature(kind) {
   removeBg.addEventListener("change", refreshUpload);
   const upPane = h("div.pad", { hidden: true }, preview, upInput,
     h("div.pad__bar", {}, h("span.field__label", { text: "Mürekkep rengi" }), inkRow(upInk, (c) => { upInk = c; refreshUpload(); }, { original: true })),
+    h("div.pad__bar", {}, h("span.field__label", { text: "Kalınlık" }), choiceRow(WEIGHT_LEVELS, upWeight, (v) => { upWeight = v; refreshUpload(); })),
     h("label.check", {}, removeBg, h("span", { text: "Arka planı kaldır (kâğıdı saydam yap)" })));
 
   const seg = h("div.segment", { role: "tablist" });
@@ -225,7 +254,7 @@ export function createSignature(kind) {
           out = await exportStrokes(strokes, surface.getBoundingClientRect(), ratio);
         } else if (tab === "type") {
           if (!nameInput.value.trim()) { toast("Bir metin yaz.", "warn"); return false; }
-          out = await exportTyped(nameInput.value.trim(), script, SCRIPTS.find((s) => s[0] === script)[1], ink, isInit);
+          out = await exportTyped(nameInput.value.trim(), script, SCRIPTS.find((s) => s[0] === script)[1], ink, pen);
         } else {
           if (!preview.dataset.url) { toast("Bir görsel seç.", "warn"); return false; }
           out = await trimDataUrl(preview.dataset.url);
@@ -249,7 +278,8 @@ function drawStroke(c, s, ratio) {
   c.strokeStyle = s.color;
   c.lineCap = "round";
   c.lineJoin = "round";
-  const maxW = 3.1, minW = 0.9;
+  const f = s.weight || 1;
+  const maxW = 3.1 * f, minW = 0.9 * f;
   let v = 0;
   let w = (maxW + minW) / 2;
   if (pts.length === 1) {
@@ -293,7 +323,10 @@ async function exportStrokes(strokes, rect, ratio) {
   return trimCanvas(c);
 }
 
-async function exportTyped(text, font, weight, color, isInit) {
+// typed signatures get heavier with an outline in the ink; none at weight 1
+function typedStroke(size, pen) { return Math.round(size * 0.05 * (pen - 1) * 10) / 10; }
+
+async function exportTyped(text, font, weight, color, pen) {
   await document.fonts.load(`${weight} 120px "${font}"`, text).catch(() => null);
   const c = document.createElement("canvas");
   const cx = c.getContext("2d");
@@ -306,7 +339,12 @@ async function exportTyped(text, font, weight, color, isInit) {
   cx.fillStyle = color;
   cx.textBaseline = "alphabetic";
   cx.fillText(text, size / 2, size * 1.25);
-  void isInit;
+  if (pen > 1) {
+    cx.strokeStyle = color;
+    cx.lineJoin = "round";
+    cx.lineWidth = typedStroke(size, pen);
+    cx.strokeText(text, size / 2, size * 1.25);
+  }
   return trimCanvas(c);
 }
 
@@ -332,10 +370,12 @@ function inkMeter(d) {
   return (i) => { const l = lum(i); return l >= hi ? 0 : l <= lo ? 1 : (hi - l) / (hi - lo); };
 }
 
-/* The same signature in another ink. On a transparent background every pixel
-   is ink and only its alpha matters; a photo that kept its paper is
-   recoloured where it is dark, so the paper stays as it is. */
-export async function tintImage(url, color) {
+/* The same signature, heavier (weight: levels of WEIGHT_LEVELS) and/or in
+   another ink. On a transparent background every pixel is ink and only its
+   alpha matters; a photo that kept its paper counts as ink where it is dark,
+   so the paper stays as it is. Heavier means each pixel takes the inkiest
+   pixel around it (a max filter), a radius that grows with the picture. */
+export async function styleImage(url, { ink, weight } = {}) {
   const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = () => rej(new Error("Görsel okunamadı.")); i.src = url; });
   const c = document.createElement("canvas");
   c.width = img.naturalWidth;
@@ -344,16 +384,49 @@ export async function tintImage(url, color) {
   cx.drawImage(img, 0, 0);
   const data = cx.getImageData(0, 0, c.width, c.height);
   const d = data.data;
-  const rgb = [1, 3, 5].map((i) => parseInt(color.slice(i, i + 2), 16));
   let clear = 0;
   for (let i = 3; i < d.length; i += 4) if (d[i] < 250) clear++;
-  const inkAt = clear > (d.length / 4) * 0.05 ? () => 1 : inkMeter(d);
-  for (let i = 0; i < d.length; i += 4) {
-    const a = inkAt(i);
-    for (let k = 0; k < 3; k++) d[i + k] = Math.round(d[i + k] * (1 - a) + rgb[k] * a);
+  const transparent = clear > (d.length / 4) * 0.05;
+  if (weight) {
+    const r = weight * Math.max(1, Math.round(Math.max(c.width, c.height) / 550));
+    thicken(d, c.width, c.height, r, transparent ? (i) => d[i + 3] : inkMeter(d));
+  }
+  if (ink) {
+    const rgb = [1, 3, 5].map((i) => parseInt(ink.slice(i, i + 2), 16));
+    const inkAt = transparent ? () => 1 : inkMeter(d);
+    for (let i = 0; i < d.length; i += 4) {
+      const a = inkAt(i);
+      for (let k = 0; k < 3; k++) d[i + k] = Math.round(d[i + k] * (1 - a) + rgb[k] * a);
+    }
   }
   cx.putImageData(data, 0, 0);
   return c.toDataURL("image/png");
+}
+
+// max filter over a (2r+1)² square, in two passes: rows, then columns
+function thicken(d, w, hh, r, score) {
+  const n = w * hh;
+  const s = new Float32Array(n);
+  for (let p = 0; p < n; p++) s[p] = score(p * 4);
+  const pick = (from, len, step, src, out) => {
+    for (let i = 0; i < len; i++) {
+      let best = src[from + i * step], bs = s[best];
+      for (let j = Math.max(0, i - r); j <= Math.min(len - 1, i + r); j++) {
+        const q = src[from + j * step];
+        if (s[q] > bs) { bs = s[q]; best = q; }
+      }
+      out[from + i * step] = best;
+    }
+  };
+  const id = new Uint32Array(n).map((_, p) => p);
+  const rows = new Uint32Array(n), both = new Uint32Array(n);
+  for (let y = 0; y < hh; y++) pick(y * w, w, 1, id, rows);
+  for (let x = 0; x < w; x++) pick(x, hh, w, rows, both);
+  const src = d.slice();
+  for (let p = 0; p < n; p++) {
+    const q = both[p] * 4, o = p * 4;
+    d[o] = src[q]; d[o + 1] = src[q + 1]; d[o + 2] = src[q + 2]; d[o + 3] = src[q + 3];
+  }
 }
 
 async function cleanImage(img, removeBg) {
@@ -638,7 +711,9 @@ export async function openDigitalSign(saved) {
       tiles.append(t);
     }
     fieldBox.append(h("span.field__label", { text: "Kutuda görünecek imza" }), tiles);
-    if (st.sigId) fieldBox.append(h("div.form__row", {}, h("span.field__label", { text: "İmza rengi" }), inkRow(st.ink, (c) => { st.ink = c; }, { original: true })));
+    if (st.sigId) fieldBox.append(
+      h("div.form__row", {}, h("span.field__label", { text: "İmza rengi" }), inkRow(st.ink, (c) => { st.ink = c; }, { original: true })),
+      h("div.form__row", {}, h("span.field__label", { text: "Kalınlık" }), choiceRow(WEIGHT_LEVELS, st.weight || 0, (v) => { st.weight = v; })));
   };
   for (const [k, label] of [[false, "Görünmez"], [true, "Sayfada göster"]]) {
     visSeg.append(h("button.segment__btn", { type: "button", role: "radio", "aria-checked": String(st.visible === k), class: "segment__btn" + (st.visible === k ? " is-active" : ""), text: label, onclick: (e) => {
@@ -1060,7 +1135,7 @@ async function performSign(st, who, user, { incremental }) {
         rect = [Math.min(x1, x2), Math.min(y1, y2), Math.max(x1, x2), Math.max(y1, y2)];
         const sig = E.signatures.find((s) => s.id === st.sigId);
         appearance = {
-          imagePng: sig ? base64ToBytes((st.ink ? await tintImage(sig.url, st.ink) : sig.url).split(",")[1]) : null,
+          imagePng: sig ? base64ToBytes((st.ink || st.weight ? await styleImage(sig.url, { ink: st.ink, weight: st.weight }) : sig.url).split(",")[1]) : null,
           lines: ["Dijital olarak imzalayan:", who.name, formatDateTime(now) + " " + tzLabel(now), st.reason ? "Neden: " + st.reason : null].filter(Boolean),
           fontBytes: await fontBytes("LiberationSans-Regular.ttf"),
         };

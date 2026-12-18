@@ -220,7 +220,9 @@ function itemProps(body, it) {
       break;
     }
     case "image":
-      if (it.kind) body.append(group("İmza rengi", sigui.inkRow(it.ink, (c) => inkSignature(it, c), { original: true })));
+      if (it.kind) body.append(group(it.kind === "initials" ? "Paraf" : "İmza",
+        stack("Renk", sigui.inkRow(it.ink, (c) => styleSignature(it, { ink: c }), { original: true })),
+        stack("Kalınlık", toggles(sigui.WEIGHT_LEVELS.map(([v, label]) => ({ label, active: (it.weight || 0) === v, onClick: () => styleSignature(it, { weight: v }) }))))));
       body.append(group("Görünüm",
         row("Opaklık", rangeCtl(it.opacity == null ? 1 : it.opacity, 0.1, 1, 0.05, L((o, v) => { o.opacity = v; }), L.commit, (v) => Math.round(v * 100) + "%")),
         row("Açı", h("div.toggle-row", {}, numberCtl(Math.round(it.rotation || 0), -360, 360, 1, (v) => ed((o) => { o.rotation = ((v % 360) + 360) % 360; })),
@@ -303,16 +305,19 @@ function itemProps(body, it) {
     h("button.btn.btn--sm.btn--danger-ghost", { type: "button", html: icon("trash-2") + "Sil", onclick: () => E.deleteSelection() }))));
 }
 
-/* Recolour a placed signature. The recoloured picture is an asset of its own;
-   baseAsset remembers the untouched one, so "Orijinal" always works. */
-async function inkSignature(it, color) {
+/* Recolour or thicken a placed signature. Each look is an asset of its own,
+   made from baseAsset, the untouched picture, so "Orijinal" and "Normal"
+   always bring it back. */
+async function styleSignature(it, change) {
   const base = it.baseAsset || it.asset;
-  const asset = color ? base + "_" + color.slice(1) : base;
+  const ink = "ink" in change ? change.ink : it.ink || null;
+  const weight = "weight" in change ? change.weight : it.weight || 0;
+  const asset = base + (ink ? "_" + ink.slice(1) : "") + (weight ? "_w" + weight : "");
   try {
-    if (!E.state.assets[asset]) E.state.assets[asset] = await sigui.tintImage(E.state.assets[base], color);
+    if (!E.state.assets[asset]) E.state.assets[asset] = await sigui.styleImage(E.state.assets[base], { ink, weight });
   } catch (e) { toast(e.message, "error"); renderProps(); return; }
   const now = E.item(it.id); // undo may have replaced the object meanwhile
-  if (now) edit(now, (o) => { o.baseAsset = base; o.asset = asset; o.ink = color; });
+  if (now) edit(now, (o) => { o.baseAsset = base; o.asset = asset; o.ink = ink; o.weight = weight; });
 }
 
 function reorder(it, dir) {

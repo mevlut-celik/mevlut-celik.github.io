@@ -1451,6 +1451,7 @@ select.fw { appearance: auto; }
 .pad__bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
 .inkdots { display: flex; align-items: center; gap: 6px; }
 .inkdots .btn { margin-right: 4px; }
+.pad__style { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
 .inkdots .btn.is-active { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
 .typed { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 .typed__opt {
