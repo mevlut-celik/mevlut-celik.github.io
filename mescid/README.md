@@ -12,6 +12,6 @@ assets/img/                    uygulamanın gerçek ekran görüntüleri (WebP, 
                                favicon dosyaları, og.jpg (1200×630)
 ```
 
-Uygulama Google Play üzerinden dağıtılır; sayfa APK barındırmaz. Play'de herkese açıldığında `btn--soon`
-rozetleri Play mağaza bağlantısına (`https://play.google.com/store/apps/details?id=com.mevlutcelik.nasuhi`)
-çevrilir.
+Uygulama Google Play üzerinden dağıtılır; sayfa APK barındırmaz, düğmeler Play mağaza sayfasına
+(`https://play.google.com/store/apps/details?id=com.mevlutcelik.nasuhi`) gider. Sürüm numarası ve notları yalnız
+Play'de yayına girmiş sürüm için yazılır.

@@ -144,16 +144,6 @@ button, input, select, textarea { font: inherit; color: inherit; }
 
 .btn--sm { padding: 9px 14px; border-radius: var(--radius-sm); font-size: 14px; box-shadow: none; }
 
-/* Not a link yet: the app is in closed testing on Google Play. */
-.btn--soon {
-  border-color: #5a0000;
-  background: var(--accent-deep);
-  box-shadow: none;
-  color: #ffd6d6;
-  cursor: default;
-}
-.btn--soon:hover { background: var(--accent-deep); transform: none; }
-
 /* ---------------------------------- Nav ---------------------------------- */
 .nav {
   position: sticky;
