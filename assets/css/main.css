@@ -39,6 +39,12 @@
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
+/* Homepage typeface; the 404 page keeps the default above */
+.home {
+  --font-display: "Libre Franklin", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body:    "Libre Franklin", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
 /* ---------------------------------- Reset -------------------------------- */
 *,
 *::before,
@@ -189,11 +195,16 @@ button, input, select, textarea { font: inherit; color: inherit; }
   font-variant-numeric: tabular-nums;
 }
 .row__body > * + * { margin-top: 4px; }
-.row__title { font-weight: 500; }
-.row__title a { text-decoration: none; }
-.row__title a:hover { text-decoration: underline; text-underline-offset: 3px; }
-.row__title .arrow { color: var(--ink-mute); }
-.row__text { font-size: 15px; color: var(--ink-mute); }
+.row__title { font-weight: 500; text-wrap: balance; }
+.row__title a {
+  text-decoration: underline;
+  text-decoration-color: #4a4a50;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.2s var(--ease);
+}
+.row__title a:hover { text-decoration-color: var(--ink); }
+.row__text { font-size: 15px; color: var(--ink-mute); text-wrap: pretty; }
 
 /* ------------------------------ Organisations ---------------------------- */
 /* Company / school logo beside an entry: a small white tile */

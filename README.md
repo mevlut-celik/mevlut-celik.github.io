@@ -16,9 +16,10 @@ assets/img/           favicon
 
 ## Design language
 
-Plain and quiet: a dark page, one typeface (Inter), a single 720px reading
-column, hairline rules and muted secondary text. No imagery, grid overlays
-or animation — the content is the design.
+Plain and quiet: a dark page, one typeface (Libre Franklin; the 404 page
+still uses Inter), a single 720px reading column, hairline rules and muted
+secondary text. No imagery, grid overlays or animation — the content is the
+design.
 
 Stack logos in `assets/img/stack/` come from [Simple Icons](https://simpleicons.org)
 (CC0), recoloured to `#d4d4d8`; the Windows mark is a plain four-square glyph
