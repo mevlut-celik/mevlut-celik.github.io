@@ -1,0 +1,1 @@
+function e(){const t=document.querySelector("[data-contact-form]"),o=document.querySelector("[data-contact-status]"),c=document.querySelector("[data-contact-submit]");if(!(!t||!o||!c)){t.hidden=!0;return}}export{e as initContactForm};
