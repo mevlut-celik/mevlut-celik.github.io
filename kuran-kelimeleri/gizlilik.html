@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gizlilik Politikası — Kur'an Kelimeleri</title>
-<meta name="description" content="Kur'an Kelimeleri Android uygulamasının gizlilik politikası: hangi veriler cihazda tutulur, yedekleme nasıl çalışır, uygulama hangi hizmete bağlanır.">
+<meta name="description" content="Kur'an Kelimeleri Android uygulamasının gizlilik politikası: hangi veriler cihazda tutulur, yedekleme nasıl çalışır, uygulama hangi hizmetlere bağlanır.">
 <meta name="theme-color" content="#0d0d0d">
 <link rel="canonical" href="https://mevlut-celik.github.io/kuran-kelimeleri/gizlilik.html">
 <link rel="icon" type="image/png" sizes="32x32" href="./assets/img/kelimeler-favicon-32.png">
@@ -40,19 +40,19 @@
   <!-- ============================ INTRO =========================== -->
   <section class="band">
     <div class="band__inner prose">
-      <p class="eyebrow">Son güncelleme: 30 Ekim 2026</p>
+      <p class="eyebrow">Son güncelleme: 26 Aralık 2026</p>
       <h1 class="display display--xl">Gizlilik Politikası</h1>
       <p class="lead">
         Kur'an Kelimeleri hesap açtırmaz, reklam ya da analiz aracı içermez ve sizinle ilgili hiçbir veriyi
         geliştiricinin sunucusuna göndermez; böyle bir sunucu yoktur. Bu sayfa, Android uygulamasının hangi verileri
-        nasıl kullandığını ve hangi hizmete bağlandığını açıklar.
+        nasıl kullandığını ve hangi hizmetlere bağlandığını açıklar.
       </p>
 
       <ul class="checks">
         <li>Hesap, kayıt, reklam, analiz ya da izleme yok</li>
         <li>Kişisel verileriniz satılmaz, kimseyle paylaşılmaz</li>
         <li>Çalışma kayıtlarınız yalnızca telefonunuzda durur</li>
-        <li>İnternet yalnızca kelime listesinin yeni sürümünü indirmek için kullanılır</li>
+        <li>İnternet yalnızca kelime listesinin yeni sürümünü ve dinlediğiniz ayetlerin sesini indirmek için kullanılır</li>
       </ul>
 
       <h2 class="display display--sm">Cihazınızda saklanan veriler</h2>
@@ -62,7 +62,8 @@
           Tekrar kayıtlarınız: hangi kelimeye ne zaman çalıştığınız, verdiğiniz cevap (Tekrar, Zor, İyi, Kolay) ve
           cevaplamadan önce ne kadar düşündüğünüz. Uygulama bir sonraki tekrar zamanını bu kayıtlardan hesaplar.
         </li>
-        <li>Ayarlarınız: hedef hatırlama oranı, günlük yeni kelime sayısı ve kelime listesinin hangi sürümünün kurulu olduğu.</li>
+        <li>Dinlediğiniz ayetlerin ses dosyaları: en çok 100 MB; bu sınır aşılınca en uzun süredir dinlenmeyenler silinir.</li>
+        <li>Ayarlarınız: hedef hatırlama oranı, günlük yeni kelime sayısı, günlük hatırlatmanın açık olup olmadığı ve saati, kelime listesinin hangi sürümünün kurulu olduğu.</li>
       </ul>
       <p>
         Bu veriler uygulamanın kendi depolama alanındadır ve uygulamayı kaldırdığınızda silinir.
@@ -83,23 +84,31 @@
         </li>
       </ul>
 
-      <h2 class="display display--sm">Bağlanılan hizmet</h2>
-      <p>Uygulama yalnızca şu adrese bağlanır:</p>
+      <h2 class="display display--sm">Bağlanılan hizmetler</h2>
+      <p>Uygulama yalnızca şu adreslere bağlanır:</p>
       <ul class="prose__list">
         <li>
           <strong>raw.githubusercontent.com</strong> (GitHub): kelime listesinin güncel sürüm bilgisi ve yeni bir sürüm
           varsa liste dosyası. Uygulama açılışta en fazla 12 saatte bir ya da siz Ayarlar'dan &ldquo;Güncellemeleri
           kontrol et&rdquo;e dokunduğunuzda bakar.
         </li>
+        <li>
+          <strong>everyayah.com</strong> (EveryAyah): örnek ayetlerin Mishary Rashid Alafasy kıraati. Bir ayetin dinleme
+          düğmesine ilk dokunduğunuzda yalnızca o ayetin ses dosyası indirilir ve telefonunuzda saklanır; düğmeyi
+          kullanmazsanız bu adrese bağlanılmaz.
+        </li>
       </ul>
       <p>
-        Her internet isteğinde olduğu gibi GitHub IP adresinizi ve hangi dosyanın istendiğini görebilir; GitHub'ın kendi
-        gizlilik politikası geçerlidir. Uygulama bu isteklere kimliğinizi ya da çalışma kayıtlarınızı eklemez.
+        Her internet isteğinde olduğu gibi bu hizmetler IP adresinizi ve hangi dosyanın istendiğini görebilir; her hizmetin
+        kendi gizlilik politikası geçerlidir. Uygulama bu isteklere kimliğinizi ya da çalışma kayıtlarınızı eklemez.
       </p>
 
       <h2 class="display display--sm">İzinler</h2>
       <ul class="prose__list">
-        <li><strong>İnternet:</strong> kelime listesinin yeni sürümünü indirmek. Uygulama başka bir izin istemez.</li>
+        <li><strong>İnternet:</strong> kelime listesinin yeni sürümünü ve dinlediğiniz ayetlerin sesini indirmek.</li>
+        <li><strong>Bildirim:</strong> yalnızca Ayarlar'dan günlük hatırlatmayı açarsanız istenir. Bildirimi telefonunuz kendisi oluşturur; hiçbir sunucuya bağlanılmaz. Hatırlatma başlangıçta kapalıdır.</li>
+        <li><strong>Telefon açılışında çalışma:</strong> telefon yeniden başlayınca hatırlatmanın saatini yeniden kurmak.</li>
+        <li>Uygulama başka bir izin istemez.</li>
       </ul>
 
       <h2 class="display display--sm">Başka uygulamalara geçişler</h2>
