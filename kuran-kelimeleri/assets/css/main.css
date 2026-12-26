@@ -144,16 +144,6 @@ button, input, select, textarea { font: inherit; color: inherit; }
 
 .btn--sm { padding: 9px 14px; border-radius: var(--radius-sm); font-size: 14px; box-shadow: none; }
 
-/* Not a link yet: the app is in closed testing on Google Play. */
-.btn--soon {
-  border-color: #1d5a42;
-  background: var(--accent-deep);
-  box-shadow: none;
-  color: #c9f5e1;
-  cursor: default;
-}
-.btn--soon:hover { background: var(--accent-deep); transform: none; }
-
 /* ---------------------------------- Nav ---------------------------------- */
 .nav {
   position: sticky;
@@ -454,7 +444,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .features { grid-template-columns: 1fr; }
   /* Dar ekranda marka adı tek satırda kalsın; Play rozeti zaten hero'da var. */
   .nav__brand { white-space: nowrap; }
-  .nav__list .btn--soon { display: none; }
+  .nav__list .btn--play { display: none; }
   .hero__phones { height: 400px; }
   .hero__phones .phone { width: 178px; }
 }

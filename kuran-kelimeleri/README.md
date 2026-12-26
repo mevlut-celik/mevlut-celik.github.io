@@ -14,6 +14,5 @@ assets/img/                    uygulamanın gerçek ekran görüntüleri (WebP, 
 
 Uygulamanın kaynak kodu ve kelime destesi: https://github.com/fatihyaman661/kuran-kelimeleri-flashcard
 
-Uygulama Google Play üzerinden dağıtılır; sayfa APK barındırmaz. Play'de herkese açıldığında `btn--soon`
-rozetleri Play mağaza bağlantısına (`https://play.google.com/store/apps/details?id=com.mevlutcelik.kelimeler`)
-çevrilir.
+Uygulama Google Play üzerinden dağıtılır; sayfa APK barındırmaz. `btn--play` düğmeleri mağaza sayfasına
+gider.
